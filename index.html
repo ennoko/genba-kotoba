@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>現場ことば 関西弁×介護</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600&family=Zen+Maru+Gothic:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script>window.QUIZ_CONTENT = "content/kansai-kaigo-vi.json"; window.REPORT_FORM = {"action": "https://docs.google.com/forms/d/e/1FAIpQLSf3rD9P7dTafg2vZ7HB9CiX5etyavhIZdqog-mR9wlWW_JqLA/formResponse", "fields": {"qid": "entry.627797724", "prompt": "entry.614275177", "part": "entry.437812032", "fix": "entry.1769801640", "note": "entry.1868808882", "version": "entry.1875014106"}}; /* 公開版では Googleフォームの {action, fields} を入れる */</script>
+</head>
+<body>
+<header class="top">
+  <div class="wrap tophead">
+    <button type="button" id="homebtn" class="homebtn" aria-label="場面の一覧へ戻る / Về danh sách"><svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><path d="M3 11.5 12 4l9 7.5M5.5 9.5V20h5v-6h3v6h5V9.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>ホーム</span></button>
+    <div>
+      <h1 id="title">現場ことば</h1>
+      <p id="subtitle" class="sub"></p>
+    </div>
+  </div>
+</header>
+<div class="notice" role="note">
+  <div class="wrap">
+    <strong>全問AIが作り、別のAIで検査しました。人はまだ確認していないので、間違いがあるかもしれません。違っていたら報告してください。介護・医療の判断の代わりにはなりません。</strong> <span lang="vi">Tất cả câu hỏi do AI tạo và một AI khác kiểm tra. Chưa có người xác nhận nên có thể có sai sót. Nếu thấy sai, hãy báo cho chúng tôi. Trang này không thay thế cho phán đoán chuyên môn về chăm sóc và y tế.</span>
+  </div>
+</div>
+<main id="app" class="wrap" aria-live="polite"><p class="loading">読み込み中… / Đang tải…</p></main>
+<footer class="foot">
+  <div class="wrap">
+    <p><b>表示の意味 / <span lang="vi">Ý nghĩa nhãn</span></b>:<span class="badge s-unchecked">未確認</span> AIが作っただけ / <span class="badge s-ai_checked">AIチェック済み</span> 別のAIの検査を通った(人はまだ確認していない) / <span class="badge s-verified">確認済み</span> 関西出身の人などが確認した</p>
+    <p lang="vi">Chưa kiểm tra: chỉ do AI tạo. AI đã kiểm tra: một AI khác đã kiểm tra, chưa có người xác nhận. Đã xác nhận: người (ví dụ người gốc Kansai) đã xác nhận.</p>
+        <p class="small">試作版です。問題はAIの下書きを別のAIで検査したもので、資料の引用はありません。今は全問が「AIチェック済み(人は未確認)」です。介護や医療の判断の代わりにはなりません。現場では施設のやり方と看護師・リーダーの指示を優先してください。</p>
+        <p class="small" lang="vi">Bản thử nghiệm. Hiện tất cả câu hỏi là "AI đã kiểm tra (chưa có người xác nhận)". Trang này không thay thế cho phán đoán chuyên môn về chăm sóc và y tế. Ở nơi làm việc, hãy ưu tiên quy định của cơ sở và chỉ dẫn của điều dưỡng viên, trưởng ca.</p>
+        <p class="small" id="privacy">記録(正解した問題)はこの端末の中だけに保存され、外には送りません。報告で送るのは、問題の番号と問題文・選んだ項目・書いた文・データの版だけです。このページは、文字の表示に Google Fonts、報告の送信に Googleフォーム(どちらも Google のサービス)を使っています。そのため Google には、IPアドレスなど通信に必要な情報が送られます。ページを置いている GitHub も、同じような通信の記録を受け取ります。<span lang="vi">Kết quả chỉ lưu trên máy này, không gửi ra ngoài. Khi báo sai, chỉ gửi số và nội dung câu hỏi, mục đã chọn, nội dung bạn viết và phiên bản dữ liệu. Trang này dùng Google Fonts để hiển thị chữ và Google Forms để gửi báo sai (dịch vụ của Google), nên Google sẽ nhận các thông tin cần cho việc kết nối như địa chỉ IP. GitHub (nơi đặt trang này) cũng nhận thông tin kết nối tương tự.</span></p>
+  </div>
+</footer>
+<dialog id="report">
+  <form id="rform" method="dialog" novalidate>
+    <h2>違いを報告 <span lang="vi">Báo sai</span></h2>
+    <p id="rq" class="rq"></p>
+    <label for="rpart">どこが違いますか? <span lang="vi">Sai ở đâu?</span></label>
+    <select id="rpart" required>
+      <option value="" disabled selected>選んでください / Hãy chọn</option>
+      <option value="unclear">分かりにくい / Khó hiểu</option>
+      <option value="dialect">関西弁の言い方 / Cách nói tiếng Kansai</option>
+      <option value="meaning">意味・正解 / Nghĩa, đáp án</option>
+      <option value="action">次にすること / Việc cần làm</option>
+      <option value="vi">ベトナム語 / Tiếng Việt</option>
+      <option value="other">その他 / Khác</option>
+    </select>
+    <label for="rfix">正しい内容(分かれば) <span lang="vi">Nội dung đúng (nếu biết)</span></label>
+    <textarea id="rfix" rows="2" maxlength="300"></textarea>
+    <label for="rnote">ひとこと(任意) <span lang="vi">Ghi chú (không bắt buộc)</span></label>
+    <textarea id="rnote" rows="2" maxlength="300"></textarea>
+    <p class="small">名前・連絡先・施設名・利用者さんの名前や病気のことは書かないでください。送った内容は、問題を直すためだけに使います。<span lang="vi">Đừng ghi tên, thông tin liên lạc, tên cơ sở, tên hay bệnh của người cao tuổi. Nội dung chỉ dùng để sửa câu hỏi.</span></p>
+    <p id="rmsg" class="rmsg" role="status"></p>
+    <div class="row">
+      <button type="button" id="rcancel" class="ghost">閉じる / Đóng</button>
+      <button type="submit" id="rsend" class="primary">送る / Gửi</button>
+    </div>
+  </form>
+</dialog>
+<script src="engine.js"></script>
+</body>
+</html>

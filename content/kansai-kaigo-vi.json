@@ -1,0 +1,1830 @@
+{
+  "id": "kansai-kaigo-vi",
+  "version": "2026-12-19c",
+  "title": "現場ことば 関西弁×介護",
+  "subtitle": "利用者さんの関西弁を、3択で聞き取る練習",
+  "region": "関西",
+  "industry": "介護",
+  "explainLang": "vi",
+  "speakerLabel": "利用者さんがこう言いました",
+  "questionLabel": "どういう意味?",
+  "questionLabelSub": "Nghĩa là gì?",
+  "scenes": [
+    {
+      "id": 1,
+      "name": "起床・あいさつ",
+      "nameSub": "Thức dậy, chào hỏi",
+      "priority": "normal"
+    },
+    {
+      "id": 2,
+      "name": "着替え・身だしなみ",
+      "nameSub": "Thay đồ, chỉnh trang",
+      "priority": "normal"
+    },
+    {
+      "id": 3,
+      "name": "トイレの誘導",
+      "nameSub": "Đưa đi vệ sinh",
+      "priority": "high"
+    },
+    {
+      "id": 4,
+      "name": "おむつ交換",
+      "nameSub": "Thay tã",
+      "priority": "normal"
+    },
+    {
+      "id": 5,
+      "name": "食事の配膳",
+      "nameSub": "Phát bữa ăn",
+      "priority": "normal"
+    },
+    {
+      "id": 6,
+      "name": "食事中の様子",
+      "nameSub": "Trong bữa ăn",
+      "priority": "high"
+    },
+    {
+      "id": 7,
+      "name": "水分補給",
+      "nameSub": "Uống nước",
+      "priority": "normal"
+    },
+    {
+      "id": 8,
+      "name": "服薬の声かけ",
+      "nameSub": "Nhắc uống thuốc",
+      "priority": "high"
+    },
+    {
+      "id": 9,
+      "name": "入浴",
+      "nameSub": "Tắm",
+      "priority": "high"
+    },
+    {
+      "id": 10,
+      "name": "移乗・車いす",
+      "nameSub": "Chuyển người, xe lăn",
+      "priority": "high"
+    },
+    {
+      "id": 11,
+      "name": "歩行の付き添い",
+      "nameSub": "Đi bộ cùng",
+      "priority": "high"
+    },
+    {
+      "id": 12,
+      "name": "体調の訴え",
+      "nameSub": "Kêu không khỏe",
+      "priority": "high"
+    },
+    {
+      "id": 13,
+      "name": "痛みの訴え",
+      "nameSub": "Kêu đau",
+      "priority": "high"
+    },
+    {
+      "id": 14,
+      "name": "寒い・暑いの訴え",
+      "nameSub": "Kêu lạnh, nóng",
+      "priority": "normal"
+    },
+    {
+      "id": 15,
+      "name": "ナースコールへの対応",
+      "nameSub": "Chuông gọi",
+      "priority": "high"
+    },
+    {
+      "id": 16,
+      "name": "夜に眠れない",
+      "nameSub": "Đêm không ngủ được",
+      "priority": "normal"
+    },
+    {
+      "id": 17,
+      "name": "断る・嫌がるとき",
+      "nameSub": "Khi từ chối, không muốn",
+      "priority": "normal"
+    },
+    {
+      "id": 18,
+      "name": "レクリエーション・雑談",
+      "nameSub": "Sinh hoạt, trò chuyện",
+      "priority": "normal"
+    },
+    {
+      "id": 19,
+      "name": "家族の面会・電話",
+      "nameSub": "Gia đình thăm, gọi điện",
+      "priority": "normal"
+    },
+    {
+      "id": 20,
+      "name": "探し物",
+      "nameSub": "Tìm đồ",
+      "priority": "normal"
+    }
+  ],
+  "questions": [
+    {
+      "id": "1-1",
+      "scene": 1,
+      "prompt": "おはようさん",
+      "answer": "おはようございます",
+      "distractors": [
+        "早く起きなさい",
+        "お早いですね"
+      ],
+      "notes": "「おはよう」=全国共通。「〜さん」=あいさつにつけて親しみを出す(関西でよく使う)",
+      "action": "",
+      "explanation": "Chào buổi sáng. 「〜さん」: thêm vào lời chào để nghe thân mật hơn.",
+      "status": "ai_checked",
+      "source": "AI下書き+別AIの検査(資料の引用なし)",
+      "safety": false
+    },
+    {
+      "id": "1-2",
+      "scene": 1,
+      "prompt": "よう寝られへんかったわ",
+      "answer": "よく眠れなかった",
+      "distractors": [
+        "よく眠れた",
+        "寝たくなかった"
+      ],
+      "notes": "「よう」=よく・うまく(否定と一緒に「うまく〜できない」)。「寝られへん」=寝られない(眠れない)。「〜へん」=否定(〜ない)。「〜かった」=過去。「〜わ」=気持ちを込めて言い切る(関西では男女とも使う)",
+      "action": "記録に残し、看護師(またはリーダー)に伝える。昼間の眠気やふらつきにも気をつける",
+      "explanation": "Tôi ngủ không ngon. 「よう」 = tốt, ngon (= よく). 「寝られへん」 = không ngủ được (「〜へん」: phủ định, = 〜ない). 「〜かった」 = quá khứ (đã ~). 「〜わ」: cuối câu, nhấn mạnh cảm xúc; ở Kansai cả nam và nữ đều dùng.",
+      "status": "ai_checked",
+      "source": "AI下書き+別AIの検査(資料の引用なし)",
+      "safety": true,
+      "actionVi": "Ghi vào sổ theo dõi và báo cho điều dưỡng (hoặc trưởng ca). Ban ngày chú ý xem người cao tuổi có buồn ngủ hay đi loạng choạng không."
+    },
+    {
+      "id": "1-3",
+      "scene": 1,
+      "prompt": "まだ眠たいねん、もうちょっと寝かしといて",
+      "answer": "まだ眠いんだ、もう少し寝かせておいて",
+      "distractors": [
+        "まだ眠いけど、もう起こして",
+        "もう眠くないから、もう少しここにいて"
+      ],
+      "notes": "「〜ねん」=〜んだ(関西弁)。「眠たい」=眠い(全国で使う。関西でよく使う)。「寝かしといて」=寝かせておいて(全国で使うくだけた言い方)",
+      "action": "無理に起こさず、少し時間をおいてもう一度声をかける。食事や薬の時間が近いときはリーダーに相談し、いつもより眠そうなときは看護師(またはリーダー)に伝える",
+      "explanation": "Tôi vẫn còn buồn ngủ mà, cứ để tôi ngủ thêm một chút. 「〜ねん」 = 〜んだ (tiếng Kansai, nhấn mạnh lý do). 「眠たい」 = buồn ngủ (= 眠い; dùng trên toàn quốc, hay dùng ở Kansai). 「寝かしといて」 = cứ để tôi ngủ (= 寝かせておいて; cách nói thân mật dùng trên toàn quốc).",
+      "status": "ai_checked",
+      "source": "AI下書き+別AIの検査(資料の引用なし)",
+      "safety": false,
+      "actionVi": "Đừng cố đánh thức, một lúc sau hãy gọi lại. Nếu sắp đến giờ ăn hoặc giờ uống thuốc, hãy hỏi trưởng ca. Nếu người cao tuổi buồn ngủ hơn bình thường, hãy báo cho điều dưỡng (hoặc trưởng ca)."
+    },
+    {
+      "id": "1-4",
+      "scene": 1,
+      "prompt": "なんや朝からしんどいわ",
+      "answer": "朝からなんだか体がつらい",
+      "distractors": [
+        "朝からなんだか忙しい",
+        "朝からなんだか気分がいい"
+      ],
+      "notes": "「なんや」=なんだか(ここでは「何?」と聞いているのではない)。「しんどい」=体がつらい・だるい(関西でよく使い、今は全国でも使う。体調が悪いサインのことがある。気持ちがつらいときにも使う)。「〜わ」=気持ちを込めて言い切る(関西では男女とも使う)",
+      "action": "どこがどうつらいかを本人に聞き、すぐに看護師(またはリーダー)に伝える。顔色や熱など、いつもと違うところも一緒に伝える",
+      "explanation": "Không hiểu sao từ sáng tôi thấy mệt, khó chịu trong người. 「なんや」 = không hiểu sao (không phải câu hỏi “cái gì?”). 「しんどい」 = mệt, khó chịu (có thể là dấu hiệu không khỏe; cũng dùng khi mệt mỏi về tinh thần). 「〜わ」: cuối câu, nhấn mạnh cảm xúc; ở Kansai cả nam và nữ đều dùng.",
+      "status": "ai_checked",
+      "source": "AI下書き+別AIの検査(資料の引用なし)",
+      "safety": true,
+      "actionVi": "Hỏi xem khó chịu ở đâu, như thế nào, rồi báo ngay cho điều dưỡng (hoặc trưởng ca), kèm theo các dấu hiệu bất thường như sắc mặt, sốt."
+    },
+    {
+      "id": "1-5",
+      "scene": 1,
+      "prompt": "かまへん、自分で起きれるわ",
+      "answer": "大丈夫、自分で起きられる",
+      "distractors": [
+        "大丈夫じゃない、自分では起きられない",
+        "かまってほしい、起こしてくれる?"
+      ],
+      "notes": "「かまへん」=構わない→大丈夫(「〜へん」=否定)。「起きれる」=起きられる(全国で使うくだけた言い方)。「〜わ」=気持ちを込めて言い切る(関西では男女とも使う)",
+      "action": "起きるまでそばで見守る。ケアプランで介助が必要な人なら、大丈夫と言われても一人にしない。迷ったときはその場を離れず、ナースコールなどで人を呼ぶ",
+      "explanation": "Không sao, tôi tự dậy được. 「かまへん」 = không sao, không cần giúp (= 構わない; 「〜へん」 là phủ định). 「起きれる」 = dậy được (= 起きられる; cách nói thân mật dùng trên toàn quốc). 「〜わ」: cuối câu, nhấn mạnh cảm xúc; ở Kansai cả nam và nữ đều dùng.",
+      "status": "ai_checked",
+      "source": "AI下書き+別AIの検査(資料の引用なし)",
+      "safety": false,
+      "actionVi": "Đứng bên cạnh trông chừng đến khi họ dậy xong. Nếu kế hoạch chăm sóc ghi là cần hỗ trợ, đừng để họ một mình dù họ nói không sao. Khi phân vân, đừng rời đi mà hãy gọi người khác bằng chuông gọi y tá hoặc cách khác."
+    },
+    {
+      "id": "2-1",
+      "scene": 2,
+      "prompt": "この服、好かんねん",
+      "answer": "この服は好きじゃないんだ",
+      "distractors": [
+        "この服がいちばん好きなんだ",
+        "この服はまだ乾いてないんだ"
+      ],
+      "notes": "「好かん」=好きではない(西日本で広く使う。「〜ん」=否定)。「〜ねん」=〜んだ(関西弁)",
+      "action": "無理に着せず、ほかの服を見せて本人に選んでもらう",
+      "explanation": "Tôi không thích bộ đồ này. 「好かん」 = không thích (= 好きではない; dùng rộng rãi ở miền Tây Nhật Bản; 「〜ん」 là phủ định). 「〜ねん」 = đuôi câu để giải thích, nhấn mạnh (= 〜んだ) (tiếng Kansai).",
+      "status": "ai_checked",
+      "source": "AI下書き+別AIの検査(資料の引用なし)",
+      "safety": false,
+      "actionVi": "Đừng ép mặc, hãy cho họ xem bộ khác để họ tự chọn."
+    },
+    {
+      "id": "2-2",
+      "scene": 2,
+      "prompt": "ボタン、よう留めへんねん。手伝うてくれへん?",
+      "answer": "ボタンがうまく留められない。手伝ってくれる?",
+      "distractors": [
+        "ボタンはよく留めている。手伝わなくていい",
+        "ボタンがよく取れるんだ。手伝ってくれる?"
+      ],
+      "notes": "「よう〜へん」=うまく〜できない(「よう」=よく、「〜へん」=否定)。「手伝うて」=手伝って(関西弁)。「くれへん?」=〜てくれない?(お願い)",
+      "action": "手伝いながら手や指の動きを見る。いつもよりできないことが増えていたら、看護師(またはリーダー)に伝える",
+      "explanation": "Tôi không cài được cúc áo. Giúp tôi được không? 「よう〜へん」 = không làm được (「よう」 = よく, vốn nghĩa là “tốt, giỏi”; 「〜へん」 là phủ định). 「手伝うて」 = giúp (= 手伝って; tiếng Kansai). 「くれへん?」 = có thể ~ cho tôi không? (lời nhờ).",
+      "status": "ai_checked",
+      "source": "AI下書き+別AIの検査(資料の引用なし)",
+      "safety": false,
+      "actionVi": "Vừa giúp vừa quan sát cử động tay, ngón tay. Nếu thấy họ làm được ít hơn bình thường, hãy báo cho điều dưỡng (hoặc trưởng ca)."
+    },
+    {
+      "id": "2-3",
+      "scene": 2,
+      "prompt": "えらい寒いし、もう一枚着せてくれへん?",
+      "answer": "とても寒いから、もう一枚着せてくれない?",
+      "distractors": [
+        "寒いのに偉いね、もう一枚着せてあげようか?",
+        "少し寒いけど、もう一枚は着せなくていい"
+      ],
+      "notes": "「えらい」=とても(関西弁。「偉い」の意味ではない)。「〜し」=〜から(理由。全国でも使う話し言葉)。「くれへん?」=〜てくれない?(お願い)",
+      "action": "重ね着を手伝い、手足が冷たくないか確かめる。寒気や震えが続くときは熱を測り、看護師(またはリーダー)に伝える",
+      "explanation": "Lạnh quá, mặc thêm cho tôi một lớp áo được không? 「えらい」 = rất (tiếng Kansai; không phải nghĩa “giỏi, vĩ đại”). 「〜し」 = vì (lý do; dùng cả trên toàn quốc). 「くれへん?」 = có thể ~ cho tôi không?",
+      "status": "ai_checked",
+      "source": "AI下書き+別AIの検査(資料の引用なし)",
+      "safety": false,
+      "actionVi": "Giúp mặc thêm áo, kiểm tra tay chân có lạnh không. Nếu ớn lạnh hoặc run kéo dài, hãy đo nhiệt độ và báo cho điều dưỡng (hoặc trưởng ca)."
+    },
+    {
+      "id": "2-4",
+      "scene": 2,
+      "prompt": "そのシャツ、裏返しになってるんちゃう?",
+      "answer": "そのシャツ、裏返しになってるんじゃない?",
+      "distractors": [
+        "そのシャツ、裏返しにしてくれない?",
+        "そのシャツ、裏返しじゃないよ"
+      ],
+      "notes": "「なってる」=なっている(全国で使うくだけた言い方)。「ちゃう」=違う(関西弁)。「〜んちゃう?」=〜んじゃない?(関西弁。標準語の「〜ちゃう=〜てしまう」とは別)",
+      "action": "利用者さんのシャツなら、正しく着直すのを手伝う。自分のシャツなら、お礼を言って直す",
+      "explanation": "Cái áo đó đang mặc trái phải không? 「ちゃう」 = khác, không phải (= 違う; tiếng Kansai). 「〜んちゃう?」 = chẳng phải là ~ sao? (tiếng Kansai; khác với 「〜ちゃう」 = 〜てしまう trong tiếng chuẩn).",
+      "status": "ai_checked",
+      "source": "AI下書き+別AIの検査(資料の引用なし)",
+      "safety": false,
+      "actionVi": "Nếu là áo của người cao tuổi, hãy giúp họ mặc lại cho đúng. Nếu là áo của bạn, hãy cảm ơn và sửa lại."
+    },
+    {
+      "id": "2-5",
+      "scene": 2,
+      "prompt": "ひげ、まだ剃ってへんねん",
+      "answer": "ひげをまだ剃っていないんだ",
+      "distractors": [
+        "ひげは、まだ剃らないでほしいんだ",
+        "ひげを、もう剃ってしまったんだ"
+      ],
+      "notes": "「〜てへん」=〜ていない(関西弁。「剃ってへん」=剃っていない)。「〜ねん」=〜んだ(関西弁)",
+      "action": "施設の決まり(電気かみそりを使う、など)に沿って手伝う。本人ができるところは本人にしてもらう",
+      "explanation": "Tôi vẫn chưa cạo râu. 「〜てへん」 = chưa ~ (= 〜ていない; tiếng Kansai. 「剃ってへん」 = chưa cạo). 「〜ねん」 = đuôi câu để giải thích, nhấn mạnh (= 〜んだ) (tiếng Kansai).",
+      "status": "ai_checked",
+      "source": "AI下書き+別AIの検査(資料の引用なし)",
+      "safety": false,
+      "actionVi": "Giúp theo quy định của cơ sở (ví dụ dùng dao cạo điện). Phần nào họ tự làm được thì để họ tự làm."
+    },
+    {
+      "id": "3-1",
+      "scene": 3,
+      "prompt": "トイレ行きたいねん、連れてってくれへん?",
+      "answer": "トイレに行きたい。連れて行ってくれない?",
+      "distractors": [
+        "トイレに行きたくない。連れて行かないで",
+        "トイレに行ってきた。連れて帰ってくれない?"
+      ],
+      "notes": "「〜ねん」=〜んだ(関西弁)。「連れてって」=連れて行って(全国で使うくだけた言い方)。「くれへん?」=〜てくれない?(お願い)",
+      "action": "待たせずにすぐ誘導する。歩くときはふらつきに気をつけて付き添う",
+      "explanation": "Tôi muốn đi vệ sinh, đưa tôi đi được không? 「〜ねん」 = đuôi câu để giải thích, nhấn mạnh (= 〜んだ) (tiếng Kansai). 「連れてって」 = đưa đi (= 連れて行って; cách nói thân mật dùng trên toàn quốc). 「くれへん?」 = có thể ~ cho tôi không?",
+      "status": "ai_checked",
+      "source": "AI下書き+別AIの検査(資料の引用なし)",
+      "safety": false,
+      "actionVi": "Đưa đi ngay, đừng để họ phải chờ. Khi đi bộ, đi kèm và chú ý xem họ có loạng choạng không."
+    },
+    {
+      "id": "3-2",
+      "scene": 3,
+      "prompt": "もう間に合わへん、はよ、はよ",
+      "answer": "もう間に合わない、早く、早く",
+      "distractors": [
+        "まだ間に合う、早く、早く",
+        "もう間に合わない、ゆっくりでいい"
+      ],
+      "notes": "「間に合わへん」=間に合わない(「〜へん」=否定、関西弁)。「はよ」=早く(関西弁)",
+      "action": "急ぐが、転ばないよう安全に誘導する。間に合わなくても責めない。汚れたら着替えを手伝い、記録する",
+      "explanation": "Không kịp mất rồi, nhanh lên, nhanh lên. 「間に合わへん」 = không kịp (「〜へん」 là phủ định; tiếng Kansai). 「はよ」 = nhanh lên (= 早く; tiếng Kansai).",
+      "status": "ai_checked",
+      "source": "AI下書き+別AIの検査(資料の引用なし)",
+      "safety": true,
+      "actionVi": "Nhanh nhưng phải an toàn, đừng để họ ngã. Nếu không kịp cũng đừng trách. Nếu bị bẩn, giúp thay đồ và ghi vào sổ."
+    },
+    {
+      "id": "3-3",
+      "scene": 3,
+      "prompt": "さっき行ったとこやのに、また行きたなってん",
+      "answer": "さっき行ったのに、また行きたくなった",
+      "distractors": [
+        "さっき行ったから、もう行きたくない",
+        "さっき行くところだったのに、行けなくなった"
+      ],
+      "notes": "「行ったとこ」=行ったばかり(「とこ」=ところ、全国で使うくだけた言い方)。「や」=だ(関西弁)。「行きたなって」=行きたくなって(関西弁)。「〜てん」=〜たんだ(関西弁)",
+      "action": "誘導する。回数がとても多い、出にくい、痛いと言うときは記録し、看護師(またはリーダー)に伝える(病気のサインのことがある)",
+      "explanation": "Tôi vừa mới đi xong mà lại muốn đi nữa rồi. 「行ったとこ」 = vừa mới đi (「とこ」 = ところ; cách nói thân mật dùng trên toàn quốc). 「や」 = là (= だ; tiếng Kansai). 「行きたなって」 = trở nên muốn đi (= 行きたくなって; tiếng Kansai). 「〜てん」 = đã ~ (= 〜たんだ; tiếng Kansai).",
+      "status": "ai_checked",
+      "source": "AI下書き+別AIの検査(資料の引用なし)",
+      "safety": true,
+      "actionVi": "Đưa đi vệ sinh. Nếu họ đi quá nhiều lần, khó đi tiểu hoặc kêu đau, hãy ghi lại và báo cho điều dưỡng (hoặc trưởng ca) vì có thể là dấu hiệu bệnh."
+    },
+    {
+      "id": "3-4",
+      "scene": 3,
+      "prompt": "おしっこ、出えへんねん",
+      "answer": "おしっこが出ないんだ",
+      "distractors": [
+        "おしっこが出たんだ",
+        "おしっこに行きたくないんだ"
+      ],
+      "notes": "「出えへん」=出ない(「〜へん」=否定、関西弁。「出る」は「出えへん」と伸ばす)。「〜ねん」=〜んだ(関西弁)",
+      "action": "最後に出た時間、お腹が張っていないか、痛くないかを確かめ、すぐに看護師に伝える",
+      "explanation": "Tôi không đi tiểu được. 「出えへん」 = không ra (「〜へん」 là phủ định, tiếng Kansai; 「出る」 thành 「出えへん」). 「〜ねん」 = đuôi câu để giải thích, nhấn mạnh (= 〜んだ).",
+      "status": "ai_checked",
+      "source": "AI下書き+別AIの検査(資料の引用なし)",
+      "safety": true,
+      "actionVi": "Kiểm tra lần cuối đi tiểu là khi nào, bụng có căng không, có đau không, rồi báo ngay cho điều dưỡng."
+    },
+    {
+      "id": "3-5",
+      "scene": 3,
+      "prompt": "下着、汚してしもたわ。ごめんな",
+      "answer": "下着を汚してしまった。ごめんね",
+      "distractors": [
+        "下着をしまっておいた。ごめんね",
+        "下着を汚すかもしれない。ごめんね"
+      ],
+      "notes": "「しもた」=しまった(関西弁)。「ごめんな」=ごめんね(「〜な」=〜ね、関西でよく使う)。「〜わ」=気持ちを込めて言い切る(全国でも使うが標準語では女性的。関西では男女とも使う)",
+      "action": "「大丈夫ですよ」と声をかけ、責めずに着替えを手伝う。ドアやカーテンを閉めて、ほかの人に見えないようにする。回数が増えた、肌が赤いなどいつもと違うときは記録し、看護師に伝える",
+      "explanation": "Tôi làm bẩn quần lót rồi. Xin lỗi nhé. 「しもた」 = lỡ ~ mất rồi (= しまった; tiếng Kansai). 「ごめんな」 = xin lỗi nhé (「〜な」 = nhé; hay dùng ở Kansai). 「〜わ」: cuối câu, nhấn mạnh cảm xúc; ở Kansai cả nam và nữ đều dùng.",
+      "status": "ai_checked",
+      "source": "AI下書き+別AIの検査(資料の引用なし)",
+      "safety": false,
+      "actionVi": "Nói 「大丈夫ですよ」 (Không sao đâu ạ), không trách mà giúp thay đồ. Đóng cửa hoặc kéo rèm để người khác không nhìn thấy. Nếu số lần tăng lên hoặc da bị đỏ, hãy ghi lại và báo cho điều dưỡng."
+    },
+    {
+      "id": "4-1",
+      "scene": 4,
+      "prompt": "見んといてぇな、恥ずかしいわ",
+      "answer": "見ないでよ、恥ずかしい",
+      "distractors": [
+        "見ていてよ、一人は恥ずかしい",
+        "見せてよ、恥ずかしくないから"
+      ],
+      "notes": "「見んといて」=見ないで(関西弁。「〜んといて」=〜ないで)。「〜てぇな」=〜てよ(関西弁のお願い)。「〜わ」=気持ちを込めて言い切る(全国でも使うが標準語では女性的。関西では男女とも使う)",
+      "action": "タオルで体を覆い、声をかけながら手早く行う",
+      "explanation": "Đừng nhìn mà, xấu hổ lắm. 「見んといて」 = đừng nhìn (= 見ないで; tiếng Kansai, 「〜んといて」 = đừng ~). 「〜てぇな」 = nhé, đi mà (lời nhờ kiểu Kansai). 「〜わ」: cuối câu, nhấn mạnh cảm xúc; ở Kansai cả nam và nữ đều dùng.",
+      "status": "ai_checked",
+      "source": "AI下書き+別AIの検査(資料の引用なし)",
+      "safety": false,
+      "actionVi": "Dùng khăn che cơ thể, vừa nói chuyện vừa làm nhanh gọn."
+    },
+    {
+      "id": "4-2",
+      "scene": 4,
+      "prompt": "なんで替えなあかんの? まだええやん",
+      "answer": "どうして替えないといけないの? まだいいでしょう",
+      "distractors": [
+        "どうして替えないの? まだ汚れているでしょう",
+        "どうして替えたらだめなの? まだいいでしょう"
+      ],
+      "notes": "「替えなあかん」=替えないといけない(「〜なあかん」=〜なければならない、関西弁)。「ええ」=いい(関西弁)。「〜やん」=〜でしょう、〜じゃないか(関西弁)",
+      "action": "無理にせず、肌を守るためだと理由を伝える。時間をおいてもう一度声をかけ、嫌がるのが続くときはリーダーに相談する",
+      "explanation": "Sao phải thay chứ? Vẫn chưa cần mà. 「替えなあかん」 = phải thay (「〜なあかん」 = phải ~; tiếng Kansai). 「ええ」 = được, ổn (= いい; tiếng Kansai). 「〜やん」 = chẳng phải ~ sao (= 〜じゃない; tiếng Kansai).",
+      "status": "ai_checked",
+      "source": "AI下書き+別AIの検査(資料の引用なし)",
+      "safety": false,
+      "actionVi": "Đừng ép, hãy giải thích là để bảo vệ da. Một lúc sau hãy hỏi lại. Nếu họ vẫn từ chối, hãy hỏi ý kiến trưởng ca."
+    },
+    {
+      "id": "4-3",
+      "scene": 4,
+      "prompt": "そこ、ひりひりすんねん",
+      "answer": "そこがひりひり痛むんだ",
+      "distractors": [
+        "そこは、もうひりひりしないんだ",
+        "そこを、もっと強く拭いてほしいんだ"
+      ],
+      "notes": "「ひりひり」=皮ふがしみるように痛い(全国で使う)。「すんねん」=するんだ(関西弁)",
+      "action": "こすらずにやさしく拭く。赤み・傷・ただれがないか見て記録し、看護師に伝える",
+      "explanation": "Chỗ đó rát lắm. 「ひりひり」 = rát, xót (dùng trên toàn quốc). 「すんねん」 = (tôi) thấy ~ (= するんだ; tiếng Kansai).",
+      "status": "ai_checked",
+      "source": "AI下書き+別AIの検査(資料の引用なし)",
+      "safety": true,
+      "actionVi": "Lau nhẹ nhàng, không chà mạnh. Kiểm tra xem có đỏ, trầy xước hay lở loét không, ghi lại và báo cho điều dưỡng."
+    },
+    {
+      "id": "4-4",
+      "scene": 4,
+      "prompt": "おおきに。すっきりしたわ",
+      "answer": "ありがとう。すっきりした",
+      "distractors": [
+        "大きいね。すっきりした",
+        "もういいよ。すっきりしない"
+      ],
+      "notes": "「おおきに」=ありがとう(関西弁。「大きい」の意味ではない)。「〜わ」=気持ちを込めて言い切る(全国でも使うが標準語では女性的。関西では男女とも使う)",
+      "action": "",
+      "explanation": "Cảm ơn nhé. Dễ chịu rồi. 「おおきに」 = cảm ơn (tiếng Kansai; không phải nghĩa “to, lớn”). 「〜わ」: cuối câu, nhấn mạnh cảm xúc; ở Kansai cả nam và nữ đều dùng.",
+      "status": "ai_checked",
+      "source": "AI下書き+別AIの検査(資料の引用なし)",
+      "safety": false
+    },
+    {
+      "id": "4-5",
+      "scene": 4,
+      "prompt": "あんた、手ぇ冷たいなぁ",
+      "answer": "あなた、手が冷たいね",
+      "distractors": [
+        "あなた、冷たい人だね",
+        "あなた、手伝ってくれない?"
+      ],
+      "notes": "「手ぇ」=手(1文字の言葉を伸ばして言う。関西の特徴)。「あんた」=あなた(全国で使う。関西では親しみを込めて使う)。「〜なぁ」=〜ね(全国で使う)",
+      "action": "手を温めてから触れる。「冷たくてすみません」と声をかける",
+      "explanation": "Tay cháu lạnh quá. 「手ぇ」 = tay (kéo dài âm của từ chỉ có một âm tiết; đặc trưng Kansai). 「あんた」 = bạn, cháu (dùng trên toàn quốc; ở Kansai dùng thân mật). 「〜なぁ」 = nhỉ (dùng trên toàn quốc).",
+      "status": "ai_checked",
+      "source": "AI下書き+別AIの検査(資料の引用なし)",
+      "safety": false,
+      "actionVi": "Làm ấm tay trước khi chạm vào. Nói 「冷たくてすみません」 (Xin lỗi, tay cháu lạnh)."
+    },
+    {
+      "id": "5-1",
+      "scene": 5,
+      "prompt": "これ、よう食べへんわ",
+      "answer": "これは食べられないよ",
+      "distractors": [
+        "これはよく食べるよ",
+        "これをもっと食べたい"
+      ],
+      "notes": "「よう〜へん」=(とても)〜できない(「よう」=よく、「〜へん」=否定。「よく食べる」の意味ではない)。「〜わ」=気持ちを込めて言い切る(全国でも使うが標準語では女性的。関西では男女とも使う)",
+      "action": "無理に勧めない。嫌いなのか、かたい・飲み込みにくいのかを聞き、残した量を記録する。飲み込みにくい、何回も残すときは看護師(またはリーダー)に伝える",
+      "explanation": "Món này tôi không ăn được. 「よう〜へん」 = không thể ~ (「よう」 = よく, vốn nghĩa là “tốt, giỏi”; 「〜へん」 là phủ định; không phải nghĩa “hay ăn”). 「〜わ」: cuối câu, nhấn mạnh cảm xúc; ở Kansai cả nam và nữ đều dùng.",
+      "status": "ai_checked",
+      "source": "AI下書き+別AIの検査(資料の引用なし)",
+      "safety": false,
+      "actionVi": "Đừng ép ăn. Hỏi xem là do không thích, hay do món ăn cứng, khó nuốt, và ghi lại lượng còn thừa. Nếu họ khó nuốt hoặc nhiều lần ăn không hết, hãy báo cho điều dưỡng (hoặc trưởng ca)."
+    },
+    {
+      "id": "5-2",
+      "scene": 5,
+      "prompt": "ご飯、もうちょっと入れてくれへん?",
+      "answer": "ご飯をもう少し入れてくれない?",
+      "distractors": [
+        "ご飯をもう少し減らしてくれない?",
+        "ご飯はもう入れなくていい"
+      ],
+      "notes": "「もうちょっと」=もう少し(全国で使う)。「くれへん?」=〜てくれない?(お願い。「〜へん」=否定、関西弁)",
+      "action": "食事の量や制限がないか、記録やリーダーに確かめてから出す",
+      "explanation": "Cho tôi thêm một chút cơm được không? 「もうちょっと」 = thêm một chút (dùng trên toàn quốc). 「くれへん?」 = có thể ~ cho tôi không? (lời nhờ; 「〜へん」 là phủ định, tiếng Kansai).",
+      "status": "ai_checked",
+      "source": "AI下書き+別AIの検査(資料の引用なし)",
+      "safety": false,
+      "actionVi": "Kiểm tra hồ sơ hoặc hỏi trưởng ca xem họ có bị hạn chế lượng ăn không rồi mới cho thêm."
+    },
+    {
+      "id": "5-3",
+      "scene": 5,
+      "prompt": "ほんまおいしいなぁ、なんぼでも入るわ",
+      "answer": "本当においしい。いくらでも食べられる",
+      "distractors": [
+        "本当においしい。でももう食べられない",
+        "本当においしい。でも値段が高そう"
+      ],
+      "notes": "「ほんま」=本当(関西弁)。「なんぼ」=いくら(関西でよく使う。ほかの地域でも使う)。「なんぼでも」=いくらでも。「入る」=(お腹に)入る、食べられる。値段の話ではない。「〜なぁ」=〜ね(全国で使う)。「〜わ」=気持ちを込めて言い切る(全国でも使うが標準語では女性的。関西では男女とも使う)",
+      "action": "食事の量に制限がある人は、決まった量を守る",
+      "explanation": "Ngon thật đấy, ăn bao nhiêu cũng được. 「ほんま」 = thật (= 本当; tiếng Kansai). 「なんぼ」 = bao nhiêu (= いくら; hay dùng ở Kansai, vùng khác cũng dùng). 「なんぼでも」 = bao nhiêu cũng được. 「入る」 = vào bụng, ăn được. Không phải nói về giá tiền. 「〜なぁ」 = nhỉ (dùng trên toàn quốc). 「〜わ」: cuối câu, nhấn mạnh cảm xúc; ở Kansai cả nam và nữ đều dùng.",
+      "status": "ai_checked",
+      "source": "AI下書き+別AIの検査(資料の引用なし)",
+      "safety": false,
+      "actionVi": "Nếu người đó bị hạn chế lượng ăn, hãy giữ đúng lượng quy định."
+    },
+    {
+      "id": "5-4",
+      "scene": 5,
+      "prompt": "うち、魚あかんねん",
+      "answer": "私、魚はだめなんだ",
+      "distractors": [
+        "私、魚が大好きなんだ",
+        "うちの家には魚がないんだ"
+      ],
+      "notes": "「うち」=私(関西の女性がよく使う。「家」の意味のこともあるが、ここでは「私」)。「あかん」=だめ(関西弁)。「〜ねん」=〜んだ",
+      "action": "確かめるまでは魚を出さない。アレルギーか好き嫌いかを、記録やリーダーに確かめる。アレルギーなら絶対に出さない。まちがえて食べたときは、すぐ看護師に伝える",
+      "explanation": "Tôi không ăn được cá. 「うち」 = tôi (phụ nữ Kansai hay dùng; đôi khi nghĩa là “nhà”, nhưng ở đây là “tôi”). 「あかん」 = không được (tiếng Kansai). 「〜ねん」 = đuôi câu để giải thích, nhấn mạnh (= 〜んだ).",
+      "status": "ai_checked",
+      "source": "AI下書き+別AIの検査(資料の引用なし)",
+      "safety": true,
+      "actionVi": "Chưa xác nhận xong thì không cho ăn cá. Kiểm tra hồ sơ hoặc hỏi trưởng ca xem đó là dị ứng hay chỉ không thích. Nếu là dị ứng thì tuyệt đối không cho ăn. Nếu lỡ ăn nhầm, hãy báo ngay cho điều dưỡng."
+    },
+    {
+      "id": "5-5",
+      "scene": 5,
+      "prompt": "お茶、ぬくいのちょうだい",
+      "answer": "温かいお茶をちょうだい",
+      "distractors": [
+        "冷たいお茶をちょうだい",
+        "濃いお茶をちょうだい"
+      ],
+      "notes": "「ぬくい」=温かい(関西など西日本で使う)。「ちょうだい」=ください(全国で使う)",
+      "action": "熱すぎないか温度を確かめてから渡す(やけどに注意)",
+      "explanation": "Cho tôi trà ấm. 「ぬくい」 = ấm (= 温かい; dùng ở Kansai và miền Tây Nhật Bản). 「ちょうだい」 = cho tôi (dùng trên toàn quốc).",
+      "status": "ai_checked",
+      "source": "AI下書き+別AIの検査(資料の引用なし)",
+      "safety": false,
+      "actionVi": "Kiểm tra trà không quá nóng rồi mới đưa (cẩn thận bỏng)."
+    },
+    {
+      "id": "6-1",
+      "scene": 6,
+      "prompt": "これ、かたすぎて噛めへんわ",
+      "answer": "これは、かたすぎて噛めない",
+      "distractors": [
+        "これは、かたすぎるけど噛める",
+        "これは、やわらかすぎて噛めない"
+      ],
+      "notes": "「かたすぎて」=かたすぎて(全国で使う)。「噛めへん」=噛めない(「〜へん」=〜ない、関西弁)。「〜わ」=気持ちを込めて言い切る(全国でも使うが標準語では女性的。関西では男女とも使う)",
+      "action": "無理に食べさせない。看護師(またはリーダー)に伝え、食べ物の形(きざむ、やわらかくする)を相談する",
+      "explanation": "Món này cứng quá, tôi không nhai được. 「かたすぎて」 = cứng quá (dùng trên toàn quốc). 「噛めへん」 = không nhai được (「〜へん」 = không; tiếng Kansai). 「〜わ」: cuối câu, nhấn mạnh cảm xúc; ở Kansai cả nam và nữ đều dùng.",
+      "status": "ai_checked",
+      "source": "AI下書き+別AIの検査(資料の引用なし)",
+      "safety": true,
+      "actionVi": "Đừng ép ăn. Báo cho điều dưỡng (hoặc trưởng ca) để bàn về cách chế biến (thái nhỏ, làm mềm)."
+    },
+    {
+      "id": "6-2",
+      "scene": 6,
+      "prompt": "なんか喉につっかえるねん",
+      "answer": "なんだか喉につかえるんだ",
+      "distractors": [
+        "なんだか喉が渇いたんだ",
+        "何か喉にいいものがほしいんだ"
+      ],
+      "notes": "「なんか」=なんだか(全国で使う。ここでは「何?」と聞いているのではない)。「つっかえる」=食べ物が喉に引っかかる(全国で使う)。「〜ねん」=〜んだ(関西弁)",
+      "action": "すぐに食べるのを止めてもらい、むせ・咳・顔色を見る。苦しそうならその場を離れずに人を呼ぶ。落ち着いても記録し、看護師に伝える",
+      "explanation": "Không hiểu sao tôi thấy nghẹn ở cổ họng. 「なんか」 = không hiểu sao (dùng trên toàn quốc; không phải câu hỏi “cái gì?”). 「つっかえる」 = thức ăn bị mắc ở cổ họng (dùng trên toàn quốc). 「〜ねん」 = đuôi câu để giải thích, nhấn mạnh (= 〜んだ; tiếng Kansai).",
+      "status": "ai_checked",
+      "source": "AI下書き+別AIの検査(資料の引用なし)",
+      "safety": true,
+      "actionVi": "Cho dừng ăn ngay, quan sát xem có sặc, ho, sắc mặt thế nào. Nếu họ có vẻ khó thở, đừng rời đi mà gọi người hỗ trợ. Dù đã ổn lại cũng hãy ghi lại và báo cho điều dưỡng."
+    },
+    {
+      "id": "6-3",
+      "scene": 6,
+      "prompt": "味、薄いなぁ。醤油かけてくれへん?",
+      "answer": "味が薄い。醤油をかけてくれない?",
+      "distractors": [
+        "味が濃い。醤油はかけないで",
+        "味が薄い。もう下げてくれない?"
+      ],
+      "notes": "「〜なぁ」=〜ね(全国で使う)。「くれへん?」=〜てくれない?(関西弁のお願い。「〜へん」=否定)",
+      "action": "食事の決まり(ケアプラン、食事表)で塩分の制限を確かめる。制限がある、またはわからないときは勝手にかけず、看護師(またはリーダー)に相談する",
+      "explanation": "Nhạt quá. Cho thêm xì dầu được không? 「〜なぁ」 = nhỉ (dùng trên toàn quốc). 「くれへん?」 = có thể ~ cho tôi không? (lời nhờ kiểu Kansai; 「〜へん」 là phủ định).",
+      "status": "ai_checked",
+      "source": "AI下書き+別AIの検査(資料の引用なし)",
+      "safety": false,
+      "actionVi": "Kiểm tra kế hoạch chăm sóc hoặc bảng ăn xem họ có bị hạn chế muối không. Nếu có hoặc không rõ, đừng tự ý cho thêm mà hãy hỏi điều dưỡng (hoặc trưởng ca)."
+    },
+    {
+      "id": "6-4",
+      "scene": 6,
+      "prompt": "もうええわ、お腹いっぱいや",
+      "answer": "もういい、お腹がいっぱいだ",
+      "distractors": [
+        "もっとちょうだい、まだお腹いっぱいじゃない",
+        "これはいい味だ、お腹いっぱい食べたい"
+      ],
+      "notes": "「ええ」=いい(関西弁。「もうええ」=もう十分、いらない)。「や」=だ(関西弁)",
+      "action": "食べた量を記録する。いつもより少ない日が続くときは看護師(またはリーダー)に伝える",
+      "explanation": "Đủ rồi, tôi no rồi. 「ええ」 = được (= いい; tiếng Kansai. 「もうええ」 = đủ rồi, không cần nữa). 「や」 = là (= だ; tiếng Kansai).",
+      "status": "ai_checked",
+      "source": "AI下書き+別AIの検査(資料の引用なし)",
+      "safety": false,
+      "actionVi": "Ghi lại lượng đã ăn. Nếu nhiều ngày liền ăn ít hơn bình thường, hãy báo cho điều dưỡng (hoặc trưởng ca)."
+    },
+    {
+      "id": "6-5",
+      "scene": 6,
+      "prompt": "むせてしもて、しんどかったわ",
+      "answer": "むせてしまって、苦しかった",
+      "distractors": [
+        "むせなくなって、よかった",
+        "むせてしまって、恥ずかしかった"
+      ],
+      "notes": "「しもて」=しまって(関西弁)。「しんどい」=つらい、苦しい(関西でよく使い、今は全国でも使う)。「〜わ」=気持ちを込めて言い切る(全国でも使うが標準語では女性的。関西では男女とも使う)",
+      "action": "声が出ない・咳ができないときは窒息のおそれ:すぐ人を呼び、看護師に伝える。咳が出ているときは、少し前かがみにして咳を出しやすくする。止まらない・苦しそう・顔色が悪いときは、その場を離れずにナースコールで人を呼ぶ。落ち着いたあとも、むせたことを記録し看護師に伝える",
+      "explanation": "Tôi bị sặc, mệt quá. 「しもて」 = lỡ ~ mất rồi (= しまって; tiếng Kansai). 「しんどい」 = mệt, khó chịu (hay dùng ở Kansai, nay dùng cả toàn quốc). 「〜わ」: cuối câu, nhấn mạnh cảm xúc; ở Kansai cả nam và nữ đều dùng.",
+      "status": "ai_checked",
+      "source": "AI下書き+別AIの検査(資料の引用なし)",
+      "safety": true,
+      "actionVi": "Nếu họ không nói được hoặc không ho được, có thể bị nghẹt thở: hãy gọi người ngay và báo cho điều dưỡng. Nếu vẫn còn ho, cho họ hơi cúi người về trước để dễ ho ra. Nếu ho không dứt, có vẻ khó thở hoặc sắc mặt xấu, đừng rời đi, hãy bấm chuông gọi người. Dù đã ổn lại, cũng hãy ghi lại việc bị sặc và báo cho điều dưỡng."
+    },
+    {
+      "id": "7-1",
+      "scene": 7,
+      "prompt": "喉からからや、水ちょうだい",
+      "answer": "喉がからからだ、水をちょうだい",
+      "distractors": [
+        "喉がからからだったけど、もう水はいい",
+        "喉がからからなの? 水をあげようか"
+      ],
+      "notes": "「からから」=とても渇いている(全国で使う)。「や」=だ(関西弁)。「ちょうだい」=ください(全国で使う)",
+      "action": "水分の制限やとろみが必要かを記録で確かめてから、飲み物を出す。飲んだ量を記録し、強い渇きが続くときは看護師(またはリーダー)に伝える",
+      "explanation": "Cổ họng khô khốc rồi, cho tôi nước. 「からから」 = khô khốc, rất khát (dùng trên toàn quốc). 「や」 = đuôi câu khẳng định (= だ; tiếng Kansai). 「ちょうだい」 = cho tôi (dùng trên toàn quốc).",
+      "status": "ai_checked",
+      "source": "AI下書き+別AIの検査(資料の引用なし)",
+      "safety": false,
+      "actionVi": "Kiểm tra hồ sơ xem họ có bị hạn chế lượng nước hoặc cần làm sánh (とろみ) không, rồi đưa đồ uống. Ghi lại lượng đã uống; nếu tình trạng khát nhiều kéo dài, hãy báo cho điều dưỡng (hoặc trưởng ca)."
+    },
+    {
+      "id": "7-2",
+      "scene": 7,
+      "prompt": "水、いらんわ。トイレ近なるし",
+      "answer": "水はいらない。トイレが近くなるから",
+      "distractors": [
+        "水がほしい。トイレの近くで飲むから",
+        "水はいらない。さっきトイレに行ったから"
+      ],
+      "notes": "「いらん」=いらない(関西でよく使う)。「近なる」=近くなる(関西弁)。「トイレが近い」=トイレによく行きたくなる(全国で使う)。「〜し」=〜から(理由。全国でも使う話し言葉)",
+      "action": "水分の制限がなければ、脱水にならないよう少しずつ・好きな飲み物・ゼリーなどで勧める。飲んだ量を記録し、トイレを気にして飲まないことも看護師(またはリーダー)に伝える",
+      "explanation": "Tôi không cần nước. Uống vào lại hay đi vệ sinh. 「いらん」 = không cần (hay dùng ở Kansai). 「近なる」 = trở nên gần (= 近くなる; tiếng Kansai). 「トイレが近い」 = hay đi tiểu (dùng trên toàn quốc). 「〜し」 = vì (lý do; dùng cả trên toàn quốc).",
+      "status": "ai_checked",
+      "source": "AI下書き+別AIの検査(資料の引用なし)",
+      "safety": true,
+      "actionVi": "Nếu không bị hạn chế nước, mời uống từng chút một bằng đồ uống họ thích hoặc thạch để tránh mất nước. Ghi lại lượng đã uống, và báo cho điều dưỡng (hoặc trưởng ca) việc họ không uống vì ngại đi vệ sinh."
+    },
+    {
+      "id": "7-3",
+      "scene": 7,
+      "prompt": "お茶、ちょっとでええで",
+      "answer": "お茶は少しでいいよ",
+      "distractors": [
+        "お茶は、ちょっと待ってね",
+        "お茶は、たくさんがいいよ"
+      ],
+      "notes": "「ええ」=いい(関西弁)。「〜で」=〜よ(関西弁の文末。場所や手段の「で」ではない)",
+      "action": "少しずつ回数を分けて飲んでもらい、飲んだ量を記録する。1日の量が少ない日が続くときは看護師(またはリーダー)に伝える",
+      "explanation": "Trà chỉ cần một chút thôi. 「ええ」 = được (= いい; tiếng Kansai). 「〜で」 = nhé, đấy (= 〜よ; cuối câu kiểu Kansai, không phải trợ từ chỉ nơi chốn).",
+      "status": "ai_checked",
+      "source": "AI下書き+別AIの検査(資料の引用なし)",
+      "safety": false,
+      "actionVi": "Cho uống từng chút một, chia làm nhiều lần, và ghi lại lượng đã uống. Nếu nhiều ngày liền uống ít, hãy báo cho điều dưỡng (hoặc trưởng ca)."
+    },
+    {
+      "id": "7-4",
+      "scene": 7,
+      "prompt": "これ、よう冷えてておいしいわ",
+      "answer": "これはよく冷えていて、おいしい",
+      "distractors": [
+        "これは、あまり冷えていないけど、おいしい",
+        "これは、冷えすぎていて、おいしくない"
+      ],
+      "notes": "「よう」=よく(関西など西日本の言い方。ここでは「よく〜できない」の意味ではない)。「冷えてて」=冷えていて(全国で使うくだけた言い方)。「〜わ」=気持ちを込めて言い切る(全国でも使うが標準語では女性的。関西では男女とも使う)",
+      "action": "",
+      "explanation": "Cái này được ướp lạnh kỹ, mát lạnh ngon quá. 「よう」 = rất, kỹ (= よく; cách nói Kansai và miền Tây Nhật Bản; ở đây không phải nghĩa “không thể”). 「冷えてて」 = đang lạnh (= 冷えていて; cách nói thân mật dùng trên toàn quốc). 「〜わ」: cuối câu, nhấn mạnh cảm xúc; ở Kansai cả nam và nữ đều dùng.",
+      "status": "ai_checked",
+      "source": "AI下書き+別AIの検査(資料の引用なし)",
+      "safety": false
+    },
+    {
+      "id": "7-5",
+      "scene": 7,
+      "prompt": "そないぎょうさん、よう飲まんわ",
+      "answer": "そんなにたくさん、飲めない",
+      "distractors": [
+        "そんなにたくさん、よく飲めるね",
+        "もっとたくさん、飲ませてほしい"
+      ],
+      "notes": "「そない」=そんなに(関西弁)。「ぎょうさん」=たくさん(関西弁)。「よう〜ん」=(とても)〜できない(「よく飲む」の意味ではない)",
+      "action": "量を減らし、回数を分けて勧める(水分の制限やとろみが必要かは記録で確かめる)。1日に飲んだ量が少ないときは看護師(またはリーダー)に伝える",
+      "explanation": "Nhiều thế thì tôi không uống nổi. 「そない」 = đến thế (= そんなに; tiếng Kansai). 「ぎょうさん」 = nhiều (= たくさん; tiếng Kansai). 「よう〜ん」 = không thể ~ (không phải nghĩa “hay uống”).",
+      "status": "ai_checked",
+      "source": "AI下書き+別AIの検査(資料の引用なし)",
+      "safety": true,
+      "actionVi": "Giảm lượng mỗi lần, chia ra nhiều lần để mời uống (kiểm tra hồ sơ xem có bị hạn chế nước hoặc cần làm sánh không). Nếu tổng lượng uống trong ngày ít, hãy báo cho điều dưỡng (hoặc trưởng ca)."
+    },
+    {
+      "id": "8-1",
+      "scene": 8,
+      "prompt": "薬、もう飲んだで",
+      "answer": "薬はもう飲んだよ",
+      "distractors": [
+        "薬をもう飲んでね",
+        "薬は、もう飲まないで"
+      ],
+      "notes": "「〜で」=〜よ(関西弁の文末)",
+      "action": "本人の言葉だけで決めず、服薬の記録を確かめる。わからないときは飲ませず、看護師に確認する(2回飲む事故を防ぐ)",
+      "explanation": "Tôi uống thuốc rồi mà. 「〜で」 = đấy, mà (= 〜よ; cuối câu kiểu Kansai).",
+      "status": "ai_checked",
+      "source": "AI下書き+別AIの検査(資料の引用なし)",
+      "safety": true,
+      "actionVi": "Đừng chỉ dựa vào lời họ nói, hãy kiểm tra sổ ghi uống thuốc. Nếu không rõ thì đừng cho uống mà hỏi điều dưỡng (để tránh uống hai lần)."
+    },
+    {
+      "id": "8-2",
+      "scene": 8,
+      "prompt": "こんな苦いの、よう飲まんわ",
+      "answer": "こんなに苦いのは、飲めない",
+      "distractors": [
+        "こんなに苦いのに、よく飲めた",
+        "苦いけれど、ちゃんと飲める"
+      ],
+      "notes": "「よう〜ん」=(とても)〜できない(「よう」=よく。「よく飲んだ」の意味ではない)。「〜わ」=気持ちを込めて言い切る(全国でも使うが標準語では女性的。関西では男女とも使う)",
+      "action": "無理に飲ませない。薬を砕く・混ぜるなどは自分で決めず、看護師に相談する。飲めなかったことを記録する",
+      "explanation": "Thuốc đắng thế này tôi không uống nổi. 「よう〜ん」 = không thể ~ (「よう」 = よく; không phải nghĩa “uống giỏi”). 「〜わ」: cuối câu, nhấn mạnh cảm xúc; ở Kansai cả nam và nữ đều dùng.",
+      "status": "ai_checked",
+      "source": "AI下書き+別AIの検査(資料の引用なし)",
+      "safety": false,
+      "actionVi": "Đừng ép uống. Không tự ý nghiền hay trộn thuốc, hãy hỏi ý kiến điều dưỡng. Ghi lại việc họ không uống được."
+    },
+    {
+      "id": "8-3",
+      "scene": 8,
+      "prompt": "この薬飲んだら、なんやふらふらすんねん",
+      "answer": "この薬を飲むと、なんだかふらふらするんだ",
+      "distractors": [
+        "この薬を飲んだら、ふらふらしなくなるんだ",
+        "この薬を飲んでも、ふらふらしないんだ"
+      ],
+      "notes": "「なんや」=なんだか(ここでは「何?」と聞いているのではない)。「すんねん」=するんだ(関西弁)",
+      "action": "まず座ってもらい、転ばないよう見守る。すぐに看護師に伝える(薬の副作用のことがある)。薬を止めるかどうかは自分で決めない",
+      "explanation": "Cứ uống thuốc này là tôi thấy chóng mặt, loạng choạng. 「なんや」 = không hiểu sao (không phải câu hỏi “cái gì?”). 「すんねん」 = (tôi) thấy ~ (= するんだ; tiếng Kansai).",
+      "status": "ai_checked",
+      "source": "AI下書き+別AIの検査(資料の引用なし)",
+      "safety": true,
+      "actionVi": "Trước tiên cho họ ngồi xuống, trông chừng để không bị ngã, và báo ngay cho điều dưỡng (có thể là tác dụng phụ của thuốc). Không tự quyết định ngừng thuốc."
+    },
+    {
+      "id": "8-4",
+      "scene": 8,
+      "prompt": "錠剤、喉にひっかかってかなわん",
+      "answer": "錠剤が喉にひっかかって、困る",
+      "distractors": [
+        "錠剤が喉にひっかかっても、平気だ",
+        "錠剤が喉にひっかかったけど、もう取れた"
+      ],
+      "notes": "「かなわん」=たまらない、困る(「かなわない」は全国で使い、打ち消しを「〜ん」と言う形が関西など西日本の言い方)",
+      "action": "まず、むせ・息苦しさ・声の変化がないか見る。苦しそうならその場を離れずにすぐ看護師を呼ぶ。自分で薬を砕かず、飲み方を看護師に相談する",
+      "explanation": "Viên thuốc bị mắc ở cổ họng, khổ quá. 「かなわん」 = chịu không nổi, khổ quá (「かなわない」 dùng trên toàn quốc; dạng phủ định 「〜ん」 là cách nói Kansai, miền Tây Nhật Bản).",
+      "status": "ai_checked",
+      "source": "AI下書き+別AIの検査(資料の引用なし)",
+      "safety": true,
+      "actionVi": "Trước tiên xem họ có sặc, khó thở hay thay đổi giọng nói không. Nếu họ có vẻ khó thở, đừng rời đi mà gọi điều dưỡng ngay. Không tự ý nghiền thuốc; hãy hỏi điều dưỡng về cách uống."
+    },
+    {
+      "id": "8-5",
+      "scene": 8,
+      "prompt": "あとで飲むし、そこ置いといてや",
+      "answer": "あとで飲むから、そこに置いておいてね",
+      "distractors": [
+        "あとで飲むから、そこから持っていってね",
+        "もう飲んだから、そこに置かないでね"
+      ],
+      "notes": "「〜し」=〜から(理由。全国でも使う話し言葉)。「置いといて」=置いておいて(全国で使うくだけた言い方)。「〜てや」=〜てね(関西弁のお願い)",
+      "action": "薬は置いていかない(飲み忘れや、ほかの人がまちがえて飲む危険)。いったん預かり、時間をおいてもう一度勧める。飲めないときは看護師に伝える",
+      "explanation": "Lát nữa tôi uống, cứ để đó cho tôi nhé. 「〜し」 = vì (lý do; dùng cả trên toàn quốc). 「置いといて」 = để đó (= 置いておいて; cách nói thân mật dùng trên toàn quốc). 「〜てや」 = nhé (lời nhờ kiểu Kansai).",
+      "status": "ai_checked",
+      "source": "AI下書き+別AIの検査(資料の引用なし)",
+      "safety": false,
+      "actionVi": "Không để thuốc lại đó (có thể quên uống hoặc người khác uống nhầm). Tạm cầm thuốc lại, một lúc sau mời uống lại. Nếu họ không uống được, hãy báo cho điều dưỡng."
+    },
+    {
+      "id": "9-1",
+      "scene": 9,
+      "prompt": "お湯、熱すぎるわ。ぬるうしてくれへん?",
+      "answer": "お湯が熱すぎる。ぬるくしてくれない?",
+      "distractors": [
+        "お湯がぬるすぎる。熱くしてくれない?",
+        "お湯がちょうどいい。このままにしてくれない?"
+      ],
+      "notes": "「ぬるう」=ぬるく(関西など西日本の言い方)。「くれへん?」=〜てくれない?(お願い。「〜へん」=否定、関西弁)",
+      "action": "お湯をかけるのを止め、すぐに温度を下げて湯温計で確かめる。肌が赤くなっていたら冷やして、看護師に伝える",
+      "explanation": "Nước nóng quá. Làm nguội bớt cho tôi được không? 「ぬるう」 = nguội bớt, ấm thôi (= ぬるく; cách nói Kansai). 「くれへん?」 = có thể ~ cho tôi không?",
+      "status": "ai_checked",
+      "source": "AI下書き+別AIの検査(資料の引用なし)",
+      "safety": true,
+      "actionVi": "Ngừng dội nước, hạ nhiệt độ ngay và kiểm tra bằng nhiệt kế. Nếu da bị đỏ, hãy làm mát và báo cho điều dưỡng."
+    },
+    {
+      "id": "9-2",
+      "scene": 9,
+      "prompt": "さぶいさぶい、はよ湯ぅかけて",
+      "answer": "寒い寒い、早くお湯をかけて",
+      "distractors": [
+        "暑い暑い、早く水をかけて",
+        "寒い寒い、もうお風呂から出たい"
+      ],
+      "notes": "「さぶい」=寒い(関西などで使う)。「はよ」=早く(関西弁)。「湯ぅ」=湯(1文字の言葉を伸ばして言う)",
+      "action": "湯温を確かめてから、足元から順にお湯をかけて温める。震えが止まらない、顔色が悪いときは看護師に伝える(次からは脱衣所と浴室を先に温めておく)",
+      "explanation": "Lạnh quá lạnh quá, dội nước nóng cho tôi nhanh lên. 「さぶい」 = lạnh (= 寒い; dùng ở Kansai và một số vùng). 「はよ」 = nhanh lên (= 早く; tiếng Kansai). 「湯ぅ」 = nước nóng (kéo dài âm của từ chỉ có một âm tiết).",
+      "status": "ai_checked",
+      "source": "AI下書き+別AIの検査(資料の引用なし)",
+      "safety": true,
+      "actionVi": "Kiểm tra nhiệt độ nước rồi dội từ chân lên để làm ấm. Nếu họ run mãi không dứt hoặc sắc mặt xấu, hãy báo cho điều dưỡng (lần sau hãy làm ấm phòng thay đồ và phòng tắm trước)."
+    },
+    {
+      "id": "9-3",
+      "scene": 9,
+      "prompt": "なんやのぼせてきたわ、頭がぼーっとする",
+      "answer": "なんだかのぼせてきた、頭がぼーっとする",
+      "distractors": [
+        "もうのぼせは治った、頭はすっきりした",
+        "何? のぼせてきたの? 頭がぼーっとする?"
+      ],
+      "notes": "「なんや」=なんだか(関西弁。ここでは「何?」と聞いているのではない)。「のぼせる」=お湯で体が熱くなりすぎて、頭がぼんやりする(全国で使う)。「〜わ」=気持ちを込めて言い切る(全国でも使うが標準語では女性的。関西では男女とも使う)",
+      "action": "その場を離れずに人を呼ぶ。一人で立たせない。浴槽の栓を抜いてお湯を減らし、二人以上で支えて出す。涼しい所で横にする。意識がはっきりしていれば少しずつ水分をとってもらう。すぐ看護師に伝える",
+      "explanation": "Tự nhiên tôi thấy choáng vì nóng, đầu óc lơ mơ. 「なんや」 = tự nhiên, không hiểu sao (tiếng Kansai; không phải câu hỏi “cái gì?”). 「のぼせる」 = cơ thể bị nóng quá khi tắm, đầu choáng váng (dùng trên toàn quốc). 「〜わ」: cuối câu, nhấn mạnh cảm xúc; ở Kansai cả nam và nữ đều dùng.",
+      "status": "ai_checked",
+      "source": "AI下書き+別AIの検査(資料の引用なし)",
+      "safety": true,
+      "actionVi": "Không rời đi, gọi thêm người hỗ trợ ngay. Không để họ tự đứng dậy. Rút nút bồn cho nước rút bớt, hai người trở lên cùng đỡ họ ra. Cho nằm ở chỗ mát. Nếu họ tỉnh táo thì cho uống nước từng chút một. Báo ngay cho điều dưỡng."
+    },
+    {
+      "id": "9-4",
+      "scene": 9,
+      "prompt": "背中、もうちょっとごしごししてぇな",
+      "answer": "背中をもう少し、しっかりこすってね",
+      "distractors": [
+        "背中を、もう少しやさしくなでてね",
+        "背中は、もうこすらないでね"
+      ],
+      "notes": "「ごしごし」=強くこする様子(全国で使う)。「〜てぇな」=〜てよ、〜てね(関西弁の親しいお願い)",
+      "action": "肌の弱い人もいるので、力を入れすぎず、赤くならないか見ながら洗う",
+      "explanation": "Kỳ lưng mạnh thêm một chút nhé. 「ごしごし」 = kỳ cọ mạnh (dùng trên toàn quốc). 「〜てぇな」 = nhé, đi mà (lời nhờ kiểu Kansai).",
+      "status": "ai_checked",
+      "source": "AI下書き+別AIの検査(資料の引用なし)",
+      "safety": false,
+      "actionVi": "Có người da yếu, nên đừng chà quá mạnh; vừa kỳ vừa xem da có bị đỏ không."
+    },
+    {
+      "id": "9-5",
+      "scene": 9,
+      "prompt": "今日は風呂、入らへん",
+      "answer": "今日はお風呂に入らない",
+      "distractors": [
+        "今日はお風呂に入りたい",
+        "今日はお風呂にもう入った"
+      ],
+      "notes": "「入らへん」=入らない(「〜へん」=否定、関西弁。語尾を上げて「入らへん?」と言うと「入らない?」というさそいになる)",
+      "action": "無理に入れない。寒い・体調が悪い・恥ずかしいなど理由を聞く。体調が悪そうなら看護師に伝え、断るのが続くときはリーダーに相談する",
+      "explanation": "Hôm nay tôi không tắm. 「入らへん」 = không vào, không tắm (「〜へん」 là phủ định; tiếng Kansai).",
+      "status": "ai_checked",
+      "source": "AI下書き+別AIの検査(資料の引用なし)",
+      "safety": false,
+      "actionVi": "Đừng ép tắm. Hỏi lý do (lạnh, mệt, xấu hổ…). Nếu họ có vẻ không khỏe, hãy báo cho điều dưỡng; nếu họ từ chối nhiều lần, hãy hỏi ý kiến trưởng ca."
+    },
+    {
+      "id": "10-1",
+      "scene": 10,
+      "prompt": "そない急かさんといて、怖いがな",
+      "answer": "そんなに急がせないで、怖いじゃない",
+      "distractors": [
+        "もっと急いで、怖いから早く終わらせて",
+        "急がせてごめんね、怖かった?"
+      ],
+      "notes": "「そない」=そんなに(関西弁)。「急かさんといて」=急がせないで(「〜んといて」=〜ないで、関西弁)。「〜がな」=〜じゃないか(関西弁)",
+      "action": "動きを止めて声をかけ、これから何をするか一つずつ説明しながら、ゆっくり行う",
+      "explanation": "Đừng giục tôi như thế, tôi sợ mà. 「そない」 = như thế (= そんなに; tiếng Kansai). 「急かさんといて」 = đừng giục (「〜んといて」 = đừng ~; tiếng Kansai). 「〜がな」 = mà, chứ còn gì (tiếng Kansai).",
+      "status": "ai_checked",
+      "source": "AI下書き+別AIの検査(資料の引用なし)",
+      "safety": true,
+      "actionVi": "Dừng lại, nói chuyện với họ, giải thích từng bước sẽ làm gì và làm thật chậm."
+    },
+    {
+      "id": "10-2",
+      "scene": 10,
+      "prompt": "足、痛うて立たれへん",
+      "answer": "足が痛くて、立てない",
+      "distractors": [
+        "足が痛いから、立ちたくない",
+        "足は痛いけれど、自分で立てる"
+      ],
+      "notes": "「痛うて」=痛くて(関西など西日本の言い方)。「立たれへん」=立てない(「立たれる」=立てる、「〜へん」=〜ない、関西弁)",
+      "action": "無理に立たせない。どこが痛いか聞き、腫れやあざを見て、すぐに看護師に伝える",
+      "explanation": "Chân tôi đau, không đứng dậy được. 「痛うて」 = đau (= 痛くて; cách nói Kansai). 「立たれへん」 = không đứng được (「立たれる」 = đứng được, 「〜へん」 = không; tiếng Kansai).",
+      "status": "ai_checked",
+      "source": "AI下書き+別AIの検査(資料の引用なし)",
+      "safety": true,
+      "actionVi": "Đừng ép đứng dậy. Hỏi đau ở đâu, xem có sưng hay bầm tím không, và báo ngay cho điều dưỡng."
+    },
+    {
+      "id": "10-3",
+      "scene": 10,
+      "prompt": "ゆっくり動かしてや",
+      "answer": "ゆっくり動かしてね",
+      "distractors": [
+        "ゆっくり動かしてあげる",
+        "ゆっくり動かさないで"
+      ],
+      "notes": "「〜てや」=〜てね(関西弁のお願い)",
+      "action": "声をかけ、本人のペースに合わせてゆっくり動かす",
+      "explanation": "Đỡ tôi chậm chậm thôi nhé. 「〜てや」 = nhé (lời nhờ kiểu Kansai).",
+      "status": "ai_checked",
+      "source": "AI下書き+別AIの検査(資料の引用なし)",
+      "safety": false,
+      "actionVi": "Vừa nói chuyện vừa di chuyển chậm, theo tốc độ của họ."
+    },
+    {
+      "id": "10-4",
+      "scene": 10,
+      "prompt": "ブレーキ、かかってへんのちゃうか",
+      "answer": "ブレーキがかかってないんじゃない?",
+      "distractors": [
+        "ブレーキはちゃんとかかっているね",
+        "ブレーキをかけないでくれない?"
+      ],
+      "notes": "「かかってへん」=かかっていない(「〜てへん」=〜ていない、関西弁)。「〜ちゃうか」=〜じゃないか(関西弁)",
+      "action": "必ず両方のブレーキを確かめ、かかっていなければかけてから移乗する。教えてくれたことにお礼を言う",
+      "explanation": "Chưa gài phanh phải không? 「かかってへん」 = chưa gài (「〜てへん」 = chưa ~; tiếng Kansai). 「〜ちゃうか」 = chẳng phải ~ sao (tiếng Kansai).",
+      "status": "ai_checked",
+      "source": "AI下書き+別AIの検査(資料の引用なし)",
+      "safety": true,
+      "actionVi": "Luôn kiểm tra cả hai phanh; nếu chưa gài thì gài vào rồi mới chuyển người. Cảm ơn họ đã nhắc."
+    },
+    {
+      "id": "10-5",
+      "scene": 10,
+      "prompt": "お尻、ずり落ちてきてるわ。座り直さしてくれへん?",
+      "answer": "お尻がずり落ちてきた。座り直させてくれない?",
+      "distractors": [
+        "お尻は落ちていない。座り直さなくていい",
+        "お尻が痛い。もう座らせないでくれない?"
+      ],
+      "notes": "「ずり落ちる」=少しずつ下へずれる(全国で使う)。「座り直さして」=座り直させて(関西などでよく使う)。「くれへん?」=〜てくれない?(「〜へん」=否定、関西弁)",
+      "action": "施設のやり方(二人で行う、など)で座り直す。ずり落ちると転落の危険がある。一人で無理に引き上げず、必要なら人を呼ぶ",
+      "explanation": "Mông tôi bị tuột xuống rồi. Giúp tôi ngồi lại cho ngay được không? 「ずり落ちる」 = tuột dần xuống (dùng trên toàn quốc). 「座り直さして」 = cho tôi ngồi lại (= 座り直させて; hay dùng ở Kansai). 「くれへん?」 = có thể ~ cho tôi không? (「〜へん」 là phủ định, tiếng Kansai).",
+      "status": "ai_checked",
+      "source": "AI下書き+別AIの検査(資料の引用なし)",
+      "safety": true,
+      "actionVi": "Giúp ngồi lại theo cách của cơ sở (ví dụ hai người cùng làm). Nếu bị tuột xuống có thể bị ngã. Đừng cố kéo lên một mình; nếu cần, hãy gọi thêm người."
+    },
+    {
+      "id": "11-1",
+      "scene": 11,
+      "prompt": "ちょっと休まして。えらいわ",
+      "answer": "少し休ませて。疲れた",
+      "distractors": [
+        "もっと歩かせて。元気だ",
+        "少し休ませて。偉いね"
+      ],
+      "notes": "「休まして」=休ませて(関西でよく使う)。「えらい」=疲れた、しんどい(関西など西日本の言い方。「偉い」の意味ではない)",
+      "action": "近くのいすに座ってもらう。息切れや顔色を見て、いつもより疲れやすいときは看護師(またはリーダー)に伝える。胸の痛みや息苦しさがあるときは、すぐ看護師に伝える",
+      "explanation": "Cho tôi nghỉ một chút. Mệt quá. 「休まして」 = cho nghỉ (= 休ませて; tiếng Kansai). 「えらい」 = mệt (tiếng Kansai; không phải nghĩa “giỏi”).",
+      "status": "ai_checked",
+      "source": "AI下書き+別AIの検査(資料の引用なし)",
+      "safety": true,
+      "actionVi": "Cho họ ngồi xuống ghế gần đó. Xem họ có thở dốc không, sắc mặt thế nào; nếu họ mệt nhanh hơn bình thường, hãy báo cho điều dưỡng (hoặc trưởng ca). Nếu đau ngực hoặc khó thở, hãy báo ngay cho điều dưỡng."
+    },
+    {
+      "id": "11-2",
+      "scene": 11,
+      "prompt": "足がもつれて、こけそうや",
+      "answer": "足がもつれて、転びそうだ",
+      "distractors": [
+        "足がもつれて、靴が脱げそうだ",
+        "足が軽くて、走れそうだ"
+      ],
+      "notes": "「こける」=転ぶ(全国でも使うが、関西でよく使う)。「や」=だ(関西弁)。「もつれる」=足がうまく動かない(全国で使う)",
+      "action": "すぐに体を支えて止まり、座ってもらう。支えきれないときは無理をせず、ゆっくり床に座らせる。人を呼び、看護師に伝える",
+      "explanation": "Chân tôi bước không vững, sắp ngã rồi. 「こける」 = ngã (= 転ぶ; dùng cả toàn quốc, ở Kansai hay dùng). 「や」 = đuôi câu khẳng định (= だ; tiếng Kansai). 「もつれる」 = chân líu lại, bước không vững (dùng trên toàn quốc).",
+      "status": "ai_checked",
+      "source": "AI下書き+別AIの検査(資料の引用なし)",
+      "safety": true,
+      "actionVi": "Đỡ người họ ngay, dừng lại và cho ngồi xuống. Nếu không đỡ nổi, đừng cố mà hãy từ từ cho họ ngồi xuống sàn. Gọi người và báo cho điều dưỡng."
+    },
+    {
+      "id": "11-3",
+      "scene": 11,
+      "prompt": "杖、どこに置いたんやろ",
+      "answer": "杖を、どこに置いたんだろう",
+      "distractors": [
+        "杖を、どこかに置こう",
+        "杖を、どこに置いたか知っている"
+      ],
+      "notes": "「〜やろ」=〜だろう(関西弁)。「置いたん」=置いたの(全国で使うくだけた言い方)",
+      "action": "杖なしで歩き出さないよう、その場で座って待ってもらい、一緒に探す",
+      "explanation": "Cây gậy tôi để đâu rồi nhỉ. 「〜やろ」 = nhỉ, chắc là (= 〜だろう; tiếng Kansai). 「置いたん」 = đã để (cách nói thân mật dùng trên toàn quốc).",
+      "status": "ai_checked",
+      "source": "AI下書き+別AIの検査(資料の引用なし)",
+      "safety": false,
+      "actionVi": "Để họ không đi khi không có gậy, mời họ ngồi chờ tại chỗ và cùng tìm."
+    },
+    {
+      "id": "11-4",
+      "scene": 11,
+      "prompt": "ほな、ぼちぼち行こか",
+      "answer": "それじゃ、そろそろ行こうか",
+      "distractors": [
+        "それじゃ、急いで走ろうか",
+        "それじゃ、まだここにいようか"
+      ],
+      "notes": "「ほな」=それじゃ(関西弁)。「ぼちぼち」=この文では「そろそろ」(関西でよく使う。ほかに「少しずつ」「まあまあ」の意味もある)。「行こか」=行こうか(関西でよく使う縮めた言い方)",
+      "action": "立ち上がるときにふらつかないか、そばで見守る",
+      "explanation": "Vậy thì, mình đi thôi nhé (đến lúc đi rồi). 「ほな」 = vậy thì (= それじゃ; tiếng Kansai). 「ぼちぼち」 = ở câu này là “sắp, đến lúc” (hay dùng ở Kansai; còn có nghĩa “từ từ”, “tàm tạm”). 「行こか」 = đi nhé (= 行こうか; cách nói rút gọn hay dùng ở Kansai).",
+      "status": "ai_checked",
+      "source": "AI下書き+別AIの検査(資料の引用なし)",
+      "safety": false,
+      "actionVi": "Đứng bên cạnh trông chừng xem họ có loạng choạng khi đứng dậy không."
+    },
+    {
+      "id": "11-5",
+      "scene": 11,
+      "prompt": "おおきに、ここまででええわ",
+      "answer": "ありがとう、ここまででいい",
+      "distractors": [
+        "ありがとう、もっと先まで行きたい",
+        "大きいね、ここはいい部屋だ"
+      ],
+      "notes": "「おおきに」=ありがとう(関西弁)。「ええ」=いい(関西弁)",
+      "action": "いすやベッドに着くまで見守る。転ぶ危険がある人には、そのままそばにつく。断られたときはリーダーに伝える",
+      "explanation": "Cảm ơn nhé, đến đây là được rồi. 「おおきに」 = cảm ơn (tiếng Kansai). 「ええ」 = được (= いい; tiếng Kansai).",
+      "status": "ai_checked",
+      "source": "AI下書き+別AIの検査(資料の引用なし)",
+      "safety": false,
+      "actionVi": "Trông chừng đến khi họ ngồi xuống ghế hoặc giường. Nếu người đó có nguy cơ ngã, hãy tiếp tục đi bên cạnh; nếu họ từ chối, hãy báo cho trưởng ca."
+    },
+    {
+      "id": "12-1",
+      "scene": 12,
+      "prompt": "体がだるうて、かなわんわ",
+      "answer": "体がだるくて、たまらない",
+      "distractors": [
+        "体がだるいけど、かまわない",
+        "体が軽くて、たまらなくいい"
+      ],
+      "notes": "「だるうて」=だるくて(関西など西日本の言い方)。「かなわん」=たまらない、つらい(「かなわない」は全国で使い、「〜ん」の形が関西などの言い方)。「〜わ」=気持ちを込めて言い切る(全国でも使うが標準語では女性的。関西では男女とも使う)",
+      "action": "熱や血圧を測り、いつもと違うところと一緒に看護師(またはリーダー)に伝える",
+      "explanation": "Người tôi uể oải, mệt quá chịu không nổi. 「だるうて」 = uể oải (= だるくて; cách nói Kansai, miền Tây Nhật Bản). 「かなわん」 = chịu không nổi (dạng 「〜ん」 là cách nói Kansai). 「〜わ」: cuối câu, nhấn mạnh cảm xúc; ở Kansai cả nam và nữ đều dùng.",
+      "status": "ai_checked",
+      "source": "AI下書き+別AIの検査(資料の引用なし)",
+      "safety": true,
+      "actionVi": "Đo nhiệt độ, huyết áp và báo cho điều dưỡng (hoặc trưởng ca), kèm theo những điểm khác thường."
+    },
+    {
+      "id": "12-2",
+      "scene": 12,
+      "prompt": "熱あるんちゃうかな、顔が熱いねん",
+      "answer": "熱があるんじゃないかな、顔が熱いんだ",
+      "distractors": [
+        "熱はない、顔が熱いだけだ",
+        "熱があったけど、もう顔は熱くない"
+      ],
+      "notes": "「〜ちゃうかな」=〜じゃないかな(関西弁)。「〜ねん」=〜んだ(関西弁)",
+      "action": "熱を測り、看護師(またはリーダー)に伝える",
+      "explanation": "Hình như tôi bị sốt, mặt nóng lắm. 「〜ちゃうかな」 = hình như ~ thì phải (tiếng Kansai). 「〜ねん」 = đuôi câu để giải thích, nhấn mạnh (= 〜んだ) (tiếng Kansai).",
+      "status": "ai_checked",
+      "source": "AI下書き+別AIの検査(資料の引用なし)",
+      "safety": true,
+      "actionVi": "Đo nhiệt độ và báo cho điều dưỡng (hoặc trưởng ca)."
+    },
+    {
+      "id": "12-3",
+      "scene": 12,
+      "prompt": "なんや気分悪いねん、もどしそうや",
+      "answer": "なんだか気分が悪いんだ、吐きそうだ",
+      "distractors": [
+        "なんだか気分がいいんだ、戻りたいんだ",
+        "なんだか気分が悪いんだ、部屋に戻りたいんだ"
+      ],
+      "notes": "「なんや」=なんだか(関西弁)。「気分悪い」=気分が悪い(全国で使う)。「〜ねん」=〜んだ(関西弁)。「もどす」=吐く(全国で使う)。「や」=だ(関西弁)",
+      "action": "吐いたものが喉につまらないよう、顔を横に向けるか体を起こす。その場を離れずに人を呼び、すぐに看護師に伝える",
+      "explanation": "Không hiểu sao tôi thấy khó chịu, buồn nôn quá. 「なんや」 = không hiểu sao (tiếng Kansai). 「気分悪い」 = khó chịu trong người (dùng trên toàn quốc). 「〜ねん」 = đuôi câu để giải thích, nhấn mạnh (= 〜んだ; tiếng Kansai). 「もどす」 = nôn (dùng trên toàn quốc). 「や」 = đuôi câu khẳng định (= だ; tiếng Kansai).",
+      "status": "ai_checked",
+      "source": "AI下書き+別AIの検査(資料の引用なし)",
+      "safety": true,
+      "actionVi": "Cho họ nghiêng mặt sang một bên hoặc ngồi dậy để chất nôn không bị sặc vào đường thở. Đừng rời đi, hãy gọi người và báo ngay cho điều dưỡng."
+    },
+    {
+      "id": "12-4",
+      "scene": 12,
+      "prompt": "ぞくぞくして、寒気がすんねん",
+      "answer": "ぞくぞくして、寒気がするんだ",
+      "distractors": [
+        "ぞくぞくして、寒気がしたら言うね",
+        "ぞくぞくするけど、寒くはないんだ"
+      ],
+      "notes": "「ぞくぞく」=寒気がする様子(全国で使う)。「すんねん」=するんだ(関西弁)",
+      "action": "熱を測り、体を温めて、看護師(またはリーダー)に伝える",
+      "explanation": "Tôi thấy ớn lạnh, rùng mình. 「ぞくぞく」 = ớn lạnh, rùng mình (dùng trên toàn quốc). 「すんねん」 = (tôi) thấy ~ (= するんだ; tiếng Kansai).",
+      "status": "ai_checked",
+      "source": "AI下書き+別AIの検査(資料の引用なし)",
+      "safety": true,
+      "actionVi": "Đo nhiệt độ, giữ ấm cơ thể và báo cho điều dưỡng (hoặc trưởng ca)."
+    },
+    {
+      "id": "12-5",
+      "scene": 12,
+      "prompt": "大したことあらへん、ほっといて",
+      "answer": "大したことはない、放っておいて",
+      "distractors": [
+        "大したことがあったら、放っておかないで",
+        "大したことはない、見ておいて"
+      ],
+      "notes": "「あらへん」=ない(関西弁)。「ほっといて」=放っておいて(全国で使うくだけた言い方)",
+      "action": "無理に聞き出さず、少し時間をおいて様子を見る。「大丈夫」と言われても、顔色・食欲・元気などいつもと違うところがあれば、看護師(またはリーダー)に伝える",
+      "explanation": "Không có gì đâu, để tôi yên đi. 「あらへん」 = không có (= ない; tiếng Kansai). 「ほっといて」 = kệ tôi (= 放っておいて; cách nói thân mật dùng trên toàn quốc).",
+      "status": "ai_checked",
+      "source": "AI下書き+別AIの検査(資料の引用なし)",
+      "safety": true,
+      "actionVi": "Đừng cố hỏi, để một lúc rồi quan sát lại. Dù họ nói không sao, nếu thấy khác thường (sắc mặt, ăn uống, tinh thần), hãy báo cho điều dưỡng (hoặc trưởng ca)."
+    },
+    {
+      "id": "13-1",
+      "scene": 13,
+      "prompt": "腰が痛うて、かなわんわ",
+      "answer": "腰が痛くて、たまらない",
+      "distractors": [
+        "腰が痛いけど、かまわない",
+        "腰は痛くなくて、楽だ"
+      ],
+      "notes": "「痛うて」=痛くて(関西など西日本の言い方)。「かなわん」=たまらない、つらい(「かなわない」は全国で使い、「〜ん」の形が関西などの言い方)。「〜わ」=気持ちを込めて言い切る(全国でも使うが標準語では女性的。関西では男女とも使う)",
+      "action": "いつから、どのくらい痛いかを聞き、看護師に伝える。最近転んでいないかも確かめる",
+      "explanation": "Thắt lưng tôi đau quá, chịu không nổi. 「痛うて」 = đau (= 痛くて; cách nói Kansai, miền Tây Nhật Bản). 「かなわん」 = chịu không nổi (dạng 「〜ん」 là cách nói Kansai). 「〜わ」: cuối câu, nhấn mạnh cảm xúc; ở Kansai cả nam và nữ đều dùng.",
+      "status": "ai_checked",
+      "source": "AI下書き+別AIの検査(資料の引用なし)",
+      "safety": true,
+      "actionVi": "Hỏi đau từ khi nào, đau mức nào và báo cho điều dưỡng. Kiểm tra xem gần đây họ có bị ngã không."
+    },
+    {
+      "id": "13-2",
+      "scene": 13,
+      "prompt": "お腹がしくしく痛いねん",
+      "answer": "お腹が、しくしく痛むんだ",
+      "distractors": [
+        "お腹は、しくしく痛まないんだ",
+        "お腹がすいて、鳴っているんだ"
+      ],
+      "notes": "「しくしく」=弱い痛みが続く様子(全国で使う)。「〜ねん」=〜んだ(関西弁)",
+      "action": "痛む場所、熱、吐き気、便の様子を聞き、看護師に伝える",
+      "explanation": "Bụng tôi đau âm ỉ. 「しくしく」 = đau âm ỉ kéo dài (dùng trên toàn quốc). 「〜ねん」 = đuôi câu để giải thích, nhấn mạnh (= 〜んだ) (tiếng Kansai).",
+      "status": "ai_checked",
+      "source": "AI下書き+別AIの検査(資料の引用なし)",
+      "safety": true,
+      "actionVi": "Hỏi đau ở đâu, có sốt không, có buồn nôn không, đi ngoài thế nào, và báo cho điều dưỡng."
+    },
+    {
+      "id": "13-3",
+      "scene": 13,
+      "prompt": "そこ触ったらあかん、痛い",
+      "answer": "そこは触ったらだめ、痛い",
+      "distractors": [
+        "そこを触ったら、赤くなって痛い",
+        "そこを触ってほしい、気持ちいい"
+      ],
+      "notes": "「あかん」=だめ(関西弁)",
+      "action": "触るのをやめる。腫れ・あざ・熱をもっていないか見て、看護師に伝える。転んでいないかも確かめる",
+      "explanation": "Đừng chạm vào chỗ đó, đau. 「あかん」 = không được (tiếng Kansai).",
+      "status": "ai_checked",
+      "source": "AI下書き+別AIの検査(資料の引用なし)",
+      "safety": true,
+      "actionVi": "Ngừng chạm vào ngay. Xem có sưng, bầm tím hay nóng không, và báo cho điều dưỡng. Kiểm tra xem họ có bị ngã không."
+    },
+    {
+      "id": "13-4",
+      "scene": 13,
+      "prompt": "膝が痛なって、よう曲げへん",
+      "answer": "膝が痛くなって、曲げられない",
+      "distractors": [
+        "膝が良くなって、よく曲げられる",
+        "膝は痛いけれど、よく曲げている"
+      ],
+      "notes": "「痛なって」=痛くなって(関西弁)。「よう〜へん」=〜できない(「よう」=よく、「〜へん」=〜ない、関西弁。「よく曲げる」の意味ではない)",
+      "action": "無理に曲げない。いつからかを聞き、腫れや熱、転んでいないかを見て、看護師に伝える",
+      "explanation": "Đầu gối tôi đau, không gập được. 「痛なって」 = bị đau (= 痛くなって; tiếng Kansai). 「よう〜へん」 = không thể ~ (「よう」 = よく, ở đây là “được, có thể”; 「〜へん」 = không; tiếng Kansai; không phải nghĩa “hay gập”).",
+      "status": "ai_checked",
+      "source": "AI下書き+別AIの検査(資料の引用なし)",
+      "safety": true,
+      "actionVi": "Đừng cố gập. Hỏi từ khi nào, xem có sưng, nóng không, có bị ngã không, rồi báo cho điều dưỡng."
+    },
+    {
+      "id": "13-5",
+      "scene": 13,
+      "prompt": "頭痛いの、だいぶましになってん",
+      "answer": "頭の痛いのが、だいぶ良くなったんだ",
+      "distractors": [
+        "頭の痛いのが、だいぶひどくなったんだ",
+        "頭の痛いのが、また始まったんだ"
+      ],
+      "notes": "「まし」=前より良い(「ましになる」=良くなる。関西で特によく使うが全国でも使う。治ったわけではない)。「〜てん」=〜たんだ(関西弁)",
+      "action": "良くなっても、そのことを記録し看護師に伝える(痛みの変化も大事な情報)",
+      "explanation": "Cơn đau đầu đã đỡ nhiều rồi. 「まし」 = đỡ hơn so với trước (「ましになる」 = đỡ hơn; hay dùng ở Kansai, toàn quốc cũng dùng; chưa phải là khỏi hẳn). 「〜てん」 = đã ~ (= 〜たんだ; tiếng Kansai).",
+      "status": "ai_checked",
+      "source": "AI下書き+別AIの検査(資料の引用なし)",
+      "safety": true,
+      "actionVi": "Dù đã đỡ, vẫn ghi lại và báo cho điều dưỡng (thay đổi của cơn đau cũng là thông tin quan trọng)."
+    },
+    {
+      "id": "14-1",
+      "scene": 14,
+      "prompt": "足が冷えてかなわん、布団もう一枚出してくれへん?",
+      "answer": "足が冷えてつらい、布団をもう一枚出してくれない?",
+      "distractors": [
+        "足が冷えてつらい、布団は出さないで",
+        "足が冷えてもかまわない、布団はもういらない"
+      ],
+      "notes": "「かなわん」=たまらない、つらい(「〜ん」の形が関西などの言い方)。「くれへん?」=〜てくれない?(お願い。「〜へん」=否定、関西弁)",
+      "action": "布団を足し、手足が冷たすぎないか確かめる。手足の色が悪い、いつもよりひどく冷たいときは看護師に伝える",
+      "explanation": "Chân tôi lạnh quá, lấy thêm cho tôi một cái chăn được không? 「かなわん」 = chịu không nổi (tiếng Kansai). 「くれへん?」 = có thể ~ cho tôi không?",
+      "status": "ai_checked",
+      "source": "AI下書き+別AIの検査(資料の引用なし)",
+      "safety": false,
+      "actionVi": "Đắp thêm chăn và kiểm tra tay chân có lạnh quá không. Nếu tay chân đổi màu hoặc lạnh hơn bình thường nhiều, hãy báo cho điều dưỡng."
+    },
+    {
+      "id": "14-2",
+      "scene": 14,
+      "prompt": "暑うてかなわん、窓開けてぇな",
+      "answer": "暑くてたまらない、窓を開けてよ",
+      "distractors": [
+        "暑くてたまらない、窓は開けないで",
+        "暑くてもかまわない、窓は閉めておいて"
+      ],
+      "notes": "「暑うて」=暑くて(関西弁の言い方)。「かなわん」=たまらない。「〜てぇな」=〜てよ(関西弁のお願い)",
+      "action": "部屋の温度を確かめて調節する(窓を開けるときは冷えすぎや転落に気をつける)。熱中症に気をつけて水分を勧める。熱がある、ぐったりしているときは看護師に伝える",
+      "explanation": "Nóng quá chịu không nổi, mở cửa sổ ra đi. 「暑うて」 = nóng (= 暑くて; cách nói Kansai). 「かなわん」 = chịu không nổi. 「〜てぇな」 = đi mà (lời nhờ kiểu Kansai).",
+      "status": "ai_checked",
+      "source": "AI下書き+別AIの検査(資料の引用なし)",
+      "safety": false,
+      "actionVi": "Kiểm tra nhiệt độ phòng và điều chỉnh (khi mở cửa sổ, chú ý đừng để lạnh quá hoặc nguy cơ ngã qua cửa sổ). Chú ý sốc nhiệt, mời uống nước. Nếu có sốt hoặc mệt lả, hãy báo cho điều dưỡng."
+    },
+    {
+      "id": "14-3",
+      "scene": 14,
+      "prompt": "その毛布、もうなおしといて",
+      "answer": "その毛布を、もう片付けておいて",
+      "distractors": [
+        "その毛布を、もう修理しておいて",
+        "その毛布を、もう一枚出しておいて"
+      ],
+      "notes": "「なおす」=片付ける、しまう(関西など西日本の言い方。「直す=修理する」の意味ではない)。「〜といて」=〜ておいて(全国で使う)",
+      "action": "毛布をしまう場所を確かめて片付ける。寒くないか、あとで声をかける",
+      "explanation": "Cái chăn đó cất đi cho tôi thôi. 「なおす」 = cất đi (cách nói Kansai, miền Tây Nhật Bản; không phải nghĩa “sửa chữa”). 「〜といて」 = làm ~ giùm đi (= 〜ておいて; dùng trên toàn quốc).",
+      "status": "ai_checked",
+      "source": "AI下書き+別AIの検査(資料の引用なし)",
+      "safety": false,
+      "actionVi": "Xác nhận chỗ cất rồi cất chăn. Lát sau hỏi lại xem họ có lạnh không."
+    },
+    {
+      "id": "14-4",
+      "scene": 14,
+      "prompt": "足元、すーすーすんねん",
+      "answer": "足元に風が入って、寒いんだ",
+      "distractors": [
+        "足元がすべって、危ないんだ",
+        "足元が暖かくて、気持ちいいんだ"
+      ],
+      "notes": "「すーすー」=風が入って冷たい様子(全国で使う)。「すんねん」=するんだ(関西弁)",
+      "action": "靴下やひざかけを使い、すきま風がないか確かめる。冷えが続く、足の色が悪いときは看護師に伝える",
+      "explanation": "Dưới chân tôi có gió lùa, lạnh lắm. 「すーすー」 = gió lùa lành lạnh (dùng trên toàn quốc). 「すんねん」 = (tôi) thấy ~ (= するんだ; tiếng Kansai).",
+      "status": "ai_checked",
+      "source": "AI下書き+別AIの検査(資料の引用なし)",
+      "safety": false,
+      "actionVi": "Mang tất cho họ hoặc đắp chăn lên đầu gối, kiểm tra xem có gió lùa không. Nếu lạnh kéo dài hoặc chân đổi màu, hãy báo cho điều dưỡng."
+    },
+    {
+      "id": "14-5",
+      "scene": 14,
+      "prompt": "汗かいてしもた、着替えさしてくれへん?",
+      "answer": "汗をかいてしまった、着替えさせてくれない?",
+      "distractors": [
+        "汗をかかなかった、着替えなくていい",
+        "汗をかいてしまった、着替えは自分でする"
+      ],
+      "notes": "「しもた」=しまった(関西弁)。「着替えさして」=着替えさせて(関西でよく使う。ほかの地域でも聞く)。「くれへん?」=〜てくれない?(「〜へん」=否定、関西弁)",
+      "action": "着替えを手伝う。汗が多い、熱がある、顔色が悪いなど、いつもと様子が違うときは看護師に伝える",
+      "explanation": "Tôi ra mồ hôi rồi, thay đồ cho tôi được không? 「しもた」 = lỡ ~ mất rồi (= しまった; tiếng Kansai). 「着替えさして」 = cho tôi thay đồ (= 着替えさせて; hay dùng ở Kansai). 「くれへん?」 = có thể ~ cho tôi không?",
+      "status": "ai_checked",
+      "source": "AI下書き+別AIの検査(資料の引用なし)",
+      "safety": false,
+      "actionVi": "Giúp thay đồ. Nếu ra nhiều mồ hôi, có sốt, sắc mặt xấu hoặc khác thường, hãy báo cho điều dưỡng."
+    },
+    {
+      "id": "15-1",
+      "scene": 15,
+      "prompt": "ごめんやで、何べんも呼んで",
+      "answer": "ごめんね、何回も呼んで",
+      "distractors": [
+        "ごめんね、もう呼ばないから",
+        "ごめんなさいと、何回も言って"
+      ],
+      "notes": "「ごめんやで」=ごめんね(関西弁)。「何べんも」=何回も(全国でも使う。関西の会話でよく聞く)",
+      "action": "「いつでも呼んでくださいね」と伝えて、用事を聞く",
+      "explanation": "Xin lỗi nhé, gọi cháu nhiều lần quá. 「ごめんやで」 = xin lỗi nhé (tiếng Kansai). 「何べんも」 = nhiều lần (dùng cả toàn quốc, ở Kansai hay nghe).",
+      "status": "ai_checked",
+      "source": "AI下書き+別AIの検査(資料の引用なし)",
+      "safety": false,
+      "actionVi": "Nói “Lúc nào cần cứ gọi cháu nhé” và hỏi họ cần gì."
+    },
+    {
+      "id": "15-2",
+      "scene": 15,
+      "prompt": "えらいこっちゃ、隣の人がこけはった",
+      "answer": "大変だ、隣の人が転んだ",
+      "distractors": [
+        "よかった、隣の人が起きた",
+        "大変だ、隣の人が怒った"
+      ],
+      "notes": "「えらいこっちゃ」=大変だ(関西弁)。「こける」=転ぶ(全国でも使うが、関西でよく使う)。「〜はった」=〜た(相手を立てる関西弁「〜はる」の過去)",
+      "action": "すぐに行き、転んだ人を無理に動かさず、頭を打っていないか見る。ほかの職員を呼び、看護師に伝える",
+      "explanation": "Gay go rồi, người bên cạnh bị ngã. 「えらいこっちゃ」 = gay go rồi (tiếng Kansai). 「こける」 = ngã (dùng cả toàn quốc, ở Kansai hay dùng). 「〜はった」 = đã ~ (dạng quá khứ của 「〜はる」, kính ngữ nhẹ của Kansai).",
+      "status": "ai_checked",
+      "source": "AI下書き+別AIの検査(資料の引用なし)",
+      "safety": true,
+      "actionVi": "Đến ngay, không tự ý di chuyển người bị ngã, xem họ có bị đập đầu không. Gọi thêm nhân viên khác và báo cho điều dưỡng."
+    },
+    {
+      "id": "15-3",
+      "scene": 15,
+      "prompt": "別に急がへん、手ぇ空いたら来て",
+      "answer": "特に急がない、手が空いたら来て",
+      "distractors": [
+        "すぐに急いで、手を止めて来て",
+        "急がないから、もう来なくていい"
+      ],
+      "notes": "「急がへん」=急がない(「〜へん」=否定、関西弁)。「手ぇ」=手(1文字の言葉を伸ばすのは関西の特徴)",
+      "action": "用事だけはその場で聞き、本当に急がないか自分でも確かめる。いつ来られるかを伝える",
+      "explanation": "Không gấp đâu, khi nào rảnh tay thì đến. 「急がへん」 = không gấp (「〜へん」 là phủ định; tiếng Kansai). 「手ぇ」 = tay (kéo dài âm của từ chỉ có một âm tiết; đặc trưng Kansai).",
+      "status": "ai_checked",
+      "source": "AI下書き+別AIの検査(資料の引用なし)",
+      "safety": false,
+      "actionVi": "Hỏi ngay xem họ cần gì, tự kiểm tra xem có thật không gấp không. Cho họ biết khi nào mình đến được."
+    },
+    {
+      "id": "15-4",
+      "scene": 15,
+      "prompt": "押し間違えてん、なんもあらへん",
+      "answer": "押し間違えたんだ、何でもない",
+      "distractors": [
+        "わざと押したんだ、用事がある",
+        "押していないんだ、何も知らない"
+      ],
+      "notes": "「〜てん」=〜たんだ(関西弁)。「なんもあらへん」=何もない、何でもない(関西弁)",
+      "action": "念のため顔色や様子を見て、困りごとがないか聞いてから離れる",
+      "explanation": "Tôi bấm nhầm thôi, không có gì đâu. 「〜てん」 = đã ~ (= 〜たんだ; tiếng Kansai). 「なんもあらへん」 = không có gì (tiếng Kansai).",
+      "status": "ai_checked",
+      "source": "AI下書き+別AIの検査(資料の引用なし)",
+      "safety": false,
+      "actionVi": "Để chắc chắn, xem sắc mặt, tình trạng và hỏi họ có cần gì không rồi mới đi."
+    },
+    {
+      "id": "15-5",
+      "scene": 15,
+      "prompt": "息が苦しいねん、はよ来て",
+      "answer": "息が苦しいんだ、早く来て",
+      "distractors": [
+        "息が苦しいから、早く寝かせて",
+        "息は苦しくないけど、早く来て"
+      ],
+      "notes": "「〜ねん」=〜んだ(関西弁)。「はよ」=早く(関西弁)",
+      "action": "そばを離れず、ナースコールやPHS、近くの職員を通してすぐ看護師を呼ぶ。上半身を起こすなど、本人が楽な姿勢にする",
+      "explanation": "Tôi khó thở lắm, mau đến đây. 「〜ねん」 = đuôi câu để giải thích, nhấn mạnh (= 〜んだ; tiếng Kansai). 「はよ」 = nhanh lên (= 早く; tiếng Kansai).",
+      "status": "ai_checked",
+      "source": "AI下書き+別AIの検査(資料の引用なし)",
+      "safety": true,
+      "actionVi": "Không rời khỏi người đó, gọi điều dưỡng ngay bằng chuông, PHS hoặc nhờ nhân viên gần đó. Giúp họ ở tư thế dễ thở (ví dụ nâng nửa người trên)."
+    },
+    {
+      "id": "16-1",
+      "scene": 16,
+      "prompt": "なんや寝られへんねん",
+      "answer": "なんだか眠れないんだ",
+      "distractors": [
+        "なんだかすぐ寝てしまうんだ",
+        "何か寝る前に食べたいんだ"
+      ],
+      "notes": "「なんや」=なんだか(関西弁。ここでは「何?」と聞いているのではない)。「寝られへん」=寝られない、眠れない(「〜へん」=〜ない、関西弁)。「〜ねん」=〜んだ(関西弁)",
+      "action": "眠れない原因(痛み、トイレ、不安など)を聞き、話を聞いて落ち着いてもらう。薬は自分で出さない。眠れない日が続くときは記録し、看護師(またはリーダー)に伝える",
+      "explanation": "Không hiểu sao tôi không ngủ được. 「なんや」 = không hiểu sao (tiếng Kansai; không phải câu hỏi “cái gì?”). 「寝られへん」 = không ngủ được (「〜へん」 = không; tiếng Kansai). 「〜ねん」 = đuôi câu để giải thích, nhấn mạnh (= 〜んだ).",
+      "status": "ai_checked",
+      "source": "AI下書き+別AIの検査(資料の引用なし)",
+      "safety": false,
+      "actionVi": "Hỏi nguyên nhân (đau, đi vệ sinh, lo lắng…), lắng nghe để họ bình tĩnh lại. Không tự ý cho thuốc. Nếu nhiều đêm liền không ngủ được, hãy ghi lại và báo cho điều dưỡng (hoặc trưởng ca)."
+    },
+    {
+      "id": "16-2",
+      "scene": 16,
+      "prompt": "ひとりでおるん、怖いねん",
+      "answer": "一人でいるのが、怖いんだ",
+      "distractors": [
+        "一人でいるのが、好きなんだ",
+        "一人で行くのが、怖いんだ"
+      ],
+      "notes": "「おる」=いる(関西など西日本で使う)。「おるん」=いるの。「〜ねん」=〜んだ(関西弁)",
+      "action": "少しそばにいて話を聞く。小さい明かりをつけるなど、安心できるようにする。不安が強い、毎晩続くときは記録してリーダーに伝える",
+      "explanation": "Ở một mình tôi sợ lắm. 「おる」 = ở (= いる; dùng ở Kansai và miền Tây Nhật Bản). 「おるん」 = (việc) ở (= いるの). 「〜ねん」 = đuôi câu để giải thích, nhấn mạnh (= 〜んだ; tiếng Kansai).",
+      "status": "ai_checked",
+      "source": "AI下書き+別AIの検査(資料の引用なし)",
+      "safety": false,
+      "actionVi": "Ngồi bên cạnh một lúc và lắng nghe. Để đèn nhỏ hoặc làm gì đó cho họ yên tâm. Nếu họ lo lắng nhiều hoặc đêm nào cũng vậy, hãy ghi lại và báo cho trưởng ca."
+    },
+    {
+      "id": "16-3",
+      "scene": 16,
+      "prompt": "ここ、どこや? 家に帰らなあかん",
+      "answer": "ここはどこ? 家に帰らないといけない",
+      "distractors": [
+        "ここはどこ? 家に帰らなくていい",
+        "ここはどこ? 家に帰りたくない"
+      ],
+      "notes": "「や」=だ(関西弁。「どこや?」=どこだ?)。「帰らなあかん」=帰らないといけない(「〜なあかん」=〜なければならない、関西弁)",
+      "action": "否定せずに話を聞き、落ち着くまでそばにいる。一人で外に出ないよう見守り、リーダーに伝える",
+      "explanation": "Đây là đâu? Tôi phải về nhà. 「や」 = là (= だ; tiếng Kansai). 「帰らなあかん」 = phải về (「〜なあかん」 = phải ~; tiếng Kansai).",
+      "status": "ai_checked",
+      "source": "AI下書き+別AIの検査(資料の引用なし)",
+      "safety": true,
+      "actionVi": "Đừng phủ nhận lời họ, hãy lắng nghe và ở bên đến khi họ bình tĩnh. Trông chừng để họ không ra ngoài một mình, và báo cho trưởng ca."
+    },
+    {
+      "id": "16-4",
+      "scene": 16,
+      "prompt": "電気、消さんといて",
+      "answer": "電気を消さないで",
+      "distractors": [
+        "電気を消しておいて",
+        "電気を明るくして"
+      ],
+      "notes": "「消さんといて」=消さないで(「〜んといて」=〜ないで、関西弁)",
+      "action": "小さい明かりをつけておくなど、安心して眠れるようにする",
+      "explanation": "Đừng tắt đèn. 「消さんといて」 = đừng tắt (「〜んといて」 = đừng ~; tiếng Kansai).",
+      "status": "ai_checked",
+      "source": "AI下書き+別AIの検査(資料の引用なし)",
+      "safety": false,
+      "actionVi": "Để đèn nhỏ hoặc làm cách khác để họ yên tâm ngủ."
+    },
+    {
+      "id": "16-5",
+      "scene": 16,
+      "prompt": "目ぇ覚めてしもた。まだ夜中やろか",
+      "answer": "目が覚めてしまった。まだ夜中だろうか",
+      "distractors": [
+        "目が覚めてしまった。もう朝だろうか",
+        "よく眠れた。もう起きてもいいだろうか"
+      ],
+      "notes": "「目ぇ」=目(1文字の言葉を伸ばすのは関西の特徴)。「しもた」=しまった(関西弁)。「〜やろか」=〜だろうか(関西弁)",
+      "action": "今の時間を伝え、トイレに行きたいか聞く。トイレに行くときは付き添う(夜は転びやすい)。安心できるよう声をかける",
+      "explanation": "Tôi tỉnh giấc mất rồi. Không biết bây giờ vẫn còn nửa đêm không nhỉ. 「目ぇ」 = mắt (kéo dài âm của từ chỉ có một âm tiết; đặc trưng Kansai). 「しもた」 = lỡ ~ mất rồi (= しまった; tiếng Kansai). 「〜やろか」 = không biết ~ không nhỉ (= 〜だろうか; tiếng Kansai).",
+      "status": "ai_checked",
+      "source": "AI下書き+別AIの検査(資料の引用なし)",
+      "safety": false,
+      "actionVi": "Cho họ biết bây giờ là mấy giờ, hỏi họ có muốn đi vệ sinh không. Nếu đi vệ sinh thì đi kèm (ban đêm dễ ngã). Nói chuyện để họ yên tâm."
+    },
+    {
+      "id": "17-1",
+      "scene": 17,
+      "prompt": "いらん、いらん、ほっといてぇな",
+      "answer": "いらない、いらない、放っておいてよ",
+      "distractors": [
+        "いる、いる、そこに置いておいてよ",
+        "いらない、いらない、そばにいてよ"
+      ],
+      "notes": "「いらん」=いらない(関西など西日本でよく使う)。「ほっといて」=放っておいて(全国で使うくだけた言い方)。「〜てぇな」=〜てよ(関西弁のお願い)",
+      "action": "無理にせず、時間をおいてもう一度声をかける。食事や薬など大事なケアを断るのが続くときは、看護師(またはリーダー)に相談する",
+      "explanation": "Không cần, không cần, kệ tôi đi mà. 「いらん」 = không cần (hay dùng ở Kansai, miền Tây Nhật Bản). 「ほっといて」 = kệ tôi (cách nói thân mật dùng trên toàn quốc). 「〜てぇな」 = đi mà (lời nhờ kiểu Kansai).",
+      "status": "ai_checked",
+      "source": "AI下書き+別AIの検査(資料の引用なし)",
+      "safety": false,
+      "actionVi": "Đừng ép, một lúc sau hãy hỏi lại. Nếu họ cứ từ chối những việc quan trọng như ăn hoặc uống thuốc, hãy hỏi ý kiến điều dưỡng (hoặc trưởng ca)."
+    },
+    {
+      "id": "17-2",
+      "scene": 17,
+      "prompt": "そんなん、せんでええ",
+      "answer": "そんなことは、しなくていい",
+      "distractors": [
+        "そんなことは、してはいけない",
+        "そんなことは、もうしてしまった"
+      ],
+      "notes": "「そんなん」=そんなこと、そんなの(関西弁)。「せんでええ」=しなくていい(「せん」=しない、「ええ」=いい。関西など西日本の言い方)",
+      "action": "理由を聞き、本人の気持ちを大事にする。必要なケアなら、やり方や時間を変えられないかリーダーに相談する",
+      "explanation": "Mấy việc đó không cần làm đâu. 「そんなん」 = việc như thế (tiếng Kansai). 「せんでええ」 = không cần làm (「せん」 = không làm, 「ええ」 = được; tiếng Kansai).",
+      "status": "ai_checked",
+      "source": "AI下書き+別AIの検査(資料の引用なし)",
+      "safety": false,
+      "actionVi": "Hỏi lý do và tôn trọng cảm xúc của họ. Nếu đó là việc chăm sóc cần thiết, hãy hỏi trưởng ca xem có thể đổi cách làm hoặc thời gian không."
+    },
+    {
+      "id": "17-3",
+      "scene": 17,
+      "prompt": "かなんわ、もうやめて",
+      "answer": "いやだ、もうやめて",
+      "distractors": [
+        "かまわないよ、そのまま続けて",
+        "かなしいわ、もうやめて"
+      ],
+      "notes": "「かなん」=いやだ、困る(「かなわん」が縮まった形。関西弁、特に京都でよく使う)。「〜わ」=気持ちを込めて言い切る(全国でも使うが標準語では女性的。関西では男女とも使う)",
+      "action": "安全な姿勢にしてから手を止め、何がいやなのか聞く。痛みがあれば看護師に伝える",
+      "explanation": "Phiền quá, thôi đi. 「かなん」 = phiền, không muốn (tiếng Kansai, hay dùng ở Kyoto; khác với 「かまへん」 = không sao). 「〜わ」: cuối câu, nhấn mạnh cảm xúc; ở Kansai cả nam và nữ đều dùng.",
+      "status": "ai_checked",
+      "source": "AI下書き+別AIの検査(資料の引用なし)",
+      "safety": false,
+      "actionVi": "Đưa họ về tư thế an toàn rồi mới dừng tay, và hỏi họ không thích điều gì. Nếu họ đau, hãy báo cho điều dưỡng."
+    },
+    {
+      "id": "17-4",
+      "scene": 17,
+      "prompt": "しつこいなぁ、もうええって言うてるやろ",
+      "answer": "しつこいなあ、もういいって言っているでしょう",
+      "distractors": [
+        "しつこいなあ、もう少しって言っているでしょう",
+        "しつこいなあ、まだだって言っているでしょう"
+      ],
+      "notes": "「ええ」=いい(関西弁)。「言うてる」=言っている(関西弁)。「〜やろ」=〜でしょう(関西弁)",
+      "action": "言い返さない。安全を確かめてからいったん離れ、時間をおくか、ほかの職員に代わってもらう。断るのが続くときはリーダーに相談する",
+      "explanation": "Dai quá, đã bảo là thôi rồi mà. 「ええ」 = được, đủ rồi (tiếng Kansai). 「言うてる」 = đang nói (= 言っている; tiếng Kansai). 「〜やろ」 = chứ, phải không (= 〜でしょう; tiếng Kansai).",
+      "status": "ai_checked",
+      "source": "AI下書き+別AIの検査(資料の引用なし)",
+      "safety": false,
+      "actionVi": "Đừng cãi lại. Kiểm tra an toàn rồi tạm rời đi; để một lúc sau hoặc nhờ nhân viên khác thay mình. Nếu họ từ chối nhiều lần, hãy hỏi ý kiến trưởng ca."
+    },
+    {
+      "id": "17-5",
+      "scene": 17,
+      "prompt": "ちょっと待ってぇな、まだ心の準備できてへん",
+      "answer": "ちょっと待ってよ、まだ心の準備ができていない",
+      "distractors": [
+        "早くしてよ、もう心の準備はできている",
+        "ちょっと待ってよ、心の準備をしておいて"
+      ],
+      "notes": "「〜てぇな」=〜てよ(関西弁のお願い)。「できてへん」=できていない(「〜てへん」=〜ていない、関西弁)",
+      "action": "待つ。これから何をするか説明し、本人がいいと言ってから始める",
+      "explanation": "Đợi chút đã, tôi chưa chuẩn bị tinh thần. 「〜てぇな」 = đi mà (lời nhờ kiểu Kansai). 「できてへん」 = chưa sẵn sàng (「〜てへん」 = chưa ~; tiếng Kansai).",
+      "status": "ai_checked",
+      "source": "AI下書き+別AIの検査(資料の引用なし)",
+      "safety": false,
+      "actionVi": "Chờ. Giải thích sẽ làm gì, và chỉ bắt đầu khi họ đồng ý."
+    },
+    {
+      "id": "18-1",
+      "scene": 18,
+      "prompt": "ほんま、おもろいなぁ",
+      "answer": "本当に、面白いね",
+      "distractors": [
+        "本当に、つまらないね",
+        "本当に、重たいね"
+      ],
+      "notes": "「ほんま」=本当(関西弁)。「おもろい」=面白い(関西弁。「重い」の意味ではない)。「〜なぁ」=〜ね(全国で使う)",
+      "action": "",
+      "explanation": "Thật là thú vị quá. 「ほんま」 = thật (= 本当; tiếng Kansai). 「おもろい」 = buồn cười, hay, thú vị (= 面白い; tiếng Kansai; không phải nghĩa “nặng”). 「〜なぁ」 = nhỉ (dùng trên toàn quốc).",
+      "status": "ai_checked",
+      "source": "AI下書き+別AIの検査(資料の引用なし)",
+      "safety": false
+    },
+    {
+      "id": "18-2",
+      "scene": 18,
+      "prompt": "こんなん、しょうもないわ",
+      "answer": "こんなのは、つまらない",
+      "distractors": [
+        "こんなのは、しかたがない",
+        "こんなのは、とても楽しい"
+      ],
+      "notes": "「こんなん」=こんなの(関西弁)。「しょうもない」=つまらない、くだらない(関西から全国に広まった言葉。「しょうがない=しかたがない」とは違う)。「〜わ」=気持ちを込めて言い切る(全国でも使うが標準語では女性的。関西では男女とも使う)",
+      "action": "無理に参加させず、好きなことや、やりたいことを聞く",
+      "explanation": "Mấy cái này chán lắm. 「こんなん」 = cái như thế này (tiếng Kansai). 「しょうもない」 = chán, vô vị (từ Kansai lan ra toàn quốc; khác với 「しょうがない」 = đành chịu).",
+      "status": "ai_checked",
+      "source": "AI下書き+別AIの検査(資料の引用なし)",
+      "safety": false,
+      "actionVi": "Đừng ép họ tham gia, hãy hỏi họ thích hoặc muốn làm gì."
+    },
+    {
+      "id": "18-3",
+      "scene": 18,
+      "prompt": "昔はな、市場で商売しとってん",
+      "answer": "昔はね、市場で商売をしていたんだ",
+      "distractors": [
+        "昔はね、市場で買い物をしたかったんだ",
+        "これからね、市場で商売をしたいんだ"
+      ],
+      "notes": "「〜な」=〜ね(全国で使う話し言葉)。「しとってん」=していたんだ(「しとる」=している(西日本で広く使う)、「〜てん」=〜たんだ(関西弁))",
+      "action": "",
+      "explanation": "Ngày xưa ấy mà, tôi buôn bán ở chợ. 「〜な」 = này (dùng trên toàn quốc). 「しとってん」 = đã từng làm (「しとる」 = đang làm, dùng rộng ở miền Tây Nhật Bản; 「〜てん」 = kể lại việc đã xảy ra, tiếng Kansai).",
+      "status": "ai_checked",
+      "source": "AI下書き+別AIの検査(資料の引用なし)",
+      "safety": false
+    },
+    {
+      "id": "18-4",
+      "scene": 18,
+      "prompt": "あんた、よう知ってはるなぁ",
+      "answer": "あなたは、よく知っているね",
+      "distractors": [
+        "あなたは、よく知らないね",
+        "あなたは、よく知られているね"
+      ],
+      "notes": "「よう」=よく(関西など西日本の言い方。「よう〜へん」の否定ではない)。「知ってはる」=知っていらっしゃる(「〜はる」=相手を立てる関西弁)。「あんた」「〜なぁ」=あなた、〜ね(全国で使う)",
+      "action": "",
+      "explanation": "Cháu biết nhiều thật đấy. 「よう」 = rất, giỏi (= よく; cách nói Kansai; không phải dạng phủ định 「よう〜へん」). 「知ってはる」 = biết (「〜はる」 = kính ngữ nhẹ của Kansai). 「あんた」「〜なぁ」 = cháu, nhỉ (dùng trên toàn quốc).",
+      "status": "ai_checked",
+      "source": "AI下書き+別AIの検査(資料の引用なし)",
+      "safety": false
+    },
+    {
+      "id": "18-5",
+      "scene": 18,
+      "prompt": "歌は歌われへんけど、聞くのは好きやねん",
+      "answer": "歌は歌えないけど、聞くのは好きなんだ",
+      "distractors": [
+        "歌は歌えるけど、聞くのは嫌いなんだ",
+        "歌は歌えるけど、聞くのは好きなんだ"
+      ],
+      "notes": "「歌われへん」=歌えない(「歌われる」=歌える、「〜へん」=〜ない、関西弁)。「好きやねん」=好きなんだ(「や」=だ、「〜ねん」=〜んだ、関西弁)",
+      "action": "",
+      "explanation": "Tôi không hát được, nhưng thích nghe. 「歌われへん」 = không hát được (「歌われる」 = hát được, 「〜へん」 = không; tiếng Kansai). 「好きやねん」 = thích (「や」 = だ, 「〜ねん」 = đuôi câu để giải thích, nhấn mạnh; tiếng Kansai).",
+      "status": "ai_checked",
+      "source": "AI下書き+別AIの検査(資料の引用なし)",
+      "safety": false
+    },
+    {
+      "id": "19-1",
+      "scene": 19,
+      "prompt": "娘、今日来はるんやろか",
+      "answer": "娘は、今日来るのかな",
+      "distractors": [
+        "娘は、昨日来てくれたね",
+        "娘は、今日は来られないそうだ"
+      ],
+      "notes": "「来はる」=いらっしゃる(「〜はる」=相手を立てる関西弁。家族にも使う)。「〜やろか」=〜だろうか(関西弁)",
+      "action": "面会の予定を確かめて伝える。わからないときは適当に答えず、「確認しますね」と言って確かめる",
+      "explanation": "Không biết hôm nay con gái tôi có đến không nhỉ. 「来はる」 = đến (kính ngữ; 「〜はる」 = kính ngữ nhẹ của Kansai, dùng cả với người trong gia đình). 「〜やろか」 = không biết ~ không nhỉ (tiếng Kansai).",
+      "status": "ai_checked",
+      "source": "AI下書き+別AIの検査(資料の引用なし)",
+      "safety": false,
+      "actionVi": "Kiểm tra lịch thăm và cho họ biết. Nếu không rõ, đừng trả lời bừa mà nói “Để cháu kiểm tra nhé”."
+    },
+    {
+      "id": "19-2",
+      "scene": 19,
+      "prompt": "はよ家に帰りたいわ",
+      "answer": "早く家に帰りたい",
+      "distractors": [
+        "もう家に帰ってきた",
+        "早く家から出たい"
+      ],
+      "notes": "「はよ」=早く(関西弁。西日本で広く使う)。「〜わ」=気持ちを込めて言い切る(全国でも使うが標準語では女性的。関西では男女とも使う)",
+      "action": "気持ちを受け止め、否定しない。落ち着かないときはリーダーに伝える。外に出ようとするときは一人にせず、すぐにリーダーに伝える",
+      "explanation": "Tôi muốn mau về nhà quá. 「はよ」 = mau, nhanh (= 早く; tiếng Kansai, dùng rộng ở miền Tây Nhật Bản). 「〜わ」: cuối câu, nhấn mạnh cảm xúc; ở Kansai cả nam và nữ đều dùng.",
+      "status": "ai_checked",
+      "source": "AI下書き+別AIの検査(資料の引用なし)",
+      "safety": true,
+      "actionVi": "Đón nhận cảm xúc của họ, đừng phủ nhận. Nếu họ bồn chồn, hãy báo cho trưởng ca. Nếu họ định ra ngoài, đừng để họ một mình và báo ngay cho trưởng ca."
+    },
+    {
+      "id": "19-3",
+      "scene": 19,
+      "prompt": "息子に電話かけてくれへんか",
+      "answer": "息子に、電話をかけてくれない?",
+      "distractors": [
+        "息子から、電話がかかってきた?",
+        "息子に、手紙を書いてくれない?"
+      ],
+      "notes": "「くれへんか」=〜てくれないか(お願い。「〜へん」=否定、関西弁)",
+      "action": "施設の決まり(時間、家族の希望)を確かめてから手伝う。わからないときはリーダーに確認する",
+      "explanation": "Gọi điện cho con trai tôi giúp tôi được không? 「くれへんか」 = có thể ~ cho tôi không (lời nhờ; 「〜へん」 là phủ định, tiếng Kansai).",
+      "status": "ai_checked",
+      "source": "AI下書き+別AIの検査(資料の引用なし)",
+      "safety": false,
+      "actionVi": "Kiểm tra quy định của cơ sở (giờ giấc, mong muốn của gia đình) rồi mới giúp. Nếu không rõ, hãy hỏi trưởng ca."
+    },
+    {
+      "id": "19-4",
+      "scene": 19,
+      "prompt": "孫が来てくれてな、ほんまうれしかったわ",
+      "answer": "孫が来てくれてね、本当にうれしかった",
+      "distractors": [
+        "孫が来なくてね、本当にさみしかった",
+        "孫が来るのがね、本当に楽しみだ"
+      ],
+      "notes": "「〜な」=〜ね(全国で使う話し言葉)。「ほんま」=本当(関西弁)。「〜わ」=気持ちを込めて言い切る(全国でも使うが標準語では女性的。関西では男女とも使う)",
+      "action": "",
+      "explanation": "Cháu tôi đã đến thăm, tôi thật sự vui lắm. 「〜な」 = này (dùng trên toàn quốc). 「ほんま」 = thật (= 本当; tiếng Kansai). 「〜わ」: cuối câu, nhấn mạnh cảm xúc; ở Kansai cả nam và nữ đều dùng.",
+      "status": "ai_checked",
+      "source": "AI下書き+別AIの検査(資料の引用なし)",
+      "safety": false
+    },
+    {
+      "id": "19-5",
+      "scene": 19,
+      "prompt": "みんな、うちのことほったらかしや",
+      "answer": "みんな、私をほったらかしにしている",
+      "distractors": [
+        "みんな、私を大事にしている",
+        "みんな、私のことで忙しくしている"
+      ],
+      "notes": "「うち」=私(関西の女性がよく使う。「家」の意味のこともあるが、ここでは「私」)。「ほったらかし」=放っておくこと(全国で使う)。「や」=だ(関西弁)",
+      "action": "気持ちを受け止めて話を聞く。気持ちの落ち込みが続くときはリーダーに伝える。「死にたい」などの言葉が出たら、すぐに看護師かリーダーに伝える",
+      "explanation": "Mọi người bỏ mặc tôi. 「うち」 = tôi (phụ nữ Kansai hay dùng; đôi khi nghĩa là “nhà”, nhưng ở đây là “tôi”). 「ほったらかし」 = bỏ mặc (dùng trên toàn quốc). 「や」 = đuôi câu khẳng định (= だ; tiếng Kansai).",
+      "status": "ai_checked",
+      "source": "AI下書き+別AIの検査(資料の引用なし)",
+      "safety": true,
+      "actionVi": "Đón nhận cảm xúc và lắng nghe. Nếu họ buồn chán kéo dài, hãy báo cho trưởng ca. Nếu họ nói những câu như “muốn chết”, hãy báo ngay cho điều dưỡng hoặc trưởng ca."
+    },
+    {
+      "id": "20-1",
+      "scene": 20,
+      "prompt": "財布があらへん、誰か盗ったんちゃうか",
+      "answer": "財布がない、誰かが盗ったんじゃないか",
+      "distractors": [
+        "財布がない、誰かに貸したんじゃないか",
+        "財布があった、誰かが届けてくれたのか"
+      ],
+      "notes": "「あらへん」=ない(関西弁)。「〜ちゃうか」=〜じゃないか(関西弁)",
+      "action": "否定も同意もせず、一緒に探す。見つからないときはリーダーに伝え、記録する",
+      "explanation": "Ví của tôi không thấy đâu, chắc ai lấy mất rồi. 「あらへん」 = không có (tiếng Kansai). 「〜ちゃうか」 = chẳng phải ~ sao (tiếng Kansai).",
+      "status": "ai_checked",
+      "source": "AI下書き+別AIの検査(資料の引用なし)",
+      "safety": false,
+      "actionVi": "Không phủ nhận cũng không đồng ý, hãy cùng tìm. Nếu không tìm thấy, hãy báo cho trưởng ca và ghi lại."
+    },
+    {
+      "id": "20-2",
+      "scene": 20,
+      "prompt": "眼鏡、どこになおしたんやろ",
+      "answer": "眼鏡を、どこにしまったんだろう",
+      "distractors": [
+        "眼鏡を、どこで修理したんだろう",
+        "眼鏡を、誰が直してくれたんだろう"
+      ],
+      "notes": "「なおす」=しまう、片付ける(関西など西日本の言い方。「直す=修理する」の意味ではない)。「〜やろ」=〜だろう(関西弁)",
+      "action": "一緒に探す。よく置く場所を本人と確かめる",
+      "explanation": "Kính của tôi cất ở đâu rồi nhỉ. 「なおす」 = cất (cách nói Kansai và miền Tây Nhật Bản; không phải nghĩa “sửa chữa”). 「〜やろ」 = nhỉ, chắc là (= 〜だろう; tiếng Kansai).",
+      "status": "ai_checked",
+      "source": "AI下書き+別AIの検査(資料の引用なし)",
+      "safety": false,
+      "actionVi": "Cùng tìm. Hỏi họ những chỗ hay để kính."
+    },
+    {
+      "id": "20-3",
+      "scene": 20,
+      "prompt": "このゴミ、ほかしといて",
+      "answer": "このゴミを、捨てておいて",
+      "distractors": [
+        "このゴミを、取っておいて",
+        "このゴミを、ほかの所に置いて"
+      ],
+      "notes": "「ほかす」=捨てる(関西弁。「ほか(別)」の意味ではない)。「〜といて」=〜ておいて(全国で使う)",
+      "action": "本人の大事な物が混ざっていないか確かめてから捨てる",
+      "explanation": "Vứt rác này đi giùm tôi. 「ほかす」 = vứt bỏ (= 捨てる; tiếng Kansai; không phải nghĩa “chỗ khác”). 「〜といて」 = làm ~ giùm đi (= 〜ておいて; dùng trên toàn quốc).",
+      "status": "ai_checked",
+      "source": "AI下書き+別AIの検査(資料の引用なし)",
+      "safety": false,
+      "actionVi": "Kiểm tra xem có lẫn đồ quan trọng của họ không rồi mới vứt."
+    },
+    {
+      "id": "20-4",
+      "scene": 20,
+      "prompt": "入れ歯、どこいってしもたんやろ",
+      "answer": "入れ歯は、どこへ行ってしまったんだろう",
+      "distractors": [
+        "入れ歯は、どこにも行っていない",
+        "入れ歯を、どこかにしまおう"
+      ],
+      "notes": "「しもた」=しまった(関西弁)。「〜やろ」=〜だろう(関西弁)",
+      "action": "飲み込んだかもしれないときは、むせや痛みがなくても、すぐ看護師に伝える。ティッシュに包まれたまま食事のトレイと一緒に下げられやすいので、ゴミ箱や下げたトレイも確かめる。見つからないときはすぐリーダーに伝える",
+      "explanation": "Hàm răng giả của tôi đi đâu mất rồi nhỉ. 「しもた」 = mất rồi (= しまった; tiếng Kansai). 「〜やろ」 = nhỉ (= 〜だろう; tiếng Kansai).",
+      "status": "ai_checked",
+      "source": "AI下書き+別AIの検査(資料の引用なし)",
+      "safety": true,
+      "actionVi": "Nếu nghi họ đã nuốt phải, dù không sặc hay đau, hãy báo ngay cho điều dưỡng. Răng giả hay bị gói trong giấy ăn rồi bị dọn đi cùng khay ăn, nên hãy kiểm tra cả thùng rác và khay đã dọn. Nếu không tìm thấy, hãy báo ngay cho trưởng ca."
+    },
+    {
+      "id": "20-5",
+      "scene": 20,
+      "prompt": "机の上、ぐちゃぐちゃやな。片付けてくれへん?",
+      "answer": "机の上がぐちゃぐちゃだね。片付けてくれない?",
+      "distractors": [
+        "机の上がきれいだね。そのままにしてくれる?",
+        "机の上が狭いね。もう一つ机をくれない?"
+      ],
+      "notes": "「や」=だ(関西弁)。「くれへん?」=〜てくれない?(お願い。「〜へん」=否定、関西弁)。「ぐちゃぐちゃ」=散らかっている(全国で使う)",
+      "action": "本人と一緒に、何をどこに置くか確かめながら片付ける。勝手に捨てない",
+      "explanation": "Trên bàn bừa bộn quá nhỉ. Dọn giúp tôi được không? 「や」 = là (= だ; tiếng Kansai). 「くれへん?」 = có thể ~ cho tôi không? (tiếng Kansai) 「ぐちゃぐちゃ」 = bừa bộn (dùng trên toàn quốc).",
+      "status": "ai_checked",
+      "source": "AI下書き+別AIの検査(資料の引用なし)",
+      "safety": false,
+      "actionVi": "Cùng với họ, vừa hỏi để cái gì ở đâu vừa dọn. Không tự ý vứt đồ."
+    }
+  ],
+  "safetyLabel": "安全・体調",
+  "safetyLabelSub": "An toàn, sức khỏe"
+}
