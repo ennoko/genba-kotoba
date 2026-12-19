@@ -21,7 +21,7 @@
   const save = () => { try { localStorage.setItem(recKey, JSON.stringify(rec)); } catch {} };
 
   /* 利用状況の計測(公開版で window.STATS_ON のときだけ)。Cookieは使わず、名前や答えの中身は送らない。
-   * 数えるもの: 初めて1場面を解き終えた / 5場面を解き終えた / 別の日にまた来た / どこから来たか(?s=) / 感想ボタン */
+   * 数えるもの: 初めて開いた / 初めて1場面を解き終えた / 5場面を解き終えた / 別の日にまた来た / どこから来たか(?s=) / 感想ボタン */
   const ls = { get: (k) => { try { return localStorage.getItem(recKey + ":" + k); } catch { return null; } }, set: (k, v) => { try { localStorage.setItem(recKey + ":" + k, v); } catch {} } };
   function track(name, tries = 0) {
     if (!window.STATS_ON) return;
@@ -33,7 +33,8 @@
   function trackVisit() {
     const src = (new URLSearchParams(location.search).get("s") || "").toLowerCase();
     if (/^[a-z]{1,10}$/.test(src)) trackOnce("src-" + src);
-    const today = new Date().toISOString().slice(0, 10), first = ls.get("day1");
+    trackOnce("visit");
+    const today = new Date().toLocaleDateString("sv-SE"), first = ls.get("day1");
     if (!first) ls.set("day1", today); else if (first !== today) trackOnce("return");
   }
   function trackSceneDone(sceneId) {
