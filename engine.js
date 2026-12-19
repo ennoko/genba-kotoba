@@ -19,6 +19,29 @@
 
   const load = () => { try { rec = JSON.parse(localStorage.getItem(recKey) || "{}") || {}; } catch { rec = {}; } };
   const save = () => { try { localStorage.setItem(recKey, JSON.stringify(rec)); } catch {} };
+
+  /* 利用状況の計測(公開版で window.STATS_ON のときだけ)。Cookieは使わず、名前や答えの中身は送らない。
+   * 数えるもの: 初めて1場面を解き終えた / 5場面を解き終えた / 別の日にまた来た / どこから来たか(?s=) / 感想ボタン */
+  const ls = { get: (k) => { try { return localStorage.getItem(recKey + ":" + k); } catch { return null; } }, set: (k, v) => { try { localStorage.setItem(recKey + ":" + k, v); } catch {} } };
+  function track(name, tries = 0) {
+    if (!window.STATS_ON) return;
+    const g = window.goatcounter;
+    if (g && g.count) { try { g.count({ path: "ev-" + name, title: name, event: true }); } catch {} return; }
+    if (tries < 20) setTimeout(() => track(name, tries + 1), 500);   // 計測の読み込みを待つ
+  }
+  function trackOnce(name) { if (!window.STATS_ON || ls.get("ev:" + name)) return; ls.set("ev:" + name, "1"); track(name); }
+  function trackVisit() {
+    const src = (new URLSearchParams(location.search).get("s") || "").toLowerCase();
+    if (/^[a-z]{1,10}$/.test(src)) trackOnce("src-" + src);
+    const today = new Date().toISOString().slice(0, 10), first = ls.get("day1");
+    if (!first) ls.set("day1", today); else if (first !== today) trackOnce("return");
+  }
+  function trackSceneDone(sceneId) {
+    let done = []; try { done = JSON.parse(ls.get("scenesDone") || "[]"); } catch {}
+    if (!done.includes(sceneId)) { done.push(sceneId); ls.set("scenesDone", JSON.stringify(done)); }
+    trackOnce("scene-done");
+    if (done.length >= 5) trackOnce("scenes-5");
+  }
   const shuffle = (a) => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
   const playable = (q) => q.status !== "hold";   // 人の確認待ち(hold)は出題しない
   const sceneQs = (id) => C.questions.filter((q) => q.scene === id && playable(q));
@@ -125,9 +148,16 @@
           <button class="ghost" id="again">もう一度 全部 / Làm lại tất cả</button>
           ${next ? `<button class="primary" id="nx">次の場面:${esc(next.name)} / <span lang="vi">Tiếp: ${esc(next.nameSub)}</span></button>` : ""}
         </div>
+        ${window.STATS_ON && !ls.get("useful") ? `<div class="useful" id="useful"><p><b>この練習は、仕事で役に立ちそうですか?</b> <span lang="vi">Bài luyện này có giúp ích cho công việc của bạn không?</span></p>
+          <div class="row"><button class="ghost" data-u="yes">はい / Có</button><button class="ghost" data-u="some">少し / Một chút</button><button class="ghost" data-u="no">いいえ / Không</button></div></div>` : ""}
         <div class="row"><button class="link" id="hm">← 場面の一覧へ / <span lang="vi">Danh sách</span></button></div>
       </section>`;
     const id = run.scene.id, missIds = run.wrong.map((q) => q.id);
+    if (run.list.length === sceneQs(id).length) trackSceneDone(id);   // 「まちがえた問題だけ」の再挑戦は数えない
+    app.querySelectorAll("#useful [data-u]").forEach((b) => b.addEventListener("click", () => {
+      ls.set("useful", b.dataset.u); track("useful-" + b.dataset.u);
+      $("#useful").innerHTML = `<p>ありがとうございます! <span lang="vi">Cảm ơn bạn!</span></p>`;
+    }));
     $("#miss")?.addEventListener("click", () => start(id, missIds));
     $("#again").addEventListener("click", () => start(id));
     $("#nx")?.addEventListener("click", () => start(next.id));
@@ -193,6 +223,7 @@
     .then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); })
     .then((data) => {
       C = data; recKey = "genba-quiz:" + C.id; load();
+      if (window.STATS_ON) { const n = document.getElementById("statsnote"); if (n) n.hidden = false; trackVisit(); }
       $("#title").textContent = C.title; $("#subtitle").textContent = C.subtitle;
       home();
     })
