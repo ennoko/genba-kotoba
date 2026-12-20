@@ -49,7 +49,7 @@
 
   const notice = (on) => { const n = document.getElementById("notice"); if (n) n.hidden = !on; document.body.classList.toggle("quiz", !on); };
   function home() {
-    run = null; notice(true);
+    run = null; notice(true); window.scrollTo({ top: 0 });
     const total = C.questions.filter(playable).length;
     const done = C.questions.filter((q) => playable(q) && rec[q.id]?.ok).length;
     app.innerHTML = `
@@ -134,7 +134,7 @@
     $("#next").addEventListener("click", () => { if (last) finish(); else { run.i++; show(); window.scrollTo({ top: 0 }); app.querySelector(".choice")?.focus({ preventScroll: true }); } });
     $("#next").focus({ preventScroll: true });
     const n = run.i + 1; if (n === 1) trackOnce("q1"); if (n === 3) trackOnce("q3");
-    app.querySelector(".choice.right").scrollIntoView({ behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth", block: "start" });
+    app.querySelector(".say").scrollIntoView({ behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth", block: "start" });
   }
 
   function finish() {
