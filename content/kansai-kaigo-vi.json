@@ -421,7 +421,7 @@
         "Vừa định đi thì lại không đi được"
       ],
       "actionShort": "誘導する。回数が多い・出にくい・痛いときは看護師(またはリーダー)へ",
-      "actionShortVi": "Dẫn đi vệ sinh. Đi quá nhiều lần, khó ra, đau → báo điều dưỡng (hoặc trưởng ca)."
+      "actionShortVi": "Dẫn đi vệ sinh. Đi quá nhiều lần, khó tiểu, đau → báo điều dưỡng (hoặc trưởng ca)."
     },
     {
       "id": "3-4",
@@ -663,8 +663,8 @@
         "Tôi rất thích cá",
         "Nhà tôi không có cá"
       ],
-      "actionShort": "確かめるまで魚は出さない。アレルギーかを記録やリーダーで確かめる",
-      "actionShortVi": "Chưa xác nhận thì không đưa cá. Xem sổ hoặc hỏi trưởng ca xem có dị ứng không."
+      "actionShort": "確かめるまで魚は出さない。食べてしまったらすぐ看護師へ",
+      "actionShortVi": "Chưa xác nhận (có dị ứng không) thì không đưa cá. Lỡ ăn → báo điều dưỡng ngay."
     },
     {
       "id": "5-5",
@@ -1308,8 +1308,8 @@
         "Chân tôi vướng víu, sắp tuột giày rồi",
         "Chân tôi nhẹ nhàng, chạy được luôn"
       ],
-      "actionShort": "すぐ体を支えて座ってもらう。人を呼び、看護師に伝える",
-      "actionShortVi": "Đỡ người ngay và cho ngồi xuống. Gọi người và báo điều dưỡng."
+      "actionShort": "すぐ体を支えて座ってもらう(無理なら床へゆっくり)。人を呼び、看護師へ",
+      "actionShortVi": "Đỡ ngay và cho ngồi xuống (không đỡ nổi thì từ từ cho ngồi xuống sàn). Gọi người, báo điều dưỡng."
     },
     {
       "id": "11-3",
@@ -1756,8 +1756,8 @@
         "May quá, người bên cạnh dậy rồi",
         "Gay go rồi, người bên cạnh nổi giận"
       ],
-      "actionShort": "すぐ行き、転んだ人を無理に動かさない。職員を呼び、看護師へ",
-      "actionShortVi": "Đến ngay, không cố di chuyển người bị ngã. Gọi nhân viên khác và báo điều dưỡng."
+      "actionShort": "すぐ行き、無理に動かさない。その場を離れずに職員を呼び、看護師へ",
+      "actionShortVi": "Đến ngay, không cố di chuyển người bị ngã. Không rời đi, gọi nhân viên khác và báo điều dưỡng."
     },
     {
       "id": "15-3",
