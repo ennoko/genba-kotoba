@@ -57,7 +57,7 @@
       ${resume()}
       <details class="safe"><summary><b>⚠ 体調の変化に気づいたら、必ず看護師・リーダーへ</b> <span lang="vi" class="small">Thấy sức khỏe thay đổi → nhất định báo điều dưỡng, trưởng ca</span></summary><p><b>安全に関わる言葉:自分が話すときは標準語で(だれにでも通じるため)。利用者さんや同僚が方言で言う「あかん」「しんどい」などは、方言のまま聞き取り、意味と次にすることを覚えましょう。体調の変化に気づいたら、必ず看護師またはリーダーに伝えてください。</b><span lang="vi">Khi bạn nói về an toàn, hãy dùng tiếng Nhật chuẩn (ai cũng hiểu). Những câu tiếng địa phương như 「あかん」「しんどい」 do người cao tuổi hoặc đồng nghiệp nói, hãy học để nghe hiểu, nhớ nghĩa và việc cần làm. Khi thấy sức khỏe thay đổi, nhất định phải báo cho điều dưỡng hoặc trưởng ca.</span></p></details>
       <h2>場面をえらぶ <span lang="vi" class="small">Chọn tình huống</span></h2>
-      <p class="lead">正解 ${done} / ${total} ・ <span class="hi">●</span> 体調・事故に注意 <span lang="vi">/ chú ý sức khỏe, tai nạn</span></p>
+      <p class="lead">正解 ${done} / ${total} ・ <span class="hi">●</span> 注意 <span lang="vi">/ cần chú ý</span></p>
       <div class="grid">${C.scenes.map((s) => {
         const qs = sceneQs(s.id); const ok = qs.filter((q) => rec[q.id]?.ok).length;
         return `<button class="scene" data-s="${s.id}">
@@ -108,6 +108,8 @@
     app.querySelectorAll(".choice").forEach((b) => b.addEventListener("click", () => answer(q, opts, +b.dataset.k)));
   }
 
+  // 説明の先頭の訳文は、✓の選択肢の訳と重なるので「…」から後ろだけ出す
+  const exWords = (t) => { const i = String(t || "").indexOf("「"); return i > 0 ? t.slice(i) : t; };
   function answer(q, opts, k) {
     const ok = !!opts[k].ok;
     if (ok) run.right++; else run.wrong.push(q);
@@ -117,14 +119,15 @@
       b.disabled = true;
       if (opts[j].ok) { b.classList.add("right"); b.querySelector(".mk").textContent = "✓ "; }
       else if (j === k) { b.classList.add("wrong"); b.querySelector(".mk").textContent = "✗ "; }
+      else b.classList.add("other");
     });
     const last = run.i === run.list.length - 1;
     $("#after").innerHTML = `
       <p class="result ${ok ? "ok" : "ng"}">${ok ? "正解! / Đúng rồi!" : "ちがいます / Chưa đúng"}</p>
       <div class="ex">
         
-        ${q.action ? `<h3>${q.safety ? "⚠ " : ""}次にすること / <span lang="vi">Việc cần làm</span></h3><div class="act"><p>${esc(q.action)}</p>${q.actionVi ? `<p class="avi" lang="vi">${esc(q.actionVi)}</p>` : ""}${q.safety ? `<p class="actnote">まだ人が確認していません。現場では施設のやり方と看護師・リーダーの指示を優先。<span lang="vi">Chưa có người xác nhận. Hãy ưu tiên quy định của cơ sở và chỉ dẫn của điều dưỡng, trưởng ca.</span></p>` : ""}</div>` : ""}
-        <details class="jp"${ok ? "" : " open"}><summary>ことばの説明 / <span lang="vi">Giải thích từ</span></summary><p class="vi" lang="vi">${esc(q.explanation)}</p><p class="jpn">${esc(q.notes)}</p></details>
+        ${q.action ? `<h3>${q.safety ? "⚠ " : ""}次にすること / <span lang="vi">Việc cần làm</span></h3><div class="act"><p>${esc(q.action)}</p>${q.actionVi ? `<p class="avi" lang="vi">${esc(q.actionVi)}</p>` : ""}${q.safety ? `<p class="actnote">人は未確認・施設と看護師・リーダーの指示を優先 <span lang="vi">Chưa có người xác nhận · ưu tiên chỉ dẫn của cơ sở, điều dưỡng</span></p>` : ""}</div>` : ""}
+        <details class="jp"><summary>ことばの説明 / <span lang="vi">Giải thích từ</span></summary><p class="vi" lang="vi">${esc(exWords(q.explanation))}</p><p class="jpn">${esc(q.notes)}</p></details>
       </div>
       <div class="row"><button class="link" id="rep">この問題の違いを報告 / Báo sai</button></div>
       <div class="nextbar"><button class="primary" id="next">${last ? "結果を見る / Xem kết quả" : `次へ / Tiếp (${run.i + 2}/${run.list.length})`} →</button></div>`;
