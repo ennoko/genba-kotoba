@@ -1,6 +1,6 @@
 {
   "id": "kansai-kaigo-vi",
-  "version": "2026-12-20a",
+  "version": "2026-12-20b",
   "title": "現場ことば 関西弁×介護",
   "subtitle": "利用者さんの関西弁を、3択で聞き取る練習",
   "region": "関西",
@@ -217,7 +217,9 @@
       "distractorsVi": [
         "Từ sáng không hiểu sao tôi thấy bận rộn",
         "Từ sáng không hiểu sao tôi thấy tâm trạng tốt"
-      ]
+      ],
+      "actionShort": "すぐ看護師(またはリーダー)に伝える。どこがつらいか、顔色や熱も一緒に",
+      "actionShortVi": "Báo ngay cho điều dưỡng (hoặc trưởng ca), kèm chỗ khó chịu, sắc mặt, có sốt không."
     },
     {
       "id": "1-5",
@@ -393,7 +395,9 @@
       "distractorsVi": [
         "Vẫn còn kịp, nhanh lên, nhanh lên",
         "Không kịp nữa rồi, cứ từ từ cũng được"
-      ]
+      ],
+      "actionShort": "急いでも転ばないよう安全に誘導する。間に合わなくても責めない",
+      "actionShortVi": "Dẫn đi nhanh nhưng an toàn để không ngã. Không trách nếu không kịp."
     },
     {
       "id": "3-3",
@@ -415,7 +419,9 @@
       "distractorsVi": [
         "Vừa mới đi rồi nên tôi không muốn đi nữa",
         "Vừa định đi thì lại không đi được"
-      ]
+      ],
+      "actionShort": "誘導する。回数が多い・出にくい・痛いときは看護師(またはリーダー)へ",
+      "actionShortVi": "Dẫn đi vệ sinh. Đi quá nhiều lần, khó ra, đau → báo điều dưỡng (hoặc trưởng ca)."
     },
     {
       "id": "3-4",
@@ -656,7 +662,9 @@
       "distractorsVi": [
         "Tôi rất thích cá",
         "Nhà tôi không có cá"
-      ]
+      ],
+      "actionShort": "確かめるまで魚は出さない。アレルギーかを記録やリーダーで確かめる",
+      "actionShortVi": "Chưa xác nhận thì không đưa cá. Xem sổ hoặc hỏi trưởng ca xem có dị ứng không."
     },
     {
       "id": "5-5",
@@ -700,7 +708,9 @@
       "distractorsVi": [
         "Món này cứng quá nhưng tôi vẫn nhai được",
         "Món này mềm quá, tôi không nhai được"
-      ]
+      ],
+      "actionShort": "無理に食べさせず、食べ物の形を看護師(またはリーダー)に相談する",
+      "actionShortVi": "Không ép ăn. Hỏi điều dưỡng (hoặc trưởng ca) về cách chế biến món ăn."
     },
     {
       "id": "6-2",
@@ -722,7 +732,9 @@
       "distractorsVi": [
         "Không hiểu sao tôi thấy khát nước",
         "Tôi muốn thứ gì đó tốt cho cổ họng"
-      ]
+      ],
+      "actionShort": "すぐ食べるのを止める。苦しそうなら、その場を離れずに人を呼ぶ",
+      "actionShortVi": "Cho ngừng ăn ngay. Nếu có vẻ khó thở, không rời đi, gọi người đến."
     },
     {
       "id": "6-3",
@@ -788,7 +800,9 @@
       "distractorsVi": [
         "Tôi hết bị sặc rồi, may quá",
         "Tôi bị sặc, xấu hổ quá"
-      ]
+      ],
+      "actionShort": "声が出ない・咳ができない・苦しそうなら、離れずにすぐ人を呼ぶ",
+      "actionShortVi": "Nếu không nói được, không ho được hoặc có vẻ khó thở: không rời đi, gọi người ngay."
     },
     {
       "id": "7-1",
@@ -832,7 +846,9 @@
       "distractorsVi": [
         "Tôi muốn uống nước. Tôi sẽ uống gần nhà vệ sinh",
         "Tôi không cần nước. Tôi vừa đi vệ sinh xong"
-      ]
+      ],
+      "actionShort": "水分の制限がなければ少しずつ勧め、看護師(またはリーダー)に伝える",
+      "actionShortVi": "Nếu không bị hạn chế nước, mời uống từng chút một và báo điều dưỡng (hoặc trưởng ca)."
     },
     {
       "id": "7-3",
@@ -897,7 +913,9 @@
       "distractorsVi": [
         "Nhiều thế mà cũng uống được giỏi nhỉ",
         "Cho tôi uống nhiều hơn nữa"
-      ]
+      ],
+      "actionShort": "量を減らし、回数を分けて勧める。少ない日は看護師(またはリーダー)へ",
+      "actionShortVi": "Giảm lượng, chia làm nhiều lần. Ngày uống ít → báo điều dưỡng (hoặc trưởng ca)."
     },
     {
       "id": "8-1",
@@ -919,7 +937,9 @@
       "distractorsVi": [
         "Hãy uống thuốc đi nhé",
         "Đừng uống thuốc nữa"
-      ]
+      ],
+      "actionShort": "本人の言葉だけで決めず記録を確かめる。わからなければ飲ませず看護師へ",
+      "actionShortVi": "Không chỉ dựa vào lời người cao tuổi, hãy xem sổ thuốc. Không rõ → không cho uống, hỏi điều dưỡng."
     },
     {
       "id": "8-2",
@@ -963,7 +983,9 @@
       "distractorsVi": [
         "Uống thuốc này xong thì tôi hết loạng choạng",
         "Uống thuốc này tôi cũng không bị loạng choạng"
-      ]
+      ],
+      "actionShort": "まず座ってもらい、転ばないよう見守る。すぐ看護師に伝える",
+      "actionShortVi": "Cho ngồi xuống trước, trông chừng để không ngã. Báo điều dưỡng ngay."
     },
     {
       "id": "8-4",
@@ -985,7 +1007,9 @@
       "distractorsVi": [
         "Viên thuốc mắc ở cổ họng cũng không sao",
         "Viên thuốc bị mắc ở cổ họng nhưng đã trôi rồi"
-      ]
+      ],
+      "actionShort": "苦しそうなら離れずにすぐ看護師を呼ぶ。薬は自分で砕かない",
+      "actionShortVi": "Nếu có vẻ khó thở: không rời đi, gọi điều dưỡng ngay. Không tự nghiền thuốc."
     },
     {
       "id": "8-5",
@@ -1029,7 +1053,9 @@
       "distractorsVi": [
         "Nước nguội quá. Làm nóng hơn được không?",
         "Nước vừa rồi. Cứ để vậy được không?"
-      ]
+      ],
+      "actionShort": "すぐお湯を止めて温度を下げる。肌が赤ければ冷やして看護師へ",
+      "actionShortVi": "Ngừng dội nước ngay, hạ nhiệt độ. Da bị đỏ → làm mát và báo điều dưỡng."
     },
     {
       "id": "9-2",
@@ -1051,7 +1077,9 @@
       "distractorsVi": [
         "Nóng quá nóng quá, dội nước lạnh cho tôi nhanh lên",
         "Lạnh quá lạnh quá, tôi muốn ra khỏi bồn tắm"
-      ]
+      ],
+      "actionShort": "湯温を確かめ、足元から温める。震え・顔色が悪いときは看護師へ",
+      "actionShortVi": "Kiểm tra nhiệt độ nước, dội từ chân lên. Run, sắc mặt xấu → báo điều dưỡng."
     },
     {
       "id": "9-3",
@@ -1073,7 +1101,9 @@
       "distractorsVi": [
         "Tôi hết choáng rồi, đầu óc tỉnh táo rồi",
         "Sao? Bác bị choáng vì nóng à? Đầu óc lơ mơ à?"
-      ]
+      ],
+      "actionShort": "その場を離れずに人を呼び、一人で立たせない。すぐ看護師に伝える",
+      "actionShortVi": "Không rời đi, gọi người đến, không để tự đứng một mình. Báo điều dưỡng ngay."
     },
     {
       "id": "9-4",
@@ -1205,7 +1235,9 @@
       "distractorsVi": [
         "Phanh đã gài chắc chắn rồi nhỉ",
         "Đừng gài phanh được không?"
-      ]
+      ],
+      "actionShort": "必ず両方のブレーキを確かめてから移乗する",
+      "actionShortVi": "Nhất định kiểm tra cả hai phanh rồi mới chuyển người."
     },
     {
       "id": "10-5",
@@ -1227,7 +1259,9 @@
       "distractorsVi": [
         "Mông không bị tụt đâu. Không cần ngồi lại",
         "Mông tôi đau. Đừng cho tôi ngồi nữa được không?"
-      ]
+      ],
+      "actionShort": "一人で無理に引き上げず、施設のやり方(二人で、など)で座り直す",
+      "actionShortVi": "Không cố kéo lên một mình. Giúp ngồi lại theo cách của cơ sở (ví dụ: 2 người)."
     },
     {
       "id": "11-1",
@@ -1249,7 +1283,9 @@
       "distractorsVi": [
         "Cho tôi đi thêm nữa. Tôi khỏe mà",
         "Cho tôi nghỉ một chút. Giỏi quá nhỉ"
-      ]
+      ],
+      "actionShort": "すぐ座ってもらう。胸の痛み・息苦しさがあればすぐ看護師へ",
+      "actionShortVi": "Cho ngồi xuống ngay. Đau ngực, khó thở → báo điều dưỡng ngay."
     },
     {
       "id": "11-2",
@@ -1271,7 +1307,9 @@
       "distractorsVi": [
         "Chân tôi vướng víu, sắp tuột giày rồi",
         "Chân tôi nhẹ nhàng, chạy được luôn"
-      ]
+      ],
+      "actionShort": "すぐ体を支えて座ってもらう。人を呼び、看護師に伝える",
+      "actionShortVi": "Đỡ người ngay và cho ngồi xuống. Gọi người và báo điều dưỡng."
     },
     {
       "id": "11-3",
@@ -1403,7 +1441,9 @@
       "distractorsVi": [
         "Không hiểu sao tôi thấy dễ chịu, tôi muốn quay về",
         "Không hiểu sao tôi thấy khó chịu, tôi muốn về phòng"
-      ]
+      ],
+      "actionShort": "顔を横に向けるか体を起こし、離れずに人を呼ぶ。すぐ看護師へ",
+      "actionShortVi": "Nghiêng mặt sang bên hoặc đỡ ngồi dậy, không rời đi, gọi người. Báo điều dưỡng ngay."
     },
     {
       "id": "12-4",
@@ -1447,7 +1487,9 @@
       "distractorsVi": [
         "Nếu có chuyện gì to tát thì đừng bỏ mặc tôi",
         "Không có gì to tát đâu, trông chừng tôi nhé"
-      ]
+      ],
+      "actionShort": "「大丈夫」と言われても、いつもと違えば看護師(またはリーダー)へ",
+      "actionShortVi": "Dù họ nói \"không sao\", nếu thấy khác thường → báo điều dưỡng (hoặc trưởng ca)."
     },
     {
       "id": "13-1",
@@ -1513,7 +1555,9 @@
       "distractorsVi": [
         "Chạm vào chỗ đó thì bị đỏ và đau",
         "Chạm vào chỗ đó đi, dễ chịu lắm"
-      ]
+      ],
+      "actionShort": "触るのをやめ、腫れ・あざを見て看護師に伝える",
+      "actionShortVi": "Ngừng chạm vào, xem có sưng, bầm không và báo điều dưỡng."
     },
     {
       "id": "13-4",
@@ -1711,7 +1755,9 @@
       "distractorsVi": [
         "May quá, người bên cạnh dậy rồi",
         "Gay go rồi, người bên cạnh nổi giận"
-      ]
+      ],
+      "actionShort": "すぐ行き、転んだ人を無理に動かさない。職員を呼び、看護師へ",
+      "actionShortVi": "Đến ngay, không cố di chuyển người bị ngã. Gọi nhân viên khác và báo điều dưỡng."
     },
     {
       "id": "15-3",
@@ -1777,7 +1823,9 @@
       "distractorsVi": [
         "Tôi khó thở nên cho tôi đi ngủ nhanh",
         "Tôi không khó thở, nhưng mau đến đây"
-      ]
+      ],
+      "actionShort": "そばを離れず、すぐ看護師を呼ぶ。本人が楽な姿勢にする",
+      "actionShortVi": "Không rời đi, gọi điều dưỡng ngay. Giúp người đó ở tư thế dễ chịu."
     },
     {
       "id": "16-1",
@@ -2147,7 +2195,9 @@
       "distractorsVi": [
         "Tôi đã về nhà rồi",
         "Tôi muốn mau ra khỏi nhà"
-      ]
+      ],
+      "actionShort": "否定せず受け止める。外に出ようとしたら一人にせず、すぐリーダーへ",
+      "actionShortVi": "Không phủ nhận, lắng nghe. Nếu định ra ngoài → không để một mình, báo trưởng ca ngay."
     },
     {
       "id": "19-3",
@@ -2212,7 +2262,9 @@
       "distractorsVi": [
         "Mọi người quý trọng tôi",
         "Mọi người bận rộn vì tôi"
-      ]
+      ],
+      "actionShort": "話を聞く。「死にたい」などの言葉が出たら、すぐ看護師かリーダーへ",
+      "actionShortVi": "Lắng nghe. Nếu nói những câu như \"muốn chết\" → báo ngay điều dưỡng hoặc trưởng ca."
     },
     {
       "id": "20-1",
@@ -2300,7 +2352,9 @@
       "distractorsVi": [
         "Hàm răng giả không đi đâu cả",
         "Mình cất hàm răng giả vào đâu đó đi"
-      ]
+      ],
+      "actionShort": "飲み込んだかもしれないときは、むせがなくても、すぐ看護師に伝える",
+      "actionShortVi": "Nếu có thể đã nuốt phải, dù không bị sặc, hãy báo điều dưỡng ngay."
     },
     {
       "id": "20-5",

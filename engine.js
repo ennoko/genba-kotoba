@@ -125,7 +125,7 @@
       <p class="result ${ok ? "ok" : "ng"}">${ok ? "正解! / Đúng rồi!" : `ちがいます / Chưa đúng <span class="yours">✗ ${esc(opts[k].ja)}</span>`}</p>
       <div class="ex">
         
-        ${q.action ? `<h3>${q.safety ? "⚠ " : ""}次にすること / <span lang="vi">Việc cần làm</span></h3><div class="act"><p>${esc(q.action)}</p>${q.actionVi ? `<p class="avi" lang="vi">${esc(q.actionVi)}</p>` : ""}${q.safety ? `<p class="actnote">現場では看護師・リーダーの指示を優先 <span lang="vi">Ưu tiên chỉ dẫn của điều dưỡng, trưởng ca</span></p>` : ""}</div>` : ""}
+        ${q.action ? `<h3>${q.safety ? "⚠ " : ""}次にすること / <span lang="vi">Việc cần làm</span></h3><div class="act">${q.actionShort ? `<p>${esc(q.actionShort)}</p>${q.actionShortVi ? `<p class="avi" lang="vi">${esc(q.actionShortVi)}</p>` : ""}<details class="more"><summary>くわしく / <span lang="vi">Chi tiết</span></summary><p>${esc(q.action)}</p>${q.actionVi ? `<p class="avi" lang="vi">${esc(q.actionVi)}</p>` : ""}</details>` : `<p>${esc(q.action)}</p>${q.actionVi ? `<p class="avi" lang="vi">${esc(q.actionVi)}</p>` : ""}`}${q.safety ? `<p class="actnote">現場では看護師・リーダーの指示を優先 <span lang="vi">Ưu tiên chỉ dẫn của điều dưỡng, trưởng ca</span></p>` : ""}</div>` : ""}
         <details class="jp"><summary>ことばの説明 / <span lang="vi">Giải thích từ</span></summary><p class="vi" lang="vi">${esc(exWords(q.explanation))}</p><p class="jpn">${esc(q.notes)}</p></details>
       </div>
       <div class="row"><button class="link" id="rep">この問題の違いを報告 / Báo sai</button></div>
