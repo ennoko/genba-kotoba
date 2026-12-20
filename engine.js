@@ -118,24 +118,23 @@
     app.querySelectorAll(".choice").forEach((b, j) => {
       b.disabled = true;
       if (opts[j].ok) { b.classList.add("right"); b.querySelector(".mk").textContent = "✓ "; }
-      else if (j === k) { b.classList.add("wrong"); b.querySelector(".mk").textContent = "✗ "; }
-      else b.classList.add("other");
+      else b.classList.add("other");   // 答えた後は✓だけ残す(選んだ✗は下の行に出す)
     });
     const last = run.i === run.list.length - 1;
     $("#after").innerHTML = `
-      <p class="result ${ok ? "ok" : "ng"}">${ok ? "正解! / Đúng rồi!" : "ちがいます / Chưa đúng"}</p>
+      <p class="result ${ok ? "ok" : "ng"}">${ok ? "正解! / Đúng rồi!" : `ちがいます / Chưa đúng <span class="yours">✗ ${esc(opts[k].ja)}</span>`}</p>
       <div class="ex">
         
-        ${q.action ? `<h3>${q.safety ? "⚠ " : ""}次にすること / <span lang="vi">Việc cần làm</span></h3><div class="act"><p>${esc(q.action)}</p>${q.actionVi ? `<p class="avi" lang="vi">${esc(q.actionVi)}</p>` : ""}${q.safety ? `<p class="actnote">人は未確認・施設と看護師・リーダーの指示を優先 <span lang="vi">Chưa có người xác nhận · ưu tiên chỉ dẫn của cơ sở, điều dưỡng</span></p>` : ""}</div>` : ""}
+        ${q.action ? `<h3>${q.safety ? "⚠ " : ""}次にすること / <span lang="vi">Việc cần làm</span></h3><div class="act"><p>${esc(q.action)}</p>${q.actionVi ? `<p class="avi" lang="vi">${esc(q.actionVi)}</p>` : ""}${q.safety ? `<p class="actnote">現場では看護師・リーダーの指示を優先 <span lang="vi">Ưu tiên chỉ dẫn của điều dưỡng, trưởng ca</span></p>` : ""}</div>` : ""}
         <details class="jp"><summary>ことばの説明 / <span lang="vi">Giải thích từ</span></summary><p class="vi" lang="vi">${esc(exWords(q.explanation))}</p><p class="jpn">${esc(q.notes)}</p></details>
       </div>
       <div class="row"><button class="link" id="rep">この問題の違いを報告 / Báo sai</button></div>
-      <div class="nextbar"><button class="primary" id="next">${last ? "結果を見る / Xem kết quả" : `次へ / Tiếp (${run.i + 2}/${run.list.length})`} →</button></div>`;
+      <div class="nextbar${q.safety ? " flow" : ""}"><button class="primary" id="next">${last ? "結果を見る / Xem kết quả" : `次へ / Tiếp (${run.i + 2}/${run.list.length})`}</button></div>`;
     $("#rep").addEventListener("click", () => openReport(q));
     $("#next").addEventListener("click", () => { if (last) finish(); else { run.i++; show(); window.scrollTo({ top: 0 }); app.querySelector(".choice")?.focus({ preventScroll: true }); } });
     $("#next").focus({ preventScroll: true });
     const n = run.i + 1; if (n === 1) trackOnce("q1"); if (n === 3) trackOnce("q3");
-    app.querySelector(".choices").scrollIntoView({ behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth", block: "start" });
+    app.querySelector(".choice.right").scrollIntoView({ behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth", block: "start" });
   }
 
   function finish() {
