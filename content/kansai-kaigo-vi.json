@@ -1,6 +1,6 @@
 {
   "id": "kansai-kaigo-vi",
-  "version": "2026-12-19c",
+  "version": "2026-12-20a",
   "title": "現場ことば 関西弁×介護",
   "subtitle": "利用者さんの関西弁を、3択で聞き取る練習",
   "region": "関西",
@@ -146,7 +146,12 @@
       "explanation": "Chào buổi sáng. 「〜さん」: thêm vào lời chào để nghe thân mật hơn.",
       "status": "ai_checked",
       "source": "AI下書き+別AIの検査(資料の引用なし)",
-      "safety": false
+      "safety": false,
+      "answerVi": "Chào buổi sáng",
+      "distractorsVi": [
+        "Dậy sớm đi",
+        "Cháu dậy sớm nhỉ"
+      ]
     },
     {
       "id": "1-2",
@@ -163,7 +168,12 @@
       "status": "ai_checked",
       "source": "AI下書き+別AIの検査(資料の引用なし)",
       "safety": true,
-      "actionVi": "Ghi vào sổ theo dõi và báo cho điều dưỡng (hoặc trưởng ca). Ban ngày chú ý xem người cao tuổi có buồn ngủ hay đi loạng choạng không."
+      "actionVi": "Ghi vào sổ theo dõi và báo cho điều dưỡng (hoặc trưởng ca). Ban ngày chú ý xem người cao tuổi có buồn ngủ hay đi loạng choạng không.",
+      "answerVi": "Tôi ngủ không ngon",
+      "distractorsVi": [
+        "Tôi ngủ ngon",
+        "Tôi không muốn ngủ"
+      ]
     },
     {
       "id": "1-3",
@@ -180,7 +190,12 @@
       "status": "ai_checked",
       "source": "AI下書き+別AIの検査(資料の引用なし)",
       "safety": false,
-      "actionVi": "Đừng cố đánh thức, một lúc sau hãy gọi lại. Nếu sắp đến giờ ăn hoặc giờ uống thuốc, hãy hỏi trưởng ca. Nếu người cao tuổi buồn ngủ hơn bình thường, hãy báo cho điều dưỡng (hoặc trưởng ca)."
+      "actionVi": "Đừng cố đánh thức, một lúc sau hãy gọi lại. Nếu sắp đến giờ ăn hoặc giờ uống thuốc, hãy hỏi trưởng ca. Nếu người cao tuổi buồn ngủ hơn bình thường, hãy báo cho điều dưỡng (hoặc trưởng ca).",
+      "answerVi": "Tôi vẫn còn buồn ngủ, để tôi ngủ thêm chút nữa",
+      "distractorsVi": [
+        "Tôi vẫn buồn ngủ nhưng hãy đánh thức tôi dậy đi",
+        "Tôi hết buồn ngủ rồi, cho tôi ở đây thêm chút nữa"
+      ]
     },
     {
       "id": "1-4",
@@ -197,7 +212,12 @@
       "status": "ai_checked",
       "source": "AI下書き+別AIの検査(資料の引用なし)",
       "safety": true,
-      "actionVi": "Hỏi xem khó chịu ở đâu, như thế nào, rồi báo ngay cho điều dưỡng (hoặc trưởng ca), kèm theo các dấu hiệu bất thường như sắc mặt, sốt."
+      "actionVi": "Hỏi xem khó chịu ở đâu, như thế nào, rồi báo ngay cho điều dưỡng (hoặc trưởng ca), kèm theo các dấu hiệu bất thường như sắc mặt, sốt.",
+      "answerVi": "Từ sáng không hiểu sao tôi thấy mệt trong người",
+      "distractorsVi": [
+        "Từ sáng không hiểu sao tôi thấy bận rộn",
+        "Từ sáng không hiểu sao tôi thấy tâm trạng tốt"
+      ]
     },
     {
       "id": "1-5",
@@ -214,7 +234,12 @@
       "status": "ai_checked",
       "source": "AI下書き+別AIの検査(資料の引用なし)",
       "safety": false,
-      "actionVi": "Đứng bên cạnh trông chừng đến khi họ dậy xong. Nếu kế hoạch chăm sóc ghi là cần hỗ trợ, đừng để họ một mình dù họ nói không sao. Khi phân vân, đừng rời đi mà hãy gọi người khác bằng chuông gọi y tá hoặc cách khác."
+      "actionVi": "Đứng bên cạnh trông chừng đến khi họ dậy xong. Nếu kế hoạch chăm sóc ghi là cần hỗ trợ, đừng để họ một mình dù họ nói không sao. Khi phân vân, đừng rời đi mà hãy gọi người khác bằng chuông gọi y tá hoặc cách khác.",
+      "answerVi": "Không sao, tôi tự dậy được",
+      "distractorsVi": [
+        "Không ổn, tôi không tự dậy được",
+        "Tôi muốn được quan tâm, đỡ tôi dậy nhé?"
+      ]
     },
     {
       "id": "2-1",
@@ -231,7 +256,12 @@
       "status": "ai_checked",
       "source": "AI下書き+別AIの検査(資料の引用なし)",
       "safety": false,
-      "actionVi": "Đừng ép mặc, hãy cho họ xem bộ khác để họ tự chọn."
+      "actionVi": "Đừng ép mặc, hãy cho họ xem bộ khác để họ tự chọn.",
+      "answerVi": "Tôi không thích bộ đồ này",
+      "distractorsVi": [
+        "Tôi thích bộ đồ này nhất",
+        "Bộ đồ này vẫn chưa khô"
+      ]
     },
     {
       "id": "2-2",
@@ -248,7 +278,12 @@
       "status": "ai_checked",
       "source": "AI下書き+別AIの検査(資料の引用なし)",
       "safety": false,
-      "actionVi": "Vừa giúp vừa quan sát cử động tay, ngón tay. Nếu thấy họ làm được ít hơn bình thường, hãy báo cho điều dưỡng (hoặc trưởng ca)."
+      "actionVi": "Vừa giúp vừa quan sát cử động tay, ngón tay. Nếu thấy họ làm được ít hơn bình thường, hãy báo cho điều dưỡng (hoặc trưởng ca).",
+      "answerVi": "Tôi không cài được cúc áo. Giúp tôi được không?",
+      "distractorsVi": [
+        "Tôi vẫn hay tự cài cúc. Không cần giúp đâu",
+        "Cúc áo hay bị bung. Giúp tôi được không?"
+      ]
     },
     {
       "id": "2-3",
@@ -265,7 +300,12 @@
       "status": "ai_checked",
       "source": "AI下書き+別AIの検査(資料の引用なし)",
       "safety": false,
-      "actionVi": "Giúp mặc thêm áo, kiểm tra tay chân có lạnh không. Nếu ớn lạnh hoặc run kéo dài, hãy đo nhiệt độ và báo cho điều dưỡng (hoặc trưởng ca)."
+      "actionVi": "Giúp mặc thêm áo, kiểm tra tay chân có lạnh không. Nếu ớn lạnh hoặc run kéo dài, hãy đo nhiệt độ và báo cho điều dưỡng (hoặc trưởng ca).",
+      "answerVi": "Lạnh quá, mặc thêm cho tôi một lớp áo được không?",
+      "distractorsVi": [
+        "Lạnh vậy mà giỏi quá, mặc thêm một lớp nhé?",
+        "Hơi lạnh nhưng không cần mặc thêm đâu"
+      ]
     },
     {
       "id": "2-4",
@@ -282,7 +322,12 @@
       "status": "ai_checked",
       "source": "AI下書き+別AIの検査(資料の引用なし)",
       "safety": false,
-      "actionVi": "Nếu là áo của người cao tuổi, hãy giúp họ mặc lại cho đúng. Nếu là áo của bạn, hãy cảm ơn và sửa lại."
+      "actionVi": "Nếu là áo của người cao tuổi, hãy giúp họ mặc lại cho đúng. Nếu là áo của bạn, hãy cảm ơn và sửa lại.",
+      "answerVi": "Cái áo đó đang mặc trái phải không?",
+      "distractorsVi": [
+        "Lộn trái cái áo đó giúp tôi được không?",
+        "Cái áo đó không bị trái đâu"
+      ]
     },
     {
       "id": "2-5",
@@ -299,7 +344,12 @@
       "status": "ai_checked",
       "source": "AI下書き+別AIの検査(資料の引用なし)",
       "safety": false,
-      "actionVi": "Giúp theo quy định của cơ sở (ví dụ dùng dao cạo điện). Phần nào họ tự làm được thì để họ tự làm."
+      "actionVi": "Giúp theo quy định của cơ sở (ví dụ dùng dao cạo điện). Phần nào họ tự làm được thì để họ tự làm.",
+      "answerVi": "Tôi vẫn chưa cạo râu",
+      "distractorsVi": [
+        "Tôi muốn bạn đừng cạo râu cho tôi vội",
+        "Tôi đã cạo râu xong mất rồi"
+      ]
     },
     {
       "id": "3-1",
@@ -316,7 +366,12 @@
       "status": "ai_checked",
       "source": "AI下書き+別AIの検査(資料の引用なし)",
       "safety": false,
-      "actionVi": "Đưa đi ngay, đừng để họ phải chờ. Khi đi bộ, đi kèm và chú ý xem họ có loạng choạng không."
+      "actionVi": "Đưa đi ngay, đừng để họ phải chờ. Khi đi bộ, đi kèm và chú ý xem họ có loạng choạng không.",
+      "answerVi": "Tôi muốn đi vệ sinh. Đưa tôi đi được không?",
+      "distractorsVi": [
+        "Tôi không muốn đi vệ sinh. Đừng đưa tôi đi",
+        "Tôi đi vệ sinh về rồi. Đưa tôi về được không?"
+      ]
     },
     {
       "id": "3-2",
@@ -333,7 +388,12 @@
       "status": "ai_checked",
       "source": "AI下書き+別AIの検査(資料の引用なし)",
       "safety": true,
-      "actionVi": "Nhanh nhưng phải an toàn, đừng để họ ngã. Nếu không kịp cũng đừng trách. Nếu bị bẩn, giúp thay đồ và ghi vào sổ."
+      "actionVi": "Nhanh nhưng phải an toàn, đừng để họ ngã. Nếu không kịp cũng đừng trách. Nếu bị bẩn, giúp thay đồ và ghi vào sổ.",
+      "answerVi": "Sắp không kịp rồi, nhanh lên, nhanh lên",
+      "distractorsVi": [
+        "Vẫn còn kịp, nhanh lên, nhanh lên",
+        "Không kịp nữa rồi, cứ từ từ cũng được"
+      ]
     },
     {
       "id": "3-3",
@@ -350,7 +410,12 @@
       "status": "ai_checked",
       "source": "AI下書き+別AIの検査(資料の引用なし)",
       "safety": true,
-      "actionVi": "Đưa đi vệ sinh. Nếu họ đi quá nhiều lần, khó đi tiểu hoặc kêu đau, hãy ghi lại và báo cho điều dưỡng (hoặc trưởng ca) vì có thể là dấu hiệu bệnh."
+      "actionVi": "Đưa đi vệ sinh. Nếu họ đi quá nhiều lần, khó đi tiểu hoặc kêu đau, hãy ghi lại và báo cho điều dưỡng (hoặc trưởng ca) vì có thể là dấu hiệu bệnh.",
+      "answerVi": "Vừa mới đi xong mà tôi lại muốn đi nữa",
+      "distractorsVi": [
+        "Vừa mới đi rồi nên tôi không muốn đi nữa",
+        "Vừa định đi thì lại không đi được"
+      ]
     },
     {
       "id": "3-4",
@@ -367,7 +432,12 @@
       "status": "ai_checked",
       "source": "AI下書き+別AIの検査(資料の引用なし)",
       "safety": true,
-      "actionVi": "Kiểm tra lần cuối đi tiểu là khi nào, bụng có căng không, có đau không, rồi báo ngay cho điều dưỡng."
+      "actionVi": "Kiểm tra lần cuối đi tiểu là khi nào, bụng có căng không, có đau không, rồi báo ngay cho điều dưỡng.",
+      "answerVi": "Tôi không đi tiểu được",
+      "distractorsVi": [
+        "Tôi đi tiểu ra rồi",
+        "Tôi không muốn đi tiểu"
+      ]
     },
     {
       "id": "3-5",
@@ -384,7 +454,12 @@
       "status": "ai_checked",
       "source": "AI下書き+別AIの検査(資料の引用なし)",
       "safety": false,
-      "actionVi": "Nói 「大丈夫ですよ」 (Không sao đâu ạ), không trách mà giúp thay đồ. Đóng cửa hoặc kéo rèm để người khác không nhìn thấy. Nếu số lần tăng lên hoặc da bị đỏ, hãy ghi lại và báo cho điều dưỡng."
+      "actionVi": "Nói 「大丈夫ですよ」 (Không sao đâu ạ), không trách mà giúp thay đồ. Đóng cửa hoặc kéo rèm để người khác không nhìn thấy. Nếu số lần tăng lên hoặc da bị đỏ, hãy ghi lại và báo cho điều dưỡng.",
+      "answerVi": "Tôi làm bẩn quần lót rồi. Xin lỗi nhé",
+      "distractorsVi": [
+        "Tôi đã cất quần lót đi rồi. Xin lỗi nhé",
+        "Có lẽ tôi sẽ làm bẩn quần lót. Xin lỗi nhé"
+      ]
     },
     {
       "id": "4-1",
@@ -401,7 +476,12 @@
       "status": "ai_checked",
       "source": "AI下書き+別AIの検査(資料の引用なし)",
       "safety": false,
-      "actionVi": "Dùng khăn che cơ thể, vừa nói chuyện vừa làm nhanh gọn."
+      "actionVi": "Dùng khăn che cơ thể, vừa nói chuyện vừa làm nhanh gọn.",
+      "answerVi": "Đừng nhìn mà, xấu hổ lắm",
+      "distractorsVi": [
+        "Nhìn tôi đi, ở một mình tôi thấy ngại",
+        "Cho tôi xem đi, không có gì xấu hổ đâu"
+      ]
     },
     {
       "id": "4-2",
@@ -418,7 +498,12 @@
       "status": "ai_checked",
       "source": "AI下書き+別AIの検査(資料の引用なし)",
       "safety": false,
-      "actionVi": "Đừng ép, hãy giải thích là để bảo vệ da. Một lúc sau hãy hỏi lại. Nếu họ vẫn từ chối, hãy hỏi ý kiến trưởng ca."
+      "actionVi": "Đừng ép, hãy giải thích là để bảo vệ da. Một lúc sau hãy hỏi lại. Nếu họ vẫn từ chối, hãy hỏi ý kiến trưởng ca.",
+      "answerVi": "Sao phải thay chứ? Vẫn còn được mà",
+      "distractorsVi": [
+        "Sao không thay? Vẫn còn bẩn mà",
+        "Sao lại không được thay? Vẫn còn được mà"
+      ]
     },
     {
       "id": "4-3",
@@ -435,7 +520,12 @@
       "status": "ai_checked",
       "source": "AI下書き+別AIの検査(資料の引用なし)",
       "safety": true,
-      "actionVi": "Lau nhẹ nhàng, không chà mạnh. Kiểm tra xem có đỏ, trầy xước hay lở loét không, ghi lại và báo cho điều dưỡng."
+      "actionVi": "Lau nhẹ nhàng, không chà mạnh. Kiểm tra xem có đỏ, trầy xước hay lở loét không, ghi lại và báo cho điều dưỡng.",
+      "answerVi": "Chỗ đó rát lắm",
+      "distractorsVi": [
+        "Chỗ đó không còn rát nữa",
+        "Lau mạnh hơn chỗ đó cho tôi"
+      ]
     },
     {
       "id": "4-4",
@@ -451,7 +541,12 @@
       "explanation": "Cảm ơn nhé. Dễ chịu rồi. 「おおきに」 = cảm ơn (tiếng Kansai; không phải nghĩa “to, lớn”). 「〜わ」: cuối câu, nhấn mạnh cảm xúc; ở Kansai cả nam và nữ đều dùng.",
       "status": "ai_checked",
       "source": "AI下書き+別AIの検査(資料の引用なし)",
-      "safety": false
+      "safety": false,
+      "answerVi": "Cảm ơn nhé. Thấy dễ chịu rồi",
+      "distractorsVi": [
+        "To quá nhỉ. Thấy dễ chịu rồi",
+        "Thôi được rồi. Không thấy dễ chịu"
+      ]
     },
     {
       "id": "4-5",
@@ -468,7 +563,12 @@
       "status": "ai_checked",
       "source": "AI下書き+別AIの検査(資料の引用なし)",
       "safety": false,
-      "actionVi": "Làm ấm tay trước khi chạm vào. Nói 「冷たくてすみません」 (Xin lỗi, tay cháu lạnh)."
+      "actionVi": "Làm ấm tay trước khi chạm vào. Nói 「冷たくてすみません」 (Xin lỗi, tay cháu lạnh).",
+      "answerVi": "Tay cháu lạnh quá nhỉ",
+      "distractorsVi": [
+        "Cháu là người lạnh lùng nhỉ",
+        "Cháu giúp tôi được không?"
+      ]
     },
     {
       "id": "5-1",
@@ -485,7 +585,12 @@
       "status": "ai_checked",
       "source": "AI下書き+別AIの検査(資料の引用なし)",
       "safety": false,
-      "actionVi": "Đừng ép ăn. Hỏi xem là do không thích, hay do món ăn cứng, khó nuốt, và ghi lại lượng còn thừa. Nếu họ khó nuốt hoặc nhiều lần ăn không hết, hãy báo cho điều dưỡng (hoặc trưởng ca)."
+      "actionVi": "Đừng ép ăn. Hỏi xem là do không thích, hay do món ăn cứng, khó nuốt, và ghi lại lượng còn thừa. Nếu họ khó nuốt hoặc nhiều lần ăn không hết, hãy báo cho điều dưỡng (hoặc trưởng ca).",
+      "answerVi": "Món này tôi không ăn được",
+      "distractorsVi": [
+        "Món này tôi hay ăn lắm",
+        "Tôi muốn ăn thêm món này"
+      ]
     },
     {
       "id": "5-2",
@@ -502,7 +607,12 @@
       "status": "ai_checked",
       "source": "AI下書き+別AIの検査(資料の引用なし)",
       "safety": false,
-      "actionVi": "Kiểm tra hồ sơ hoặc hỏi trưởng ca xem họ có bị hạn chế lượng ăn không rồi mới cho thêm."
+      "actionVi": "Kiểm tra hồ sơ hoặc hỏi trưởng ca xem họ có bị hạn chế lượng ăn không rồi mới cho thêm.",
+      "answerVi": "Cho tôi thêm một chút cơm được không?",
+      "distractorsVi": [
+        "Bớt cơm đi một chút được không?",
+        "Không cần thêm cơm nữa"
+      ]
     },
     {
       "id": "5-3",
@@ -519,7 +629,12 @@
       "status": "ai_checked",
       "source": "AI下書き+別AIの検査(資料の引用なし)",
       "safety": false,
-      "actionVi": "Nếu người đó bị hạn chế lượng ăn, hãy giữ đúng lượng quy định."
+      "actionVi": "Nếu người đó bị hạn chế lượng ăn, hãy giữ đúng lượng quy định.",
+      "answerVi": "Ngon thật, ăn bao nhiêu cũng được",
+      "distractorsVi": [
+        "Ngon thật, nhưng tôi không ăn nổi nữa",
+        "Ngon thật, nhưng chắc là đắt tiền"
+      ]
     },
     {
       "id": "5-4",
@@ -536,7 +651,12 @@
       "status": "ai_checked",
       "source": "AI下書き+別AIの検査(資料の引用なし)",
       "safety": true,
-      "actionVi": "Chưa xác nhận xong thì không cho ăn cá. Kiểm tra hồ sơ hoặc hỏi trưởng ca xem đó là dị ứng hay chỉ không thích. Nếu là dị ứng thì tuyệt đối không cho ăn. Nếu lỡ ăn nhầm, hãy báo ngay cho điều dưỡng."
+      "actionVi": "Chưa xác nhận xong thì không cho ăn cá. Kiểm tra hồ sơ hoặc hỏi trưởng ca xem đó là dị ứng hay chỉ không thích. Nếu là dị ứng thì tuyệt đối không cho ăn. Nếu lỡ ăn nhầm, hãy báo ngay cho điều dưỡng.",
+      "answerVi": "Tôi không ăn được cá",
+      "distractorsVi": [
+        "Tôi rất thích cá",
+        "Nhà tôi không có cá"
+      ]
     },
     {
       "id": "5-5",
@@ -553,7 +673,12 @@
       "status": "ai_checked",
       "source": "AI下書き+別AIの検査(資料の引用なし)",
       "safety": false,
-      "actionVi": "Kiểm tra trà không quá nóng rồi mới đưa (cẩn thận bỏng)."
+      "actionVi": "Kiểm tra trà không quá nóng rồi mới đưa (cẩn thận bỏng).",
+      "answerVi": "Cho tôi trà ấm",
+      "distractorsVi": [
+        "Cho tôi trà lạnh",
+        "Cho tôi trà đặc"
+      ]
     },
     {
       "id": "6-1",
@@ -570,7 +695,12 @@
       "status": "ai_checked",
       "source": "AI下書き+別AIの検査(資料の引用なし)",
       "safety": true,
-      "actionVi": "Đừng ép ăn. Báo cho điều dưỡng (hoặc trưởng ca) để bàn về cách chế biến (thái nhỏ, làm mềm)."
+      "actionVi": "Đừng ép ăn. Báo cho điều dưỡng (hoặc trưởng ca) để bàn về cách chế biến (thái nhỏ, làm mềm).",
+      "answerVi": "Món này cứng quá, tôi không nhai được",
+      "distractorsVi": [
+        "Món này cứng quá nhưng tôi vẫn nhai được",
+        "Món này mềm quá, tôi không nhai được"
+      ]
     },
     {
       "id": "6-2",
@@ -587,7 +717,12 @@
       "status": "ai_checked",
       "source": "AI下書き+別AIの検査(資料の引用なし)",
       "safety": true,
-      "actionVi": "Cho dừng ăn ngay, quan sát xem có sặc, ho, sắc mặt thế nào. Nếu họ có vẻ khó thở, đừng rời đi mà gọi người hỗ trợ. Dù đã ổn lại cũng hãy ghi lại và báo cho điều dưỡng."
+      "actionVi": "Cho dừng ăn ngay, quan sát xem có sặc, ho, sắc mặt thế nào. Nếu họ có vẻ khó thở, đừng rời đi mà gọi người hỗ trợ. Dù đã ổn lại cũng hãy ghi lại và báo cho điều dưỡng.",
+      "answerVi": "Không hiểu sao tôi thấy nghẹn ở cổ họng",
+      "distractorsVi": [
+        "Không hiểu sao tôi thấy khát nước",
+        "Tôi muốn thứ gì đó tốt cho cổ họng"
+      ]
     },
     {
       "id": "6-3",
@@ -604,7 +739,12 @@
       "status": "ai_checked",
       "source": "AI下書き+別AIの検査(資料の引用なし)",
       "safety": false,
-      "actionVi": "Kiểm tra kế hoạch chăm sóc hoặc bảng ăn xem họ có bị hạn chế muối không. Nếu có hoặc không rõ, đừng tự ý cho thêm mà hãy hỏi điều dưỡng (hoặc trưởng ca)."
+      "actionVi": "Kiểm tra kế hoạch chăm sóc hoặc bảng ăn xem họ có bị hạn chế muối không. Nếu có hoặc không rõ, đừng tự ý cho thêm mà hãy hỏi điều dưỡng (hoặc trưởng ca).",
+      "answerVi": "Nhạt quá. Rưới xì dầu cho tôi được không?",
+      "distractorsVi": [
+        "Đậm quá. Đừng rưới xì dầu",
+        "Nhạt quá. Dọn đi cho tôi được không?"
+      ]
     },
     {
       "id": "6-4",
@@ -621,7 +761,12 @@
       "status": "ai_checked",
       "source": "AI下書き+別AIの検査(資料の引用なし)",
       "safety": false,
-      "actionVi": "Ghi lại lượng đã ăn. Nếu nhiều ngày liền ăn ít hơn bình thường, hãy báo cho điều dưỡng (hoặc trưởng ca)."
+      "actionVi": "Ghi lại lượng đã ăn. Nếu nhiều ngày liền ăn ít hơn bình thường, hãy báo cho điều dưỡng (hoặc trưởng ca).",
+      "answerVi": "Thôi được rồi, tôi no rồi",
+      "distractorsVi": [
+        "Cho tôi thêm, tôi chưa no",
+        "Vị ngon quá, tôi muốn ăn thật no"
+      ]
     },
     {
       "id": "6-5",
@@ -638,7 +783,12 @@
       "status": "ai_checked",
       "source": "AI下書き+別AIの検査(資料の引用なし)",
       "safety": true,
-      "actionVi": "Nếu họ không nói được hoặc không ho được, có thể bị nghẹt thở: hãy gọi người ngay và báo cho điều dưỡng. Nếu vẫn còn ho, cho họ hơi cúi người về trước để dễ ho ra. Nếu ho không dứt, có vẻ khó thở hoặc sắc mặt xấu, đừng rời đi, hãy bấm chuông gọi người. Dù đã ổn lại, cũng hãy ghi lại việc bị sặc và báo cho điều dưỡng."
+      "actionVi": "Nếu họ không nói được hoặc không ho được, có thể bị nghẹt thở: hãy gọi người ngay và báo cho điều dưỡng. Nếu vẫn còn ho, cho họ hơi cúi người về trước để dễ ho ra. Nếu ho không dứt, có vẻ khó thở hoặc sắc mặt xấu, đừng rời đi, hãy bấm chuông gọi người. Dù đã ổn lại, cũng hãy ghi lại việc bị sặc và báo cho điều dưỡng.",
+      "answerVi": "Tôi bị sặc, khổ sở quá",
+      "distractorsVi": [
+        "Tôi hết bị sặc rồi, may quá",
+        "Tôi bị sặc, xấu hổ quá"
+      ]
     },
     {
       "id": "7-1",
@@ -655,7 +805,12 @@
       "status": "ai_checked",
       "source": "AI下書き+別AIの検査(資料の引用なし)",
       "safety": false,
-      "actionVi": "Kiểm tra hồ sơ xem họ có bị hạn chế lượng nước hoặc cần làm sánh (とろみ) không, rồi đưa đồ uống. Ghi lại lượng đã uống; nếu tình trạng khát nhiều kéo dài, hãy báo cho điều dưỡng (hoặc trưởng ca)."
+      "actionVi": "Kiểm tra hồ sơ xem họ có bị hạn chế lượng nước hoặc cần làm sánh (とろみ) không, rồi đưa đồ uống. Ghi lại lượng đã uống; nếu tình trạng khát nhiều kéo dài, hãy báo cho điều dưỡng (hoặc trưởng ca).",
+      "answerVi": "Cổ họng khô khốc rồi, cho tôi nước",
+      "distractorsVi": [
+        "Cổ họng đã khô nhưng giờ không cần nước nữa",
+        "Bác khát khô cổ à? Cháu đưa nước nhé"
+      ]
     },
     {
       "id": "7-2",
@@ -672,7 +827,12 @@
       "status": "ai_checked",
       "source": "AI下書き+別AIの検査(資料の引用なし)",
       "safety": true,
-      "actionVi": "Nếu không bị hạn chế nước, mời uống từng chút một bằng đồ uống họ thích hoặc thạch để tránh mất nước. Ghi lại lượng đã uống, và báo cho điều dưỡng (hoặc trưởng ca) việc họ không uống vì ngại đi vệ sinh."
+      "actionVi": "Nếu không bị hạn chế nước, mời uống từng chút một bằng đồ uống họ thích hoặc thạch để tránh mất nước. Ghi lại lượng đã uống, và báo cho điều dưỡng (hoặc trưởng ca) việc họ không uống vì ngại đi vệ sinh.",
+      "answerVi": "Tôi không cần nước. Uống vào lại hay đi tiểu",
+      "distractorsVi": [
+        "Tôi muốn uống nước. Tôi sẽ uống gần nhà vệ sinh",
+        "Tôi không cần nước. Tôi vừa đi vệ sinh xong"
+      ]
     },
     {
       "id": "7-3",
@@ -689,7 +849,12 @@
       "status": "ai_checked",
       "source": "AI下書き+別AIの検査(資料の引用なし)",
       "safety": false,
-      "actionVi": "Cho uống từng chút một, chia làm nhiều lần, và ghi lại lượng đã uống. Nếu nhiều ngày liền uống ít, hãy báo cho điều dưỡng (hoặc trưởng ca)."
+      "actionVi": "Cho uống từng chút một, chia làm nhiều lần, và ghi lại lượng đã uống. Nếu nhiều ngày liền uống ít, hãy báo cho điều dưỡng (hoặc trưởng ca).",
+      "answerVi": "Trà chỉ cần một chút thôi",
+      "distractorsVi": [
+        "Trà thì đợi một chút nhé",
+        "Trà thì nhiều mới được"
+      ]
     },
     {
       "id": "7-4",
@@ -705,7 +870,12 @@
       "explanation": "Cái này được ướp lạnh kỹ, mát lạnh ngon quá. 「よう」 = rất, kỹ (= よく; cách nói Kansai và miền Tây Nhật Bản; ở đây không phải nghĩa “không thể”). 「冷えてて」 = đang lạnh (= 冷えていて; cách nói thân mật dùng trên toàn quốc). 「〜わ」: cuối câu, nhấn mạnh cảm xúc; ở Kansai cả nam và nữ đều dùng.",
       "status": "ai_checked",
       "source": "AI下書き+別AIの検査(資料の引用なし)",
-      "safety": false
+      "safety": false,
+      "answerVi": "Cái này được làm lạnh kỹ, ngon lắm",
+      "distractorsVi": [
+        "Cái này không lạnh lắm nhưng vẫn ngon",
+        "Cái này lạnh quá nên không ngon"
+      ]
     },
     {
       "id": "7-5",
@@ -722,7 +892,12 @@
       "status": "ai_checked",
       "source": "AI下書き+別AIの検査(資料の引用なし)",
       "safety": true,
-      "actionVi": "Giảm lượng mỗi lần, chia ra nhiều lần để mời uống (kiểm tra hồ sơ xem có bị hạn chế nước hoặc cần làm sánh không). Nếu tổng lượng uống trong ngày ít, hãy báo cho điều dưỡng (hoặc trưởng ca)."
+      "actionVi": "Giảm lượng mỗi lần, chia ra nhiều lần để mời uống (kiểm tra hồ sơ xem có bị hạn chế nước hoặc cần làm sánh không). Nếu tổng lượng uống trong ngày ít, hãy báo cho điều dưỡng (hoặc trưởng ca).",
+      "answerVi": "Nhiều thế thì tôi không uống nổi",
+      "distractorsVi": [
+        "Nhiều thế mà cũng uống được giỏi nhỉ",
+        "Cho tôi uống nhiều hơn nữa"
+      ]
     },
     {
       "id": "8-1",
@@ -739,7 +914,12 @@
       "status": "ai_checked",
       "source": "AI下書き+別AIの検査(資料の引用なし)",
       "safety": true,
-      "actionVi": "Đừng chỉ dựa vào lời họ nói, hãy kiểm tra sổ ghi uống thuốc. Nếu không rõ thì đừng cho uống mà hỏi điều dưỡng (để tránh uống hai lần)."
+      "actionVi": "Đừng chỉ dựa vào lời họ nói, hãy kiểm tra sổ ghi uống thuốc. Nếu không rõ thì đừng cho uống mà hỏi điều dưỡng (để tránh uống hai lần).",
+      "answerVi": "Tôi uống thuốc rồi",
+      "distractorsVi": [
+        "Hãy uống thuốc đi nhé",
+        "Đừng uống thuốc nữa"
+      ]
     },
     {
       "id": "8-2",
@@ -756,7 +936,12 @@
       "status": "ai_checked",
       "source": "AI下書き+別AIの検査(資料の引用なし)",
       "safety": false,
-      "actionVi": "Đừng ép uống. Không tự ý nghiền hay trộn thuốc, hãy hỏi ý kiến điều dưỡng. Ghi lại việc họ không uống được."
+      "actionVi": "Đừng ép uống. Không tự ý nghiền hay trộn thuốc, hãy hỏi ý kiến điều dưỡng. Ghi lại việc họ không uống được.",
+      "answerVi": "Đắng thế này thì tôi không uống nổi",
+      "distractorsVi": [
+        "Đắng thế mà cũng uống được giỏi nhỉ",
+        "Đắng nhưng tôi vẫn uống được"
+      ]
     },
     {
       "id": "8-3",
@@ -773,7 +958,12 @@
       "status": "ai_checked",
       "source": "AI下書き+別AIの検査(資料の引用なし)",
       "safety": true,
-      "actionVi": "Trước tiên cho họ ngồi xuống, trông chừng để không bị ngã, và báo ngay cho điều dưỡng (có thể là tác dụng phụ của thuốc). Không tự quyết định ngừng thuốc."
+      "actionVi": "Trước tiên cho họ ngồi xuống, trông chừng để không bị ngã, và báo ngay cho điều dưỡng (có thể là tác dụng phụ của thuốc). Không tự quyết định ngừng thuốc.",
+      "answerVi": "Cứ uống thuốc này là tôi thấy chóng mặt, loạng choạng",
+      "distractorsVi": [
+        "Uống thuốc này xong thì tôi hết loạng choạng",
+        "Uống thuốc này tôi cũng không bị loạng choạng"
+      ]
     },
     {
       "id": "8-4",
@@ -790,7 +980,12 @@
       "status": "ai_checked",
       "source": "AI下書き+別AIの検査(資料の引用なし)",
       "safety": true,
-      "actionVi": "Trước tiên xem họ có sặc, khó thở hay thay đổi giọng nói không. Nếu họ có vẻ khó thở, đừng rời đi mà gọi điều dưỡng ngay. Không tự ý nghiền thuốc; hãy hỏi điều dưỡng về cách uống."
+      "actionVi": "Trước tiên xem họ có sặc, khó thở hay thay đổi giọng nói không. Nếu họ có vẻ khó thở, đừng rời đi mà gọi điều dưỡng ngay. Không tự ý nghiền thuốc; hãy hỏi điều dưỡng về cách uống.",
+      "answerVi": "Viên thuốc mắc ở cổ họng, khổ quá",
+      "distractorsVi": [
+        "Viên thuốc mắc ở cổ họng cũng không sao",
+        "Viên thuốc bị mắc ở cổ họng nhưng đã trôi rồi"
+      ]
     },
     {
       "id": "8-5",
@@ -807,7 +1002,12 @@
       "status": "ai_checked",
       "source": "AI下書き+別AIの検査(資料の引用なし)",
       "safety": false,
-      "actionVi": "Không để thuốc lại đó (có thể quên uống hoặc người khác uống nhầm). Tạm cầm thuốc lại, một lúc sau mời uống lại. Nếu họ không uống được, hãy báo cho điều dưỡng."
+      "actionVi": "Không để thuốc lại đó (có thể quên uống hoặc người khác uống nhầm). Tạm cầm thuốc lại, một lúc sau mời uống lại. Nếu họ không uống được, hãy báo cho điều dưỡng.",
+      "answerVi": "Lát nữa tôi uống, để đó cho tôi nhé",
+      "distractorsVi": [
+        "Lát nữa tôi uống, mang từ chỗ đó đi nhé",
+        "Tôi uống rồi, đừng để ở đó nhé"
+      ]
     },
     {
       "id": "9-1",
@@ -824,7 +1024,12 @@
       "status": "ai_checked",
       "source": "AI下書き+別AIの検査(資料の引用なし)",
       "safety": true,
-      "actionVi": "Ngừng dội nước, hạ nhiệt độ ngay và kiểm tra bằng nhiệt kế. Nếu da bị đỏ, hãy làm mát và báo cho điều dưỡng."
+      "actionVi": "Ngừng dội nước, hạ nhiệt độ ngay và kiểm tra bằng nhiệt kế. Nếu da bị đỏ, hãy làm mát và báo cho điều dưỡng.",
+      "answerVi": "Nước nóng quá. Pha nguội bớt cho tôi được không?",
+      "distractorsVi": [
+        "Nước nguội quá. Làm nóng hơn được không?",
+        "Nước vừa rồi. Cứ để vậy được không?"
+      ]
     },
     {
       "id": "9-2",
@@ -841,7 +1046,12 @@
       "status": "ai_checked",
       "source": "AI下書き+別AIの検査(資料の引用なし)",
       "safety": true,
-      "actionVi": "Kiểm tra nhiệt độ nước rồi dội từ chân lên để làm ấm. Nếu họ run mãi không dứt hoặc sắc mặt xấu, hãy báo cho điều dưỡng (lần sau hãy làm ấm phòng thay đồ và phòng tắm trước)."
+      "actionVi": "Kiểm tra nhiệt độ nước rồi dội từ chân lên để làm ấm. Nếu họ run mãi không dứt hoặc sắc mặt xấu, hãy báo cho điều dưỡng (lần sau hãy làm ấm phòng thay đồ và phòng tắm trước).",
+      "answerVi": "Lạnh quá lạnh quá, dội nước nóng cho tôi nhanh lên",
+      "distractorsVi": [
+        "Nóng quá nóng quá, dội nước lạnh cho tôi nhanh lên",
+        "Lạnh quá lạnh quá, tôi muốn ra khỏi bồn tắm"
+      ]
     },
     {
       "id": "9-3",
@@ -858,7 +1068,12 @@
       "status": "ai_checked",
       "source": "AI下書き+別AIの検査(資料の引用なし)",
       "safety": true,
-      "actionVi": "Không rời đi, gọi thêm người hỗ trợ ngay. Không để họ tự đứng dậy. Rút nút bồn cho nước rút bớt, hai người trở lên cùng đỡ họ ra. Cho nằm ở chỗ mát. Nếu họ tỉnh táo thì cho uống nước từng chút một. Báo ngay cho điều dưỡng."
+      "actionVi": "Không rời đi, gọi thêm người hỗ trợ ngay. Không để họ tự đứng dậy. Rút nút bồn cho nước rút bớt, hai người trở lên cùng đỡ họ ra. Cho nằm ở chỗ mát. Nếu họ tỉnh táo thì cho uống nước từng chút một. Báo ngay cho điều dưỡng.",
+      "answerVi": "Không hiểu sao tôi thấy choáng vì nóng, đầu óc lơ mơ",
+      "distractorsVi": [
+        "Tôi hết choáng rồi, đầu óc tỉnh táo rồi",
+        "Sao? Bác bị choáng vì nóng à? Đầu óc lơ mơ à?"
+      ]
     },
     {
       "id": "9-4",
@@ -875,7 +1090,12 @@
       "status": "ai_checked",
       "source": "AI下書き+別AIの検査(資料の引用なし)",
       "safety": false,
-      "actionVi": "Có người da yếu, nên đừng chà quá mạnh; vừa kỳ vừa xem da có bị đỏ không."
+      "actionVi": "Có người da yếu, nên đừng chà quá mạnh; vừa kỳ vừa xem da có bị đỏ không.",
+      "answerVi": "Kỳ lưng mạnh hơn một chút nữa nhé",
+      "distractorsVi": [
+        "Xoa lưng nhẹ nhàng hơn một chút nhé",
+        "Đừng kỳ lưng nữa nhé"
+      ]
     },
     {
       "id": "9-5",
@@ -892,7 +1112,12 @@
       "status": "ai_checked",
       "source": "AI下書き+別AIの検査(資料の引用なし)",
       "safety": false,
-      "actionVi": "Đừng ép tắm. Hỏi lý do (lạnh, mệt, xấu hổ…). Nếu họ có vẻ không khỏe, hãy báo cho điều dưỡng; nếu họ từ chối nhiều lần, hãy hỏi ý kiến trưởng ca."
+      "actionVi": "Đừng ép tắm. Hỏi lý do (lạnh, mệt, xấu hổ…). Nếu họ có vẻ không khỏe, hãy báo cho điều dưỡng; nếu họ từ chối nhiều lần, hãy hỏi ý kiến trưởng ca.",
+      "answerVi": "Hôm nay tôi không tắm",
+      "distractorsVi": [
+        "Hôm nay tôi muốn tắm",
+        "Hôm nay tôi tắm rồi"
+      ]
     },
     {
       "id": "10-1",
@@ -909,7 +1134,12 @@
       "status": "ai_checked",
       "source": "AI下書き+別AIの検査(資料の引用なし)",
       "safety": true,
-      "actionVi": "Dừng lại, nói chuyện với họ, giải thích từng bước sẽ làm gì và làm thật chậm."
+      "actionVi": "Dừng lại, nói chuyện với họ, giải thích từng bước sẽ làm gì và làm thật chậm.",
+      "answerVi": "Đừng giục tôi như thế, tôi sợ mà",
+      "distractorsVi": [
+        "Nhanh lên, tôi sợ nên làm cho xong nhanh đi",
+        "Xin lỗi vì đã giục, bác có sợ không?"
+      ]
     },
     {
       "id": "10-2",
@@ -926,7 +1156,12 @@
       "status": "ai_checked",
       "source": "AI下書き+別AIの検査(資料の引用なし)",
       "safety": true,
-      "actionVi": "Đừng ép đứng dậy. Hỏi đau ở đâu, xem có sưng hay bầm tím không, và báo ngay cho điều dưỡng."
+      "actionVi": "Đừng ép đứng dậy. Hỏi đau ở đâu, xem có sưng hay bầm tím không, và báo ngay cho điều dưỡng.",
+      "answerVi": "Chân đau quá, tôi không đứng dậy được",
+      "distractorsVi": [
+        "Chân đau nên tôi không muốn đứng dậy",
+        "Chân đau nhưng tôi tự đứng được"
+      ]
     },
     {
       "id": "10-3",
@@ -943,7 +1178,12 @@
       "status": "ai_checked",
       "source": "AI下書き+別AIの検査(資料の引用なし)",
       "safety": false,
-      "actionVi": "Vừa nói chuyện vừa di chuyển chậm, theo tốc độ của họ."
+      "actionVi": "Vừa nói chuyện vừa di chuyển chậm, theo tốc độ của họ.",
+      "answerVi": "Đỡ tôi di chuyển từ từ thôi nhé",
+      "distractorsVi": [
+        "Cháu sẽ đỡ bác di chuyển từ từ",
+        "Đừng di chuyển tôi từ từ"
+      ]
     },
     {
       "id": "10-4",
@@ -960,7 +1200,12 @@
       "status": "ai_checked",
       "source": "AI下書き+別AIの検査(資料の引用なし)",
       "safety": true,
-      "actionVi": "Luôn kiểm tra cả hai phanh; nếu chưa gài thì gài vào rồi mới chuyển người. Cảm ơn họ đã nhắc."
+      "actionVi": "Luôn kiểm tra cả hai phanh; nếu chưa gài thì gài vào rồi mới chuyển người. Cảm ơn họ đã nhắc.",
+      "answerVi": "Chưa gài phanh phải không?",
+      "distractorsVi": [
+        "Phanh đã gài chắc chắn rồi nhỉ",
+        "Đừng gài phanh được không?"
+      ]
     },
     {
       "id": "10-5",
@@ -977,7 +1222,12 @@
       "status": "ai_checked",
       "source": "AI下書き+別AIの検査(資料の引用なし)",
       "safety": true,
-      "actionVi": "Giúp ngồi lại theo cách của cơ sở (ví dụ hai người cùng làm). Nếu bị tuột xuống có thể bị ngã. Đừng cố kéo lên một mình; nếu cần, hãy gọi thêm người."
+      "actionVi": "Giúp ngồi lại theo cách của cơ sở (ví dụ hai người cùng làm). Nếu bị tuột xuống có thể bị ngã. Đừng cố kéo lên một mình; nếu cần, hãy gọi thêm người.",
+      "answerVi": "Mông tôi bị tụt xuống rồi. Giúp tôi ngồi lại được không?",
+      "distractorsVi": [
+        "Mông không bị tụt đâu. Không cần ngồi lại",
+        "Mông tôi đau. Đừng cho tôi ngồi nữa được không?"
+      ]
     },
     {
       "id": "11-1",
@@ -994,7 +1244,12 @@
       "status": "ai_checked",
       "source": "AI下書き+別AIの検査(資料の引用なし)",
       "safety": true,
-      "actionVi": "Cho họ ngồi xuống ghế gần đó. Xem họ có thở dốc không, sắc mặt thế nào; nếu họ mệt nhanh hơn bình thường, hãy báo cho điều dưỡng (hoặc trưởng ca). Nếu đau ngực hoặc khó thở, hãy báo ngay cho điều dưỡng."
+      "actionVi": "Cho họ ngồi xuống ghế gần đó. Xem họ có thở dốc không, sắc mặt thế nào; nếu họ mệt nhanh hơn bình thường, hãy báo cho điều dưỡng (hoặc trưởng ca). Nếu đau ngực hoặc khó thở, hãy báo ngay cho điều dưỡng.",
+      "answerVi": "Cho tôi nghỉ một chút. Mệt quá",
+      "distractorsVi": [
+        "Cho tôi đi thêm nữa. Tôi khỏe mà",
+        "Cho tôi nghỉ một chút. Giỏi quá nhỉ"
+      ]
     },
     {
       "id": "11-2",
@@ -1011,7 +1266,12 @@
       "status": "ai_checked",
       "source": "AI下書き+別AIの検査(資料の引用なし)",
       "safety": true,
-      "actionVi": "Đỡ người họ ngay, dừng lại và cho ngồi xuống. Nếu không đỡ nổi, đừng cố mà hãy từ từ cho họ ngồi xuống sàn. Gọi người và báo cho điều dưỡng."
+      "actionVi": "Đỡ người họ ngay, dừng lại và cho ngồi xuống. Nếu không đỡ nổi, đừng cố mà hãy từ từ cho họ ngồi xuống sàn. Gọi người và báo cho điều dưỡng.",
+      "answerVi": "Chân tôi bước không vững, sắp ngã rồi",
+      "distractorsVi": [
+        "Chân tôi vướng víu, sắp tuột giày rồi",
+        "Chân tôi nhẹ nhàng, chạy được luôn"
+      ]
     },
     {
       "id": "11-3",
@@ -1028,7 +1288,12 @@
       "status": "ai_checked",
       "source": "AI下書き+別AIの検査(資料の引用なし)",
       "safety": false,
-      "actionVi": "Để họ không đi khi không có gậy, mời họ ngồi chờ tại chỗ và cùng tìm."
+      "actionVi": "Để họ không đi khi không có gậy, mời họ ngồi chờ tại chỗ và cùng tìm.",
+      "answerVi": "Cây gậy tôi để đâu rồi nhỉ",
+      "distractorsVi": [
+        "Để cây gậy ở đâu đó thôi",
+        "Tôi biết tôi để cây gậy ở đâu"
+      ]
     },
     {
       "id": "11-4",
@@ -1045,7 +1310,12 @@
       "status": "ai_checked",
       "source": "AI下書き+別AIの検査(資料の引用なし)",
       "safety": false,
-      "actionVi": "Đứng bên cạnh trông chừng xem họ có loạng choạng khi đứng dậy không."
+      "actionVi": "Đứng bên cạnh trông chừng xem họ có loạng choạng khi đứng dậy không.",
+      "answerVi": "Vậy thì, đến lúc mình đi thôi",
+      "distractorsVi": [
+        "Vậy thì, mình chạy nhanh lên nào",
+        "Vậy thì, mình cứ ở đây thêm nhé"
+      ]
     },
     {
       "id": "11-5",
@@ -1062,7 +1332,12 @@
       "status": "ai_checked",
       "source": "AI下書き+別AIの検査(資料の引用なし)",
       "safety": false,
-      "actionVi": "Trông chừng đến khi họ ngồi xuống ghế hoặc giường. Nếu người đó có nguy cơ ngã, hãy tiếp tục đi bên cạnh; nếu họ từ chối, hãy báo cho trưởng ca."
+      "actionVi": "Trông chừng đến khi họ ngồi xuống ghế hoặc giường. Nếu người đó có nguy cơ ngã, hãy tiếp tục đi bên cạnh; nếu họ từ chối, hãy báo cho trưởng ca.",
+      "answerVi": "Cảm ơn nhé, đến đây là được rồi",
+      "distractorsVi": [
+        "Cảm ơn nhé, tôi muốn đi xa hơn nữa",
+        "To nhỉ, phòng này đẹp quá"
+      ]
     },
     {
       "id": "12-1",
@@ -1079,7 +1354,12 @@
       "status": "ai_checked",
       "source": "AI下書き+別AIの検査(資料の引用なし)",
       "safety": true,
-      "actionVi": "Đo nhiệt độ, huyết áp và báo cho điều dưỡng (hoặc trưởng ca), kèm theo những điểm khác thường."
+      "actionVi": "Đo nhiệt độ, huyết áp và báo cho điều dưỡng (hoặc trưởng ca), kèm theo những điểm khác thường.",
+      "answerVi": "Người tôi uể oải, khó chịu không chịu nổi",
+      "distractorsVi": [
+        "Người uể oải nhưng không sao",
+        "Người nhẹ nhõm, thích quá"
+      ]
     },
     {
       "id": "12-2",
@@ -1096,7 +1376,12 @@
       "status": "ai_checked",
       "source": "AI下書き+別AIの検査(資料の引用なし)",
       "safety": true,
-      "actionVi": "Đo nhiệt độ và báo cho điều dưỡng (hoặc trưởng ca)."
+      "actionVi": "Đo nhiệt độ và báo cho điều dưỡng (hoặc trưởng ca).",
+      "answerVi": "Hình như tôi bị sốt, mặt nóng lắm",
+      "distractorsVi": [
+        "Tôi không sốt, chỉ là mặt nóng thôi",
+        "Tôi đã bị sốt, nhưng giờ mặt không nóng nữa"
+      ]
     },
     {
       "id": "12-3",
@@ -1113,7 +1398,12 @@
       "status": "ai_checked",
       "source": "AI下書き+別AIの検査(資料の引用なし)",
       "safety": true,
-      "actionVi": "Cho họ nghiêng mặt sang một bên hoặc ngồi dậy để chất nôn không bị sặc vào đường thở. Đừng rời đi, hãy gọi người và báo ngay cho điều dưỡng."
+      "actionVi": "Cho họ nghiêng mặt sang một bên hoặc ngồi dậy để chất nôn không bị sặc vào đường thở. Đừng rời đi, hãy gọi người và báo ngay cho điều dưỡng.",
+      "answerVi": "Không hiểu sao tôi thấy khó chịu, sắp nôn rồi",
+      "distractorsVi": [
+        "Không hiểu sao tôi thấy dễ chịu, tôi muốn quay về",
+        "Không hiểu sao tôi thấy khó chịu, tôi muốn về phòng"
+      ]
     },
     {
       "id": "12-4",
@@ -1130,7 +1420,12 @@
       "status": "ai_checked",
       "source": "AI下書き+別AIの検査(資料の引用なし)",
       "safety": true,
-      "actionVi": "Đo nhiệt độ, giữ ấm cơ thể và báo cho điều dưỡng (hoặc trưởng ca)."
+      "actionVi": "Đo nhiệt độ, giữ ấm cơ thể và báo cho điều dưỡng (hoặc trưởng ca).",
+      "answerVi": "Tôi rùng mình, thấy ớn lạnh",
+      "distractorsVi": [
+        "Nếu tôi rùng mình ớn lạnh thì tôi sẽ nói nhé",
+        "Tôi rùng mình nhưng không thấy lạnh"
+      ]
     },
     {
       "id": "12-5",
@@ -1147,7 +1442,12 @@
       "status": "ai_checked",
       "source": "AI下書き+別AIの検査(資料の引用なし)",
       "safety": true,
-      "actionVi": "Đừng cố hỏi, để một lúc rồi quan sát lại. Dù họ nói không sao, nếu thấy khác thường (sắc mặt, ăn uống, tinh thần), hãy báo cho điều dưỡng (hoặc trưởng ca)."
+      "actionVi": "Đừng cố hỏi, để một lúc rồi quan sát lại. Dù họ nói không sao, nếu thấy khác thường (sắc mặt, ăn uống, tinh thần), hãy báo cho điều dưỡng (hoặc trưởng ca).",
+      "answerVi": "Không có gì to tát đâu, kệ tôi",
+      "distractorsVi": [
+        "Nếu có chuyện gì to tát thì đừng bỏ mặc tôi",
+        "Không có gì to tát đâu, trông chừng tôi nhé"
+      ]
     },
     {
       "id": "13-1",
@@ -1164,7 +1464,12 @@
       "status": "ai_checked",
       "source": "AI下書き+別AIの検査(資料の引用なし)",
       "safety": true,
-      "actionVi": "Hỏi đau từ khi nào, đau mức nào và báo cho điều dưỡng. Kiểm tra xem gần đây họ có bị ngã không."
+      "actionVi": "Hỏi đau từ khi nào, đau mức nào và báo cho điều dưỡng. Kiểm tra xem gần đây họ có bị ngã không.",
+      "answerVi": "Thắt lưng tôi đau, chịu không nổi",
+      "distractorsVi": [
+        "Thắt lưng đau nhưng không sao",
+        "Thắt lưng không đau, dễ chịu lắm"
+      ]
     },
     {
       "id": "13-2",
@@ -1181,7 +1486,12 @@
       "status": "ai_checked",
       "source": "AI下書き+別AIの検査(資料の引用なし)",
       "safety": true,
-      "actionVi": "Hỏi đau ở đâu, có sốt không, có buồn nôn không, đi ngoài thế nào, và báo cho điều dưỡng."
+      "actionVi": "Hỏi đau ở đâu, có sốt không, có buồn nôn không, đi ngoài thế nào, và báo cho điều dưỡng.",
+      "answerVi": "Bụng tôi đau âm ỉ",
+      "distractorsVi": [
+        "Bụng tôi không đau âm ỉ",
+        "Tôi đói bụng, bụng đang sôi"
+      ]
     },
     {
       "id": "13-3",
@@ -1198,7 +1508,12 @@
       "status": "ai_checked",
       "source": "AI下書き+別AIの検査(資料の引用なし)",
       "safety": true,
-      "actionVi": "Ngừng chạm vào ngay. Xem có sưng, bầm tím hay nóng không, và báo cho điều dưỡng. Kiểm tra xem họ có bị ngã không."
+      "actionVi": "Ngừng chạm vào ngay. Xem có sưng, bầm tím hay nóng không, và báo cho điều dưỡng. Kiểm tra xem họ có bị ngã không.",
+      "answerVi": "Đừng chạm vào chỗ đó, đau",
+      "distractorsVi": [
+        "Chạm vào chỗ đó thì bị đỏ và đau",
+        "Chạm vào chỗ đó đi, dễ chịu lắm"
+      ]
     },
     {
       "id": "13-4",
@@ -1215,7 +1530,12 @@
       "status": "ai_checked",
       "source": "AI下書き+別AIの検査(資料の引用なし)",
       "safety": true,
-      "actionVi": "Đừng cố gập. Hỏi từ khi nào, xem có sưng, nóng không, có bị ngã không, rồi báo cho điều dưỡng."
+      "actionVi": "Đừng cố gập. Hỏi từ khi nào, xem có sưng, nóng không, có bị ngã không, rồi báo cho điều dưỡng.",
+      "answerVi": "Đầu gối tôi đau, không gập được",
+      "distractorsVi": [
+        "Đầu gối khỏi rồi, gập dễ dàng",
+        "Đầu gối đau nhưng tôi vẫn hay gập"
+      ]
     },
     {
       "id": "13-5",
@@ -1232,7 +1552,12 @@
       "status": "ai_checked",
       "source": "AI下書き+別AIの検査(資料の引用なし)",
       "safety": true,
-      "actionVi": "Dù đã đỡ, vẫn ghi lại và báo cho điều dưỡng (thay đổi của cơn đau cũng là thông tin quan trọng)."
+      "actionVi": "Dù đã đỡ, vẫn ghi lại và báo cho điều dưỡng (thay đổi của cơn đau cũng là thông tin quan trọng).",
+      "answerVi": "Cơn đau đầu đã đỡ nhiều rồi",
+      "distractorsVi": [
+        "Cơn đau đầu đã nặng hơn nhiều rồi",
+        "Cơn đau đầu lại bắt đầu rồi"
+      ]
     },
     {
       "id": "14-1",
@@ -1249,7 +1574,12 @@
       "status": "ai_checked",
       "source": "AI下書き+別AIの検査(資料の引用なし)",
       "safety": false,
-      "actionVi": "Đắp thêm chăn và kiểm tra tay chân có lạnh quá không. Nếu tay chân đổi màu hoặc lạnh hơn bình thường nhiều, hãy báo cho điều dưỡng."
+      "actionVi": "Đắp thêm chăn và kiểm tra tay chân có lạnh quá không. Nếu tay chân đổi màu hoặc lạnh hơn bình thường nhiều, hãy báo cho điều dưỡng.",
+      "answerVi": "Chân tôi lạnh khó chịu, lấy thêm một cái chăn được không?",
+      "distractorsVi": [
+        "Chân tôi lạnh khó chịu, đừng lấy chăn ra",
+        "Chân lạnh cũng không sao, không cần chăn nữa"
+      ]
     },
     {
       "id": "14-2",
@@ -1266,7 +1596,12 @@
       "status": "ai_checked",
       "source": "AI下書き+別AIの検査(資料の引用なし)",
       "safety": false,
-      "actionVi": "Kiểm tra nhiệt độ phòng và điều chỉnh (khi mở cửa sổ, chú ý đừng để lạnh quá hoặc nguy cơ ngã qua cửa sổ). Chú ý sốc nhiệt, mời uống nước. Nếu có sốt hoặc mệt lả, hãy báo cho điều dưỡng."
+      "actionVi": "Kiểm tra nhiệt độ phòng và điều chỉnh (khi mở cửa sổ, chú ý đừng để lạnh quá hoặc nguy cơ ngã qua cửa sổ). Chú ý sốc nhiệt, mời uống nước. Nếu có sốt hoặc mệt lả, hãy báo cho điều dưỡng.",
+      "answerVi": "Nóng quá chịu không nổi, mở cửa sổ ra đi",
+      "distractorsVi": [
+        "Nóng quá chịu không nổi, đừng mở cửa sổ",
+        "Nóng cũng không sao, cứ đóng cửa sổ đi"
+      ]
     },
     {
       "id": "14-3",
@@ -1283,7 +1618,12 @@
       "status": "ai_checked",
       "source": "AI下書き+別AIの検査(資料の引用なし)",
       "safety": false,
-      "actionVi": "Xác nhận chỗ cất rồi cất chăn. Lát sau hỏi lại xem họ có lạnh không."
+      "actionVi": "Xác nhận chỗ cất rồi cất chăn. Lát sau hỏi lại xem họ có lạnh không.",
+      "answerVi": "Cất cái chăn đó đi cho tôi",
+      "distractorsVi": [
+        "Sửa cái chăn đó cho tôi",
+        "Lấy thêm một cái chăn như thế cho tôi"
+      ]
     },
     {
       "id": "14-4",
@@ -1300,7 +1640,12 @@
       "status": "ai_checked",
       "source": "AI下書き+別AIの検査(資料の引用なし)",
       "safety": false,
-      "actionVi": "Mang tất cho họ hoặc đắp chăn lên đầu gối, kiểm tra xem có gió lùa không. Nếu lạnh kéo dài hoặc chân đổi màu, hãy báo cho điều dưỡng."
+      "actionVi": "Mang tất cho họ hoặc đắp chăn lên đầu gối, kiểm tra xem có gió lùa không. Nếu lạnh kéo dài hoặc chân đổi màu, hãy báo cho điều dưỡng.",
+      "answerVi": "Dưới chân có gió lùa, lạnh lắm",
+      "distractorsVi": [
+        "Dưới chân trơn, nguy hiểm lắm",
+        "Dưới chân ấm, dễ chịu lắm"
+      ]
     },
     {
       "id": "14-5",
@@ -1317,7 +1662,12 @@
       "status": "ai_checked",
       "source": "AI下書き+別AIの検査(資料の引用なし)",
       "safety": false,
-      "actionVi": "Giúp thay đồ. Nếu ra nhiều mồ hôi, có sốt, sắc mặt xấu hoặc khác thường, hãy báo cho điều dưỡng."
+      "actionVi": "Giúp thay đồ. Nếu ra nhiều mồ hôi, có sốt, sắc mặt xấu hoặc khác thường, hãy báo cho điều dưỡng.",
+      "answerVi": "Tôi ra mồ hôi rồi, thay đồ cho tôi được không?",
+      "distractorsVi": [
+        "Tôi không ra mồ hôi, không cần thay đồ",
+        "Tôi ra mồ hôi rồi, tôi sẽ tự thay đồ"
+      ]
     },
     {
       "id": "15-1",
@@ -1334,7 +1684,12 @@
       "status": "ai_checked",
       "source": "AI下書き+別AIの検査(資料の引用なし)",
       "safety": false,
-      "actionVi": "Nói “Lúc nào cần cứ gọi cháu nhé” và hỏi họ cần gì."
+      "actionVi": "Nói “Lúc nào cần cứ gọi cháu nhé” và hỏi họ cần gì.",
+      "answerVi": "Xin lỗi nhé, gọi cháu nhiều lần quá",
+      "distractorsVi": [
+        "Xin lỗi nhé, tôi sẽ không gọi nữa",
+        "Hãy nói \"xin lỗi\" nhiều lần đi"
+      ]
     },
     {
       "id": "15-2",
@@ -1351,7 +1706,12 @@
       "status": "ai_checked",
       "source": "AI下書き+別AIの検査(資料の引用なし)",
       "safety": true,
-      "actionVi": "Đến ngay, không tự ý di chuyển người bị ngã, xem họ có bị đập đầu không. Gọi thêm nhân viên khác và báo cho điều dưỡng."
+      "actionVi": "Đến ngay, không tự ý di chuyển người bị ngã, xem họ có bị đập đầu không. Gọi thêm nhân viên khác và báo cho điều dưỡng.",
+      "answerVi": "Gay go rồi, người bên cạnh bị ngã",
+      "distractorsVi": [
+        "May quá, người bên cạnh dậy rồi",
+        "Gay go rồi, người bên cạnh nổi giận"
+      ]
     },
     {
       "id": "15-3",
@@ -1368,7 +1728,12 @@
       "status": "ai_checked",
       "source": "AI下書き+別AIの検査(資料の引用なし)",
       "safety": false,
-      "actionVi": "Hỏi ngay xem họ cần gì, tự kiểm tra xem có thật không gấp không. Cho họ biết khi nào mình đến được."
+      "actionVi": "Hỏi ngay xem họ cần gì, tự kiểm tra xem có thật không gấp không. Cho họ biết khi nào mình đến được.",
+      "answerVi": "Không gấp đâu, khi nào rảnh tay thì đến",
+      "distractorsVi": [
+        "Gấp lắm, dừng tay lại và đến ngay",
+        "Không gấp nên không cần đến nữa"
+      ]
     },
     {
       "id": "15-4",
@@ -1385,7 +1750,12 @@
       "status": "ai_checked",
       "source": "AI下書き+別AIの検査(資料の引用なし)",
       "safety": false,
-      "actionVi": "Để chắc chắn, xem sắc mặt, tình trạng và hỏi họ có cần gì không rồi mới đi."
+      "actionVi": "Để chắc chắn, xem sắc mặt, tình trạng và hỏi họ có cần gì không rồi mới đi.",
+      "answerVi": "Tôi bấm nhầm thôi, không có gì đâu",
+      "distractorsVi": [
+        "Tôi cố ý bấm, tôi có việc",
+        "Tôi không bấm, tôi không biết gì"
+      ]
     },
     {
       "id": "15-5",
@@ -1402,7 +1772,12 @@
       "status": "ai_checked",
       "source": "AI下書き+別AIの検査(資料の引用なし)",
       "safety": true,
-      "actionVi": "Không rời khỏi người đó, gọi điều dưỡng ngay bằng chuông, PHS hoặc nhờ nhân viên gần đó. Giúp họ ở tư thế dễ thở (ví dụ nâng nửa người trên)."
+      "actionVi": "Không rời khỏi người đó, gọi điều dưỡng ngay bằng chuông, PHS hoặc nhờ nhân viên gần đó. Giúp họ ở tư thế dễ thở (ví dụ nâng nửa người trên).",
+      "answerVi": "Tôi khó thở lắm, mau đến đây",
+      "distractorsVi": [
+        "Tôi khó thở nên cho tôi đi ngủ nhanh",
+        "Tôi không khó thở, nhưng mau đến đây"
+      ]
     },
     {
       "id": "16-1",
@@ -1419,7 +1794,12 @@
       "status": "ai_checked",
       "source": "AI下書き+別AIの検査(資料の引用なし)",
       "safety": false,
-      "actionVi": "Hỏi nguyên nhân (đau, đi vệ sinh, lo lắng…), lắng nghe để họ bình tĩnh lại. Không tự ý cho thuốc. Nếu nhiều đêm liền không ngủ được, hãy ghi lại và báo cho điều dưỡng (hoặc trưởng ca)."
+      "actionVi": "Hỏi nguyên nhân (đau, đi vệ sinh, lo lắng…), lắng nghe để họ bình tĩnh lại. Không tự ý cho thuốc. Nếu nhiều đêm liền không ngủ được, hãy ghi lại và báo cho điều dưỡng (hoặc trưởng ca).",
+      "answerVi": "Không hiểu sao tôi không ngủ được",
+      "distractorsVi": [
+        "Không hiểu sao tôi ngủ thiếp đi ngay",
+        "Tôi muốn ăn gì đó trước khi ngủ"
+      ]
     },
     {
       "id": "16-2",
@@ -1436,7 +1816,12 @@
       "status": "ai_checked",
       "source": "AI下書き+別AIの検査(資料の引用なし)",
       "safety": false,
-      "actionVi": "Ngồi bên cạnh một lúc và lắng nghe. Để đèn nhỏ hoặc làm gì đó cho họ yên tâm. Nếu họ lo lắng nhiều hoặc đêm nào cũng vậy, hãy ghi lại và báo cho trưởng ca."
+      "actionVi": "Ngồi bên cạnh một lúc và lắng nghe. Để đèn nhỏ hoặc làm gì đó cho họ yên tâm. Nếu họ lo lắng nhiều hoặc đêm nào cũng vậy, hãy ghi lại và báo cho trưởng ca.",
+      "answerVi": "Ở một mình tôi sợ lắm",
+      "distractorsVi": [
+        "Tôi thích ở một mình",
+        "Tôi sợ đi một mình"
+      ]
     },
     {
       "id": "16-3",
@@ -1453,7 +1838,12 @@
       "status": "ai_checked",
       "source": "AI下書き+別AIの検査(資料の引用なし)",
       "safety": true,
-      "actionVi": "Đừng phủ nhận lời họ, hãy lắng nghe và ở bên đến khi họ bình tĩnh. Trông chừng để họ không ra ngoài một mình, và báo cho trưởng ca."
+      "actionVi": "Đừng phủ nhận lời họ, hãy lắng nghe và ở bên đến khi họ bình tĩnh. Trông chừng để họ không ra ngoài một mình, và báo cho trưởng ca.",
+      "answerVi": "Đây là đâu? Tôi phải về nhà",
+      "distractorsVi": [
+        "Đây là đâu? Tôi không cần về nhà",
+        "Đây là đâu? Tôi không muốn về nhà"
+      ]
     },
     {
       "id": "16-4",
@@ -1470,7 +1860,12 @@
       "status": "ai_checked",
       "source": "AI下書き+別AIの検査(資料の引用なし)",
       "safety": false,
-      "actionVi": "Để đèn nhỏ hoặc làm cách khác để họ yên tâm ngủ."
+      "actionVi": "Để đèn nhỏ hoặc làm cách khác để họ yên tâm ngủ.",
+      "answerVi": "Đừng tắt đèn",
+      "distractorsVi": [
+        "Tắt đèn đi",
+        "Bật đèn sáng hơn đi"
+      ]
     },
     {
       "id": "16-5",
@@ -1487,7 +1882,12 @@
       "status": "ai_checked",
       "source": "AI下書き+別AIの検査(資料の引用なし)",
       "safety": false,
-      "actionVi": "Cho họ biết bây giờ là mấy giờ, hỏi họ có muốn đi vệ sinh không. Nếu đi vệ sinh thì đi kèm (ban đêm dễ ngã). Nói chuyện để họ yên tâm."
+      "actionVi": "Cho họ biết bây giờ là mấy giờ, hỏi họ có muốn đi vệ sinh không. Nếu đi vệ sinh thì đi kèm (ban đêm dễ ngã). Nói chuyện để họ yên tâm.",
+      "answerVi": "Tôi tỉnh giấc mất rồi. Chắc vẫn còn nửa đêm nhỉ",
+      "distractorsVi": [
+        "Tôi tỉnh giấc mất rồi. Chắc trời sáng rồi nhỉ",
+        "Tôi ngủ ngon rồi. Dậy được chưa nhỉ"
+      ]
     },
     {
       "id": "17-1",
@@ -1504,7 +1904,12 @@
       "status": "ai_checked",
       "source": "AI下書き+別AIの検査(資料の引用なし)",
       "safety": false,
-      "actionVi": "Đừng ép, một lúc sau hãy hỏi lại. Nếu họ cứ từ chối những việc quan trọng như ăn hoặc uống thuốc, hãy hỏi ý kiến điều dưỡng (hoặc trưởng ca)."
+      "actionVi": "Đừng ép, một lúc sau hãy hỏi lại. Nếu họ cứ từ chối những việc quan trọng như ăn hoặc uống thuốc, hãy hỏi ý kiến điều dưỡng (hoặc trưởng ca).",
+      "answerVi": "Không cần, không cần, kệ tôi đi mà",
+      "distractorsVi": [
+        "Cần, cần, để nó ở đó cho tôi",
+        "Không cần, không cần, ở bên tôi đi"
+      ]
     },
     {
       "id": "17-2",
@@ -1521,7 +1926,12 @@
       "status": "ai_checked",
       "source": "AI下書き+別AIの検査(資料の引用なし)",
       "safety": false,
-      "actionVi": "Hỏi lý do và tôn trọng cảm xúc của họ. Nếu đó là việc chăm sóc cần thiết, hãy hỏi trưởng ca xem có thể đổi cách làm hoặc thời gian không."
+      "actionVi": "Hỏi lý do và tôn trọng cảm xúc của họ. Nếu đó là việc chăm sóc cần thiết, hãy hỏi trưởng ca xem có thể đổi cách làm hoặc thời gian không.",
+      "answerVi": "Việc đó không cần làm đâu",
+      "distractorsVi": [
+        "Việc đó không được làm",
+        "Việc đó tôi làm xong mất rồi"
+      ]
     },
     {
       "id": "17-3",
@@ -1538,7 +1948,12 @@
       "status": "ai_checked",
       "source": "AI下書き+別AIの検査(資料の引用なし)",
       "safety": false,
-      "actionVi": "Đưa họ về tư thế an toàn rồi mới dừng tay, và hỏi họ không thích điều gì. Nếu họ đau, hãy báo cho điều dưỡng."
+      "actionVi": "Đưa họ về tư thế an toàn rồi mới dừng tay, và hỏi họ không thích điều gì. Nếu họ đau, hãy báo cho điều dưỡng.",
+      "answerVi": "Không chịu đâu, thôi đi",
+      "distractorsVi": [
+        "Không sao, cứ tiếp tục đi",
+        "Buồn quá, thôi đi"
+      ]
     },
     {
       "id": "17-4",
@@ -1555,7 +1970,12 @@
       "status": "ai_checked",
       "source": "AI下書き+別AIの検査(資料の引用なし)",
       "safety": false,
-      "actionVi": "Đừng cãi lại. Kiểm tra an toàn rồi tạm rời đi; để một lúc sau hoặc nhờ nhân viên khác thay mình. Nếu họ từ chối nhiều lần, hãy hỏi ý kiến trưởng ca."
+      "actionVi": "Đừng cãi lại. Kiểm tra an toàn rồi tạm rời đi; để một lúc sau hoặc nhờ nhân viên khác thay mình. Nếu họ từ chối nhiều lần, hãy hỏi ý kiến trưởng ca.",
+      "answerVi": "Dai quá, đã bảo là thôi rồi mà",
+      "distractorsVi": [
+        "Dai quá, đã bảo là thêm chút nữa mà",
+        "Dai quá, đã bảo là chưa xong mà"
+      ]
     },
     {
       "id": "17-5",
@@ -1572,7 +1992,12 @@
       "status": "ai_checked",
       "source": "AI下書き+別AIの検査(資料の引用なし)",
       "safety": false,
-      "actionVi": "Chờ. Giải thích sẽ làm gì, và chỉ bắt đầu khi họ đồng ý."
+      "actionVi": "Chờ. Giải thích sẽ làm gì, và chỉ bắt đầu khi họ đồng ý.",
+      "answerVi": "Đợi chút đã, tôi chưa chuẩn bị tinh thần",
+      "distractorsVi": [
+        "Nhanh lên, tôi chuẩn bị tinh thần xong rồi",
+        "Đợi chút, cháu chuẩn bị tinh thần đi"
+      ]
     },
     {
       "id": "18-1",
@@ -1588,7 +2013,12 @@
       "explanation": "Thật là thú vị quá. 「ほんま」 = thật (= 本当; tiếng Kansai). 「おもろい」 = buồn cười, hay, thú vị (= 面白い; tiếng Kansai; không phải nghĩa “nặng”). 「〜なぁ」 = nhỉ (dùng trên toàn quốc).",
       "status": "ai_checked",
       "source": "AI下書き+別AIの検査(資料の引用なし)",
-      "safety": false
+      "safety": false,
+      "answerVi": "Thật là thú vị quá",
+      "distractorsVi": [
+        "Thật là chán quá",
+        "Thật là nặng quá"
+      ]
     },
     {
       "id": "18-2",
@@ -1605,7 +2035,12 @@
       "status": "ai_checked",
       "source": "AI下書き+別AIの検査(資料の引用なし)",
       "safety": false,
-      "actionVi": "Đừng ép họ tham gia, hãy hỏi họ thích hoặc muốn làm gì."
+      "actionVi": "Đừng ép họ tham gia, hãy hỏi họ thích hoặc muốn làm gì.",
+      "answerVi": "Mấy cái này chán lắm",
+      "distractorsVi": [
+        "Mấy cái này thì đành chịu thôi",
+        "Mấy cái này vui lắm"
+      ]
     },
     {
       "id": "18-3",
@@ -1621,7 +2056,12 @@
       "explanation": "Ngày xưa ấy mà, tôi buôn bán ở chợ. 「〜な」 = này (dùng trên toàn quốc). 「しとってん」 = đã từng làm (「しとる」 = đang làm, dùng rộng ở miền Tây Nhật Bản; 「〜てん」 = kể lại việc đã xảy ra, tiếng Kansai).",
       "status": "ai_checked",
       "source": "AI下書き+別AIの検査(資料の引用なし)",
-      "safety": false
+      "safety": false,
+      "answerVi": "Ngày xưa ấy mà, tôi buôn bán ở chợ",
+      "distractorsVi": [
+        "Ngày xưa ấy mà, tôi muốn đi mua sắm ở chợ",
+        "Sau này ấy mà, tôi muốn buôn bán ở chợ"
+      ]
     },
     {
       "id": "18-4",
@@ -1637,7 +2077,12 @@
       "explanation": "Cháu biết nhiều thật đấy. 「よう」 = rất, giỏi (= よく; cách nói Kansai; không phải dạng phủ định 「よう〜へん」). 「知ってはる」 = biết (「〜はる」 = kính ngữ nhẹ của Kansai). 「あんた」「〜なぁ」 = cháu, nhỉ (dùng trên toàn quốc).",
       "status": "ai_checked",
       "source": "AI下書き+別AIの検査(資料の引用なし)",
-      "safety": false
+      "safety": false,
+      "answerVi": "Cháu biết nhiều thật đấy",
+      "distractorsVi": [
+        "Cháu không biết nhiều nhỉ",
+        "Cháu nổi tiếng thật đấy"
+      ]
     },
     {
       "id": "18-5",
@@ -1653,7 +2098,12 @@
       "explanation": "Tôi không hát được, nhưng thích nghe. 「歌われへん」 = không hát được (「歌われる」 = hát được, 「〜へん」 = không; tiếng Kansai). 「好きやねん」 = thích (「や」 = だ, 「〜ねん」 = đuôi câu để giải thích, nhấn mạnh; tiếng Kansai).",
       "status": "ai_checked",
       "source": "AI下書き+別AIの検査(資料の引用なし)",
-      "safety": false
+      "safety": false,
+      "answerVi": "Tôi không hát được, nhưng thích nghe",
+      "distractorsVi": [
+        "Tôi hát được, nhưng ghét nghe",
+        "Tôi hát được, và thích nghe"
+      ]
     },
     {
       "id": "19-1",
@@ -1670,7 +2120,12 @@
       "status": "ai_checked",
       "source": "AI下書き+別AIの検査(資料の引用なし)",
       "safety": false,
-      "actionVi": "Kiểm tra lịch thăm và cho họ biết. Nếu không rõ, đừng trả lời bừa mà nói “Để cháu kiểm tra nhé”."
+      "actionVi": "Kiểm tra lịch thăm và cho họ biết. Nếu không rõ, đừng trả lời bừa mà nói “Để cháu kiểm tra nhé”.",
+      "answerVi": "Không biết hôm nay con gái tôi có đến không nhỉ",
+      "distractorsVi": [
+        "Hôm qua con gái đã đến thăm tôi nhỉ",
+        "Nghe nói hôm nay con gái không đến được"
+      ]
     },
     {
       "id": "19-2",
@@ -1687,7 +2142,12 @@
       "status": "ai_checked",
       "source": "AI下書き+別AIの検査(資料の引用なし)",
       "safety": true,
-      "actionVi": "Đón nhận cảm xúc của họ, đừng phủ nhận. Nếu họ bồn chồn, hãy báo cho trưởng ca. Nếu họ định ra ngoài, đừng để họ một mình và báo ngay cho trưởng ca."
+      "actionVi": "Đón nhận cảm xúc của họ, đừng phủ nhận. Nếu họ bồn chồn, hãy báo cho trưởng ca. Nếu họ định ra ngoài, đừng để họ một mình và báo ngay cho trưởng ca.",
+      "answerVi": "Tôi muốn mau về nhà quá",
+      "distractorsVi": [
+        "Tôi đã về nhà rồi",
+        "Tôi muốn mau ra khỏi nhà"
+      ]
     },
     {
       "id": "19-3",
@@ -1704,7 +2164,12 @@
       "status": "ai_checked",
       "source": "AI下書き+別AIの検査(資料の引用なし)",
       "safety": false,
-      "actionVi": "Kiểm tra quy định của cơ sở (giờ giấc, mong muốn của gia đình) rồi mới giúp. Nếu không rõ, hãy hỏi trưởng ca."
+      "actionVi": "Kiểm tra quy định của cơ sở (giờ giấc, mong muốn của gia đình) rồi mới giúp. Nếu không rõ, hãy hỏi trưởng ca.",
+      "answerVi": "Gọi điện cho con trai tôi giúp được không?",
+      "distractorsVi": [
+        "Con trai có gọi điện đến không?",
+        "Viết thư cho con trai giúp tôi được không?"
+      ]
     },
     {
       "id": "19-4",
@@ -1720,7 +2185,12 @@
       "explanation": "Cháu tôi đã đến thăm, tôi thật sự vui lắm. 「〜な」 = này (dùng trên toàn quốc). 「ほんま」 = thật (= 本当; tiếng Kansai). 「〜わ」: cuối câu, nhấn mạnh cảm xúc; ở Kansai cả nam và nữ đều dùng.",
       "status": "ai_checked",
       "source": "AI下書き+別AIの検査(資料の引用なし)",
-      "safety": false
+      "safety": false,
+      "answerVi": "Cháu tôi đã đến thăm, tôi vui lắm",
+      "distractorsVi": [
+        "Cháu không đến, tôi buồn lắm",
+        "Tôi rất mong cháu đến"
+      ]
     },
     {
       "id": "19-5",
@@ -1737,7 +2207,12 @@
       "status": "ai_checked",
       "source": "AI下書き+別AIの検査(資料の引用なし)",
       "safety": true,
-      "actionVi": "Đón nhận cảm xúc và lắng nghe. Nếu họ buồn chán kéo dài, hãy báo cho trưởng ca. Nếu họ nói những câu như “muốn chết”, hãy báo ngay cho điều dưỡng hoặc trưởng ca."
+      "actionVi": "Đón nhận cảm xúc và lắng nghe. Nếu họ buồn chán kéo dài, hãy báo cho trưởng ca. Nếu họ nói những câu như “muốn chết”, hãy báo ngay cho điều dưỡng hoặc trưởng ca.",
+      "answerVi": "Mọi người bỏ mặc tôi",
+      "distractorsVi": [
+        "Mọi người quý trọng tôi",
+        "Mọi người bận rộn vì tôi"
+      ]
     },
     {
       "id": "20-1",
@@ -1754,7 +2229,12 @@
       "status": "ai_checked",
       "source": "AI下書き+別AIの検査(資料の引用なし)",
       "safety": false,
-      "actionVi": "Không phủ nhận cũng không đồng ý, hãy cùng tìm. Nếu không tìm thấy, hãy báo cho trưởng ca và ghi lại."
+      "actionVi": "Không phủ nhận cũng không đồng ý, hãy cùng tìm. Nếu không tìm thấy, hãy báo cho trưởng ca và ghi lại.",
+      "answerVi": "Ví không thấy đâu, chắc có ai lấy mất rồi",
+      "distractorsVi": [
+        "Ví không thấy đâu, chắc tôi cho ai mượn rồi",
+        "Tìm thấy ví rồi, có ai mang trả cho tôi à?"
+      ]
     },
     {
       "id": "20-2",
@@ -1771,7 +2251,12 @@
       "status": "ai_checked",
       "source": "AI下書き+別AIの検査(資料の引用なし)",
       "safety": false,
-      "actionVi": "Cùng tìm. Hỏi họ những chỗ hay để kính."
+      "actionVi": "Cùng tìm. Hỏi họ những chỗ hay để kính.",
+      "answerVi": "Kính của tôi cất ở đâu rồi nhỉ",
+      "distractorsVi": [
+        "Tôi đã sửa kính ở đâu nhỉ",
+        "Ai đã sửa kính cho tôi nhỉ"
+      ]
     },
     {
       "id": "20-3",
@@ -1788,7 +2273,12 @@
       "status": "ai_checked",
       "source": "AI下書き+別AIの検査(資料の引用なし)",
       "safety": false,
-      "actionVi": "Kiểm tra xem có lẫn đồ quan trọng của họ không rồi mới vứt."
+      "actionVi": "Kiểm tra xem có lẫn đồ quan trọng của họ không rồi mới vứt.",
+      "answerVi": "Vứt rác này đi giúp tôi",
+      "distractorsVi": [
+        "Giữ lại rác này giúp tôi",
+        "Để rác này sang chỗ khác giúp tôi"
+      ]
     },
     {
       "id": "20-4",
@@ -1805,7 +2295,12 @@
       "status": "ai_checked",
       "source": "AI下書き+別AIの検査(資料の引用なし)",
       "safety": true,
-      "actionVi": "Nếu nghi họ đã nuốt phải, dù không sặc hay đau, hãy báo ngay cho điều dưỡng. Răng giả hay bị gói trong giấy ăn rồi bị dọn đi cùng khay ăn, nên hãy kiểm tra cả thùng rác và khay đã dọn. Nếu không tìm thấy, hãy báo ngay cho trưởng ca."
+      "actionVi": "Nếu nghi họ đã nuốt phải, dù không sặc hay đau, hãy báo ngay cho điều dưỡng. Răng giả hay bị gói trong giấy ăn rồi bị dọn đi cùng khay ăn, nên hãy kiểm tra cả thùng rác và khay đã dọn. Nếu không tìm thấy, hãy báo ngay cho trưởng ca.",
+      "answerVi": "Hàm răng giả của tôi đi đâu mất rồi nhỉ",
+      "distractorsVi": [
+        "Hàm răng giả không đi đâu cả",
+        "Mình cất hàm răng giả vào đâu đó đi"
+      ]
     },
     {
       "id": "20-5",
@@ -1822,9 +2317,15 @@
       "status": "ai_checked",
       "source": "AI下書き+別AIの検査(資料の引用なし)",
       "safety": false,
-      "actionVi": "Cùng với họ, vừa hỏi để cái gì ở đâu vừa dọn. Không tự ý vứt đồ."
+      "actionVi": "Cùng với họ, vừa hỏi để cái gì ở đâu vừa dọn. Không tự ý vứt đồ.",
+      "answerVi": "Trên bàn bừa bộn quá. Dọn giúp tôi được không?",
+      "distractorsVi": [
+        "Trên bàn sạch quá. Cứ để vậy được không?",
+        "Bàn chật quá. Cho tôi thêm một cái bàn được không?"
+      ]
     }
   ],
   "safetyLabel": "安全・体調",
-  "safetyLabelSub": "An toàn, sức khỏe"
+  "safetyLabelSub": "An toàn, sức khỏe",
+  "subtitleSub": "Học hiểu tiếng Kansai của người cao tuổi, trắc nghiệm 3 lựa chọn"
 }
