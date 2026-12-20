@@ -110,3 +110,11 @@ select{text-overflow:ellipsis}
 body.quiz .sub{display:none}
 body.quiz .top{padding:8px 0}
 #nx{margin:4px 0 12px}
+/* 2026-12-20b 文字を減らす */
+.how{font-weight:700;font-size:15px}
+.lead{font-size:14px}
+.actnote{font-size:13px;color:var(--mute);margin-top:6px!important}.actnote span{display:block}
+.jp p.jpn{margin-top:8px;color:var(--mute)}
+.foot .about summary{cursor:pointer;min-height:40px;padding:8px 0}
+.mean{margin-bottom:0}
+.how span{display:inline}
