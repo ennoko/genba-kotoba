@@ -110,3 +110,24 @@ select{text-overflow:ellipsis}
 body.quiz .sub{display:none}
 body.quiz .top{padding:8px 0}
 #nx{margin:4px 0 12px}
+/* 2026-12-20b 文字を減らす */
+.how{font-weight:700;font-size:15px}
+.lead{font-size:14px}
+.actnote{font-size:13px;color:var(--mute);margin-top:6px!important}.actnote span{display:block}
+.jp p.jpn{margin-top:8px;color:var(--mute)}
+.foot .about summary{cursor:pointer;min-height:40px;padding:8px 0}
+.mean{margin-bottom:0}
+.how span{display:inline}
+.choice.other{display:none}
+.top h1{font-size:clamp(19px,5.6vw,36px)}
+.ex:empty{display:none}
+.ex+.row{margin-top:4px}
+.result{margin:8px 0 2px}.result .yours{display:block;font-size:14px;font-weight:400;color:var(--mute)}
+.nextbar{padding:8px 14px calc(8px + env(safe-area-inset-bottom))}
+.nextbar .primary{min-height:46px;padding:8px 14px}
+.ex h3{margin:8px 0 4px}
+.act{padding:8px 10px}
+@media (max-width:380px){.subvi{display:none}}
+/* 安全問題は「次にすること」を読んでから進むよう、次へを固定しない(行動の箱のすぐ下に出る) */
+.nextbar.flow{position:static}
+.act .more{margin-top:6px;font-size:14px}.act .more summary{cursor:pointer;min-height:36px;color:var(--mt);font-weight:700}.act .more p{margin-top:4px}

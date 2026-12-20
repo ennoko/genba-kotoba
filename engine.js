@@ -49,15 +49,15 @@
 
   const notice = (on) => { const n = document.getElementById("notice"); if (n) n.hidden = !on; document.body.classList.toggle("quiz", !on); };
   function home() {
-    run = null; notice(true);
+    run = null; notice(true); window.scrollTo({ top: 0 });
     const total = C.questions.filter(playable).length;
     const done = C.questions.filter((q) => playable(q) && rec[q.id]?.ok).length;
     app.innerHTML = `
-      <p class="how">利用者さんの言葉を読んで、意味を3つから選びます。1場面5問・約2分。<span lang="vi">Đọc câu người cao tuổi nói, chọn nghĩa đúng trong 3 đáp án. Mỗi tình huống 5 câu, khoảng 2 phút.</span></p>
+      <p class="how">1場面5問・約2分 <span lang="vi">/ 5 câu, khoảng 2 phút</span></p>
       ${resume()}
       <details class="safe"><summary><b>⚠ 体調の変化に気づいたら、必ず看護師・リーダーへ</b> <span lang="vi" class="small">Thấy sức khỏe thay đổi → nhất định báo điều dưỡng, trưởng ca</span></summary><p><b>安全に関わる言葉:自分が話すときは標準語で(だれにでも通じるため)。利用者さんや同僚が方言で言う「あかん」「しんどい」などは、方言のまま聞き取り、意味と次にすることを覚えましょう。体調の変化に気づいたら、必ず看護師またはリーダーに伝えてください。</b><span lang="vi">Khi bạn nói về an toàn, hãy dùng tiếng Nhật chuẩn (ai cũng hiểu). Những câu tiếng địa phương như 「あかん」「しんどい」 do người cao tuổi hoặc đồng nghiệp nói, hãy học để nghe hiểu, nhớ nghĩa và việc cần làm. Khi thấy sức khỏe thay đổi, nhất định phải báo cho điều dưỡng hoặc trưởng ca.</span></p></details>
       <h2>場面をえらぶ <span lang="vi" class="small">Chọn tình huống</span></h2>
-      <p class="lead">正解した問題 ${done} / ${total}。<span class="hi">●</span> は聞きのがすと体調の変化や事故につながりやすい場面です。●以外の場面にも、安全・体調の問題(⚠)があります。<span lang="vi" class="vline"><span class="hi">●</span> = tình huống mà nếu nghe sót thì dễ dẫn đến thay đổi sức khỏe, tai nạn. Ở các tình huống khác cũng có câu về an toàn, sức khỏe (⚠).</span></p>
+      <p class="lead">正解 ${done} / ${total} ・ <span class="hi">●</span> 注意 <span lang="vi">/ cần chú ý</span></p>
       <div class="grid">${C.scenes.map((s) => {
         const qs = sceneQs(s.id); const ok = qs.filter((q) => rec[q.id]?.ok).length;
         return `<button class="scene" data-s="${s.id}">
@@ -108,6 +108,8 @@
     app.querySelectorAll(".choice").forEach((b) => b.addEventListener("click", () => answer(q, opts, +b.dataset.k)));
   }
 
+  // 説明の先頭の訳文は、✓の選択肢の訳と重なるので「…」から後ろだけ出す
+  const exWords = (t) => { const i = String(t || "").indexOf("「"); return i > 0 ? t.slice(i) : t; };
   function answer(q, opts, k) {
     const ok = !!opts[k].ok;
     if (ok) run.right++; else run.wrong.push(q);
@@ -116,26 +118,23 @@
     app.querySelectorAll(".choice").forEach((b, j) => {
       b.disabled = true;
       if (opts[j].ok) { b.classList.add("right"); b.querySelector(".mk").textContent = "✓ "; }
-      else if (j === k) { b.classList.add("wrong"); b.querySelector(".mk").textContent = "✗ "; }
+      else b.classList.add("other");   // 答えた後は✓だけ残す(選んだ✗は下の行に出す)
     });
     const last = run.i === run.list.length - 1;
     $("#after").innerHTML = `
-      <p class="result ${ok ? "ok" : "ng"}">${ok ? "正解! / Đúng rồi!" : "ちがいます / Chưa đúng"}</p>
-      ${ok ? "" : `<p class="yours">あなたの答え / <span lang="vi">Bạn chọn</span>:✗ ${esc(opts[k].ja)}</p>`}
-      ${q.safety ? `<div class="safetag"><p><b>⚠ ${esc(C.safetyLabel)}</b>:意味と次にすることを覚えましょう。まだ人が確認していない問題です。現場では施設のやり方と看護師・リーダーの指示を優先してください。<span lang="vi">Nhớ kỹ nghĩa và việc cần làm. Câu này chưa có người xác nhận. Ở nơi làm việc, hãy ưu tiên quy định của cơ sở và chỉ dẫn của điều dưỡng, trưởng ca.</span></p></div>` : ""}
+      <p class="result ${ok ? "ok" : "ng"}">${ok ? "正解! / Đúng rồi!" : `ちがいます / Chưa đúng <span class="yours">✗ ${esc(opts[k].ja)}</span>`}</p>
       <div class="ex">
-        <h3>意味 / <span lang="vi">Nghĩa</span></h3><p class="mean">${esc(q.answer)}</p>${q.answerVi ? `<p class="meanvi" lang="vi">${esc(q.answerVi)}</p>` : ""}
-        ${q.action ? `<h3>次にすること / <span lang="vi">Việc cần làm</span></h3><div class="act"><p>${esc(q.action)}</p>${q.actionVi ? `<p class="avi" lang="vi">${esc(q.actionVi)}</p>` : ""}</div>` : ""}
-        <h3 lang="vi">Giải thích bằng tiếng Việt</h3><p class="vi" lang="vi">${esc(q.explanation)}</p>
-        <details class="jp"><summary>ことばの解説(日本語) / <span lang="vi">Giải thích bằng tiếng Nhật</span></summary><p>${esc(q.notes)}</p></details>
+        
+        ${q.action ? `<h3>${q.safety ? "⚠ " : ""}次にすること / <span lang="vi">Việc cần làm</span></h3><div class="act">${q.actionShort ? `<p>${esc(q.actionShort)}</p>${q.actionShortVi ? `<p class="avi" lang="vi">${esc(q.actionShortVi)}</p>` : ""}<details class="more"><summary>くわしく / <span lang="vi">Chi tiết</span></summary><p>${esc(q.action)}</p>${q.actionVi ? `<p class="avi" lang="vi">${esc(q.actionVi)}</p>` : ""}</details>` : `<p>${esc(q.action)}</p>${q.actionVi ? `<p class="avi" lang="vi">${esc(q.actionVi)}</p>` : ""}`}${q.safety ? `<p class="actnote">現場では看護師・リーダーの指示を優先 <span lang="vi">Ưu tiên chỉ dẫn của điều dưỡng, trưởng ca</span></p>` : ""}</div>` : ""}
+        <details class="jp"><summary>ことばの説明 / <span lang="vi">Giải thích từ</span></summary><p class="vi" lang="vi">${esc(exWords(q.explanation))}</p><p class="jpn">${esc(q.notes)}</p></details>
       </div>
       <div class="row"><button class="link" id="rep">この問題の違いを報告 / Báo sai</button></div>
-      <div class="nextbar"><button class="primary" id="next">${last ? "結果を見る / Xem kết quả" : `次へ / Tiếp (${run.i + 2}/${run.list.length})`} →</button></div>`;
+      <div class="nextbar${q.safety ? " flow" : ""}"><button class="primary" id="next">${last ? "結果を見る / Xem kết quả" : `次へ / Tiếp (${run.i + 2}/${run.list.length})`}</button></div>`;
     $("#rep").addEventListener("click", () => openReport(q));
     $("#next").addEventListener("click", () => { if (last) finish(); else { run.i++; show(); window.scrollTo({ top: 0 }); app.querySelector(".choice")?.focus({ preventScroll: true }); } });
     $("#next").focus({ preventScroll: true });
     const n = run.i + 1; if (n === 1) trackOnce("q1"); if (n === 3) trackOnce("q3");
-    app.querySelector(".choices").scrollIntoView({ behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth", block: "start" });
+    app.querySelector(".say").scrollIntoView({ behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth", block: "start" });
   }
 
   function finish() {
@@ -147,7 +146,7 @@
         ${next ? `<button class="primary wide big" id="nx">▶ 次の場面:${esc(next.name)} <span lang="vi">/ Tiếp: ${esc(next.nameSub)}</span></button>` : ""}
         ${run.wrong.length ? `<p class="lead">まちがえた言葉 / <span lang="vi">Câu đã sai</span></p>
         <ul class="miss">${run.wrong.map((q) => `<li><b>「${esc(q.prompt)}」</b><br>→ ${esc(q.answer)}${q.answerVi ? `<br><span lang="vi" class="small">${esc(q.answerVi)}</span>` : ""}</li>`).join("")}</ul>
-        <p class="lead">もう一度やると覚えやすくなります。<span lang="vi" class="vline">Làm lại sẽ dễ nhớ hơn.</span></p>` : `<p class="lead">全部正解です! <span lang="vi">Đúng hết rồi!</span></p>`}
+` : `<p class="lead">全部正解です! <span lang="vi">Đúng hết rồi!</span></p>`}
         <div class="row">
           ${run.wrong.length ? `<button class="ghost" id="miss">まちがえた問題だけ / Chỉ câu sai</button>` : ""}
           <button class="ghost" id="again">もう一度 全部 / Làm lại tất cả</button>
