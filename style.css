@@ -107,3 +107,6 @@ select{text-overflow:ellipsis}
 .nextbar{position:sticky;bottom:0;margin:12px -14px -14px;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:var(--card);border-top:1px solid var(--line);border-radius:0 0 18px 18px}
 .nextbar .primary{width:100%;font-size:18px}
 #nx{margin-top:12px}
+body.quiz .sub{display:none}
+body.quiz .top{padding:8px 0}
+#nx{margin:4px 0 12px}

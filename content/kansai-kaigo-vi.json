@@ -389,7 +389,7 @@
       "source": "AI下書き+別AIの検査(資料の引用なし)",
       "safety": true,
       "actionVi": "Nhanh nhưng phải an toàn, đừng để họ ngã. Nếu không kịp cũng đừng trách. Nếu bị bẩn, giúp thay đồ và ghi vào sổ.",
-      "answerVi": "Không kịp mất rồi, nhanh lên, nhanh lên",
+      "answerVi": "Sắp không kịp rồi, nhanh lên, nhanh lên",
       "distractorsVi": [
         "Vẫn còn kịp, nhanh lên, nhanh lên",
         "Không kịp nữa rồi, cứ từ từ cũng được"
@@ -742,7 +742,7 @@
       "actionVi": "Kiểm tra kế hoạch chăm sóc hoặc bảng ăn xem họ có bị hạn chế muối không. Nếu có hoặc không rõ, đừng tự ý cho thêm mà hãy hỏi điều dưỡng (hoặc trưởng ca).",
       "answerVi": "Nhạt quá. Rưới xì dầu cho tôi được không?",
       "distractorsVi": [
-        "Mặn quá. Đừng rưới xì dầu",
+        "Đậm quá. Đừng rưới xì dầu",
         "Nhạt quá. Dọn đi cho tôi được không?"
       ]
     },
@@ -784,7 +784,7 @@
       "source": "AI下書き+別AIの検査(資料の引用なし)",
       "safety": true,
       "actionVi": "Nếu họ không nói được hoặc không ho được, có thể bị nghẹt thở: hãy gọi người ngay và báo cho điều dưỡng. Nếu vẫn còn ho, cho họ hơi cúi người về trước để dễ ho ra. Nếu ho không dứt, có vẻ khó thở hoặc sắc mặt xấu, đừng rời đi, hãy bấm chuông gọi người. Dù đã ổn lại, cũng hãy ghi lại việc bị sặc và báo cho điều dưỡng.",
-      "answerVi": "Tôi bị sặc, khó chịu quá",
+      "answerVi": "Tôi bị sặc, khổ sở quá",
       "distractorsVi": [
         "Tôi hết bị sặc rồi, may quá",
         "Tôi bị sặc, xấu hổ quá"

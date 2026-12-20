@@ -47,7 +47,7 @@
   const playable = (q) => q.status !== "hold";   // 人の確認待ち(hold)は出題しない
   const sceneQs = (id) => C.questions.filter((q) => q.scene === id && playable(q));
 
-  const notice = (on) => { const n = document.getElementById("notice"); if (n) n.hidden = !on; };
+  const notice = (on) => { const n = document.getElementById("notice"); if (n) n.hidden = !on; document.body.classList.toggle("quiz", !on); };
   function home() {
     run = null; notice(true);
     const total = C.questions.filter(playable).length;
@@ -144,10 +144,10 @@
       <section class="card">
         <h2>${run.scene.id}. ${esc(run.scene.name)} おわり <span lang="vi" class="small">Xong</span></h2>
         <p class="score">${run.right} / ${run.list.length}${run.right === run.list.length ? " 🎉" : ""}</p>
+        ${next ? `<button class="primary wide big" id="nx">▶ 次の場面:${esc(next.name)} <span lang="vi">/ Tiếp: ${esc(next.nameSub)}</span></button>` : ""}
         ${run.wrong.length ? `<p class="lead">まちがえた言葉 / <span lang="vi">Câu đã sai</span></p>
         <ul class="miss">${run.wrong.map((q) => `<li><b>「${esc(q.prompt)}」</b><br>→ ${esc(q.answer)}${q.answerVi ? `<br><span lang="vi" class="small">${esc(q.answerVi)}</span>` : ""}</li>`).join("")}</ul>
         <p class="lead">もう一度やると覚えやすくなります。<span lang="vi" class="vline">Làm lại sẽ dễ nhớ hơn.</span></p>` : `<p class="lead">全部正解です! <span lang="vi">Đúng hết rồi!</span></p>`}
-        ${next ? `<button class="primary wide big" id="nx">▶ 次の場面:${esc(next.name)} <span lang="vi">/ Tiếp: ${esc(next.nameSub)}</span></button>` : ""}
         <div class="row">
           ${run.wrong.length ? `<button class="ghost" id="miss">まちがえた問題だけ / Chỉ câu sai</button>` : ""}
           <button class="ghost" id="again">もう一度 全部 / Làm lại tất cả</button>
