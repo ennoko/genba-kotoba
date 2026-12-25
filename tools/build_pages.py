@@ -1,6 +1,6 @@
 """問題データ(content/kansai-kaigo-vi.json)から、検索で見つかるベトナム語の読み物ページ vi/*.html と sitemap.xml を作る。
 使い方: リポジトリの直下で python3 tools/build_pages.py"""
-import html, json, pathlib
+import html, json, pathlib, re
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 SITE = "https://ennoko.github.io/genba-kotoba/"
@@ -12,7 +12,7 @@ esc = html.escape
 # (方言, 標準語, ベトナム語の意味, 例文の問題番号)。意味は各問題の notes / explanation に合わせる
 WORDS = [
     ("しんどい", "体がつらい、だるい", "mệt, khó chịu trong người (nay toàn quốc cũng dùng)", "1-4"),
-    ("えらい ①", "疲れた、しんどい", "mệt (không phải “giỏi, vĩ đại”)", "11-1"),
+    ("えらい ①", "疲れた、つらい", "mệt (không phải “giỏi, vĩ đại”)", "11-1"),
     ("えらい ②", "とても", "rất, quá", "2-3"),
     ("かなわん", "たまらない、つらい", "chịu không nổi", "13-1"),
     ("あかん", "だめ", "không được", "13-3"),
@@ -39,7 +39,7 @@ PAGES = [
         "file": "tieng-kansai-kaigo.html",
         "title": "Tiếng Kansai trong kaigo: 20 từ nên biết và nghĩa tiếng Việt",
         "desc": "しんどい, えらい, あかん, かなわん… nghĩa là gì? Bảng từ tiếng Kansai (Osaka, Kyoto, Kobe) dùng trong công việc kaigo, có câu ví dụ và giải thích tiếng Việt. Miễn phí.",
-        "intro": "Ông bà ở Osaka, Kyoto, Kobe thường nói tiếng Kansai, khác với tiếng Nhật trong sách. Dưới đây là 20 từ có thể gặp khi làm kaigo, kèm tiếng Nhật chuẩn, nghĩa tiếng Việt và một câu ví dụ.",
+        "intro": "Ông bà ở Osaka, Kyoto, Kobe thường nói tiếng Kansai, khác với tiếng Nhật trong sách. Dưới đây là 20 từ có thể gặp khi làm kaigo (từ えらい có 2 nghĩa), kèm tiếng Nhật chuẩn, nghĩa tiếng Việt và một câu ví dụ.",
         "ja": "介護の仕事で聞く関西弁20語の意味(ベトナム語の説明つき)",
         "words": True,
     },
@@ -75,12 +75,12 @@ CSS = """.vp{max-width:760px}.vp h1{font-size:clamp(22px,5vw,30px);line-height:1
 .q .say{font-size:21px;margin:0}.q p{margin:4px 0 0}.q .std{color:var(--mute);font-size:15px}.q .m{font-weight:700}
 .q .sc{margin:0 0 4px;font-size:13px;color:var(--mute)}.q .ex2{font-size:15px}.top a,.foot a,.more a{display:inline-block;padding:8px 0}
 .q .act{margin-top:10px;font-size:15px}.go{display:block;text-align:center;text-decoration:none;background:var(--btn);color:#fff;font-weight:700;border-radius:12px;padding:14px 18px;margin:20px 0}
-.more a,.foot a{color:var(--mt)}.top a{color:#fff}"""
+.more{list-style:none;padding:0}.more a,.foot a{color:var(--mt)}.top a{color:#fff}"""
 
 
 SCENES = {s["id"]: s["nameSub"] for s in DATA["scenes"]}
 # 語のページでも行動を必ず出す問題(safety の問題に加えて)
-ALWAYS_ACT = {"1-5"}
+ALWAYS_ACT = {"1-5", "9-5", "15-4"}
 
 
 def scene(q):
@@ -90,7 +90,8 @@ def scene(q):
 def explain(q):
     e = q["explanation"]
     e = e[e.index("「"):] if "「" in e else e  # 先頭の訳文は answerVi と重なるので省く
-    return f'<p class="ex2"><b>Giải thích:</b> {esc(e)}</p>'
+    mark = re.sub(r"「[^」]*」", lambda m: f'<span lang="ja">{m[0]}</span>', esc(e))
+    return f'<p class="ex2"><b>Giải thích:</b> {mark}</p>'
 
 
 def ja(text):
@@ -122,7 +123,7 @@ def page(p):
         body = "\n".join(f"<h2>{esc(name)}</h2>\n" + "\n".join(card(QUESTIONS[i]) for i in ids) for name, ids in p["groups"])
     others = "".join(f'<li><a href="{o["file"]}">{esc(o["title"])}</a></li>' for o in PAGES if o is not p)
     url = SITE + "vi/" + p["file"]
-    go = '<a class="go" href="../?s=web">Luyện bằng câu đố 3 lựa chọn (miễn phí, không cần đăng ký)</a>'
+    go = '<a class="go" href="../?s=web">Luyện bằng bài trắc nghiệm 3 lựa chọn (miễn phí, không cần đăng ký)</a>'
     return f"""<!DOCTYPE html>
 <html lang="vi">
 <head>
@@ -152,7 +153,7 @@ def page(p):
 <h2>Xem thêm</h2>
 <ul class="more">{others}</ul>
 </main>
-<footer class="foot"><div class="wrap vp"><p>Trang này dùng GoatCounter (không dùng cookie) để thống kê lượt xem, nguồn truy cập, loại trình duyệt và quốc gia hoặc khu vực ước tính. Chi tiết ở mục “Về trang này, quyền riêng tư” cuối <a href="../?s=web">trang câu đố</a>. Nếu thấy chỗ sai, hãy bấm “Báo sai” sau khi trả lời câu đố.</p></div></footer>
+<footer class="foot"><div class="wrap vp"><p>Trang này dùng GoatCounter (không dùng cookie) để thống kê lượt xem, nguồn truy cập, loại trình duyệt, kích thước màn hình và quốc gia hoặc khu vực ước tính. GoatCounter và GitHub cũng nhận thông tin kết nối như địa chỉ IP. Chi tiết ở mục “Về trang này, quyền riêng tư” cuối <a href="../?s=web">trang trắc nghiệm</a>. Nếu thấy chỗ sai, hãy bấm “Báo sai” sau khi trả lời câu hỏi.</p></div></footer>
 </body>
 </html>
 """

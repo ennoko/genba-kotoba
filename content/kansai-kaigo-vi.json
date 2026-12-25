@@ -236,7 +236,7 @@
       "status": "ai_checked",
       "source": "AI下書き+別AIの検査(資料の引用なし)",
       "safety": false,
-      "actionVi": "Đứng bên cạnh trông chừng đến khi họ dậy xong. Nếu kế hoạch chăm sóc ghi là cần hỗ trợ, đừng để họ một mình dù họ nói không sao. Khi phân vân, đừng rời đi mà hãy gọi người khác bằng chuông gọi y tá hoặc cách khác.",
+      "actionVi": "Đứng bên cạnh trông chừng đến khi họ dậy xong. Nếu kế hoạch chăm sóc ghi là cần hỗ trợ, đừng để họ một mình dù họ nói không sao. Khi phân vân, đừng rời đi mà hãy gọi người khác bằng chuông gọi hoặc cách khác.",
       "answerVi": "Không sao, tôi tự dậy được",
       "distractorsVi": [
         "Không ổn, tôi không tự dậy được",
@@ -320,7 +320,7 @@
       ],
       "notes": "「なってる」=なっている(全国で使うくだけた言い方)。「ちゃう」=違う(関西弁)。「〜んちゃう?」=〜んじゃない?(関西弁。標準語の「〜ちゃう=〜てしまう」とは別)",
       "action": "利用者さんのシャツなら、正しく着直すのを手伝う。自分のシャツなら、お礼を言って直す",
-      "explanation": "Cái áo đó đang mặc trái phải không? 「ちゃう」 = khác, không phải (= 違う; tiếng Kansai). 「〜んちゃう?」 = chẳng phải là ~ sao? (tiếng Kansai; khác với 「〜ちゃう」 = 〜てしまう trong tiếng chuẩn).",
+      "explanation": "Cái áo đó bị lộn trái rồi phải không? 「ちゃう」 = khác, không phải (= 違う; tiếng Kansai). 「〜んちゃう?」 = chẳng phải là ~ sao? (tiếng Kansai; khác với 「〜ちゃう」 = 〜てしまう trong tiếng chuẩn).",
       "status": "ai_checked",
       "source": "AI下書き+別AIの検査(資料の引用なし)",
       "safety": false,
@@ -676,12 +676,12 @@
         "濃いお茶をちょうだい"
       ],
       "notes": "「ぬくい」=温かい(関西など西日本で使う)。「ちょうだい」=ください(全国で使う)",
-      "action": "熱すぎないか温度を確かめてから渡す(やけどに注意)",
+      "action": "とろみや水分制限がないか、記録かリーダーに確かめる。熱すぎないか確かめてから渡す(やけどに注意)",
       "explanation": "Cho tôi trà ấm. 「ぬくい」 = ấm (= 温かい; dùng ở Kansai và miền Tây Nhật Bản). 「ちょうだい」 = cho tôi (dùng trên toàn quốc).",
       "status": "ai_checked",
       "source": "AI下書き+別AIの検査(資料の引用なし)",
       "safety": false,
-      "actionVi": "Kiểm tra trà không quá nóng rồi mới đưa (cẩn thận bỏng).",
+      "actionVi": "Kiểm tra hồ sơ hoặc hỏi trưởng ca xem họ có cần đồ uống pha đặc (とろみ) hoặc bị hạn chế lượng nước không. Kiểm tra trà không quá nóng rồi mới đưa (cẩn thận bỏng).",
       "answerVi": "Cho tôi trà ấm",
       "distractorsVi": [
         "Cho tôi trà lạnh",
@@ -722,19 +722,19 @@
         "何か喉にいいものがほしいんだ"
       ],
       "notes": "「なんか」=なんだか(全国で使う。ここでは「何?」と聞いているのではない)。「つっかえる」=食べ物が喉に引っかかる(全国で使う)。「〜ねん」=〜んだ(関西弁)",
-      "action": "すぐに食べるのを止めてもらい、むせ・咳・顔色を見る。苦しそうならその場を離れずに人を呼ぶ。落ち着いても記録し、看護師に伝える。声が出ない、咳ができないときは窒息のおそれがあるので、すぐに人を呼び、看護師に伝える",
+      "action": "声が出ない、咳ができないときは窒息のおそれがあるので、すぐに人を呼び、看護師に伝える。すぐに食べるのを止めてもらい、むせ・咳・顔色を見る。苦しそうならその場を離れずに人を呼ぶ。落ち着いても記録し、看護師に伝える",
       "explanation": "Không hiểu sao tôi thấy nghẹn ở cổ họng. 「なんか」 = không hiểu sao (dùng trên toàn quốc; không phải câu hỏi “cái gì?”). 「つっかえる」 = thức ăn bị mắc ở cổ họng (dùng trên toàn quốc). 「〜ねん」 = đuôi câu để giải thích, nhấn mạnh (= 〜んだ; tiếng Kansai).",
       "status": "ai_checked",
       "source": "AI下書き+別AIの検査(資料の引用なし)",
       "safety": true,
-      "actionVi": "Cho dừng ăn ngay, quan sát xem có sặc, ho, sắc mặt thế nào. Nếu họ có vẻ khó thở, đừng rời đi mà gọi người hỗ trợ. Dù đã ổn lại cũng hãy ghi lại và báo cho điều dưỡng. Nếu họ không nói được hoặc không ho được, có thể bị nghẹt thở: hãy gọi người ngay và báo cho điều dưỡng.",
+      "actionVi": "Nếu họ không nói được hoặc không ho được, có thể bị nghẹt thở: hãy gọi người ngay và báo cho điều dưỡng. Cho dừng ăn ngay, quan sát xem có sặc, ho, sắc mặt thế nào. Nếu họ có vẻ khó thở, đừng rời đi mà gọi người hỗ trợ. Dù đã ổn lại cũng hãy ghi lại và báo cho điều dưỡng.",
       "answerVi": "Không hiểu sao tôi thấy nghẹn ở cổ họng",
       "distractorsVi": [
         "Không hiểu sao tôi thấy khát nước",
         "Tôi muốn thứ gì đó tốt cho cổ họng"
       ],
-      "actionShort": "すぐ食べるのを止める。苦しそうなら、その場を離れずに人を呼ぶ",
-      "actionShortVi": "Cho ngừng ăn ngay. Nếu có vẻ khó thở, không rời đi, gọi người đến."
+      "actionShort": "すぐ食べるのを止める。苦しそうなら、その場を離れずに人を呼ぶ。声や咳が出ないときは、すぐ人を呼ぶ",
+      "actionShortVi": "Cho ngừng ăn ngay. Nếu có vẻ khó thở, không rời đi, gọi người đến. Không nói hoặc không ho được: gọi người ngay."
     },
     {
       "id": "6-3",
@@ -1091,12 +1091,12 @@
         "何? のぼせてきたの? 頭がぼーっとする?"
       ],
       "notes": "「なんや」=なんだか(関西弁。ここでは「何?」と聞いているのではない)。「のぼせる」=お湯で体が熱くなりすぎて、頭がぼんやりする(全国で使う)。「〜わ」=気持ちを込めて言い切る(全国でも使うが標準語では女性的。関西では男女とも使う)",
-      "action": "その場を離れずに人を呼ぶ。一人で立たせない。浴槽の栓を抜いてお湯を減らし、二人以上で支えて出す。涼しい所で横にする。意識がはっきりしていれば少しずつ水分をとってもらう。すぐ看護師に伝える",
+      "action": "その場を離れずに人を呼ぶ。一人で立たせない。浴槽の栓を抜いてお湯を減らし、二人以上で支えて出す。涼しい所で横にする。意識がはっきりしていれば少しずつ水分をとってもらう(とろみや水分制限の指示に従う)。すぐ看護師に伝える",
       "explanation": "Tự nhiên tôi thấy choáng vì nóng, đầu óc lơ mơ. 「なんや」 = tự nhiên, không hiểu sao (tiếng Kansai; không phải câu hỏi “cái gì?”). 「のぼせる」 = cơ thể bị nóng quá khi tắm, đầu choáng váng (dùng trên toàn quốc). 「〜わ」: cuối câu, nhấn mạnh cảm xúc; ở Kansai cả nam và nữ đều dùng.",
       "status": "ai_checked",
       "source": "AI下書き+別AIの検査(資料の引用なし)",
       "safety": true,
-      "actionVi": "Không rời đi, gọi thêm người hỗ trợ ngay. Không để họ tự đứng dậy. Rút nút bồn cho nước rút bớt, hai người trở lên cùng đỡ họ ra. Cho nằm ở chỗ mát. Nếu họ tỉnh táo thì cho uống nước từng chút một. Báo ngay cho điều dưỡng.",
+      "actionVi": "Không rời đi, gọi thêm người hỗ trợ ngay. Không để họ tự đứng dậy. Rút nút bồn cho nước rút bớt, hai người trở lên cùng đỡ họ ra. Cho nằm ở chỗ mát. Nếu họ tỉnh táo thì cho uống nước từng chút một (theo chỉ dẫn về pha đặc とろみ và hạn chế nước). Báo ngay cho điều dưỡng.",
       "answerVi": "Không hiểu sao tôi thấy choáng vì nóng, đầu óc lơ mơ",
       "distractorsVi": [
         "Tôi hết choáng rồi, đầu óc tỉnh táo rồi",
@@ -1388,7 +1388,7 @@
       ],
       "notes": "「だるうて」=だるくて(関西など西日本の言い方)。「かなわん」=たまらない、つらい(「かなわない」は全国で使い、「〜ん」の形が関西などの言い方)。「〜わ」=気持ちを込めて言い切る(全国でも使うが標準語では女性的。関西では男女とも使う)",
       "action": "熱や血圧を測り、いつもと違うところと一緒に看護師(またはリーダー)に伝える",
-      "explanation": "Người tôi uể oải, mệt quá chịu không nổi. 「だるうて」 = uể oải (= だるくて; cách nói Kansai, miền Tây Nhật Bản). 「かなわん」 = chịu không nổi (dạng 「〜ん」 là cách nói Kansai). 「〜わ」: cuối câu, nhấn mạnh cảm xúc; ở Kansai cả nam và nữ đều dùng.",
+      "explanation": "Người tôi uể oải, chịu không nổi. 「だるうて」 = uể oải (= だるくて; cách nói Kansai, miền Tây Nhật Bản). 「かなわん」 = chịu không nổi (dạng 「〜ん」 là cách nói Kansai). 「〜わ」: cuối câu, nhấn mạnh cảm xúc; ở Kansai cả nam và nữ đều dùng.",
       "status": "ai_checked",
       "source": "AI下書き+別AIの検査(資料の引用なし)",
       "safety": true,
