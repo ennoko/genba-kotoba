@@ -363,12 +363,12 @@
         "トイレに行ってきた。連れて帰ってくれない?"
       ],
       "notes": "「〜ねん」=〜んだ(関西弁)。「連れてって」=連れて行って(全国で使うくだけた言い方)。「くれへん?」=〜てくれない?(お願い)",
-      "action": "待たせずにすぐ誘導する。歩くときはふらつきに気をつけて付き添う",
+      "action": "待たせずにすぐ誘導する。歩くときはふらつきに気をつけて付き添う。介助の方法はケアプランに従う",
       "explanation": "Tôi muốn đi vệ sinh, đưa tôi đi được không? 「〜ねん」 = đuôi câu để giải thích, nhấn mạnh (= 〜んだ) (tiếng Kansai). 「連れてって」 = đưa đi (= 連れて行って; cách nói thân mật dùng trên toàn quốc). 「くれへん?」 = có thể ~ cho tôi không?",
       "status": "ai_checked",
       "source": "AI下書き+別AIの検査(資料の引用なし)",
       "safety": false,
-      "actionVi": "Đưa đi ngay, đừng để họ phải chờ. Khi đi bộ, đi kèm và chú ý xem họ có loạng choạng không.",
+      "actionVi": "Đưa đi ngay, đừng để họ phải chờ. Khi đi bộ, đi kèm và chú ý xem họ có loạng choạng không. Hỗ trợ theo cách ghi trong kế hoạch chăm sóc.",
       "answerVi": "Tôi muốn đi vệ sinh. Đưa tôi đi được không?",
       "distractorsVi": [
         "Tôi không muốn đi vệ sinh. Đừng đưa tôi đi",
@@ -681,7 +681,7 @@
       "status": "ai_checked",
       "source": "AI下書き+別AIの検査(資料の引用なし)",
       "safety": false,
-      "actionVi": "Kiểm tra hồ sơ hoặc hỏi trưởng ca xem họ có cần đồ uống pha đặc (とろみ) hoặc bị hạn chế lượng nước không. Kiểm tra trà không quá nóng rồi mới đưa (cẩn thận bỏng).",
+      "actionVi": "Kiểm tra hồ sơ hoặc hỏi trưởng ca xem họ có cần làm sánh đồ uống (とろみ) hoặc bị hạn chế lượng nước không. Kiểm tra trà không quá nóng rồi mới đưa (cẩn thận bỏng).",
       "answerVi": "Cho tôi trà ấm",
       "distractorsVi": [
         "Cho tôi trà lạnh",
@@ -722,19 +722,19 @@
         "何か喉にいいものがほしいんだ"
       ],
       "notes": "「なんか」=なんだか(全国で使う。ここでは「何?」と聞いているのではない)。「つっかえる」=食べ物が喉に引っかかる(全国で使う)。「〜ねん」=〜んだ(関西弁)",
-      "action": "声が出ない、咳ができないときは窒息のおそれがあるので、すぐに人を呼び、看護師に伝える。すぐに食べるのを止めてもらい、むせ・咳・顔色を見る。苦しそうならその場を離れずに人を呼ぶ。落ち着いても記録し、看護師に伝える",
+      "action": "声が出ない、咳ができないときは窒息のおそれがあるので、その場を離れずにすぐ人を呼び、看護師に伝える。すぐに食べるのを止めてもらい、むせ・咳・顔色を見る。苦しそうならその場を離れずに人を呼ぶ。落ち着いても記録し、看護師に伝える",
       "explanation": "Không hiểu sao tôi thấy nghẹn ở cổ họng. 「なんか」 = không hiểu sao (dùng trên toàn quốc; không phải câu hỏi “cái gì?”). 「つっかえる」 = thức ăn bị mắc ở cổ họng (dùng trên toàn quốc). 「〜ねん」 = đuôi câu để giải thích, nhấn mạnh (= 〜んだ; tiếng Kansai).",
       "status": "ai_checked",
       "source": "AI下書き+別AIの検査(資料の引用なし)",
       "safety": true,
-      "actionVi": "Nếu họ không nói được hoặc không ho được, có thể bị nghẹt thở: hãy gọi người ngay và báo cho điều dưỡng. Cho dừng ăn ngay, quan sát xem có sặc, ho, sắc mặt thế nào. Nếu họ có vẻ khó thở, đừng rời đi mà gọi người hỗ trợ. Dù đã ổn lại cũng hãy ghi lại và báo cho điều dưỡng.",
+      "actionVi": "Nếu họ không nói được hoặc không ho được, có thể bị nghẹt thở: đừng rời đi, hãy gọi người ngay và báo cho điều dưỡng. Cho dừng ăn ngay, quan sát xem có sặc, ho, sắc mặt thế nào. Nếu họ có vẻ khó thở, đừng rời đi mà gọi người hỗ trợ. Dù đã ổn lại cũng hãy ghi lại và báo cho điều dưỡng.",
       "answerVi": "Không hiểu sao tôi thấy nghẹn ở cổ họng",
       "distractorsVi": [
         "Không hiểu sao tôi thấy khát nước",
         "Tôi muốn thứ gì đó tốt cho cổ họng"
       ],
-      "actionShort": "すぐ食べるのを止める。苦しそうなら、その場を離れずに人を呼ぶ。声や咳が出ないときは、すぐ人を呼ぶ",
-      "actionShortVi": "Cho ngừng ăn ngay. Nếu có vẻ khó thở, không rời đi, gọi người đến. Không nói hoặc không ho được: gọi người ngay."
+      "actionShort": "すぐ食べるのを止める。声や咳が出ない、苦しそうなときは、その場を離れずにすぐ人を呼ぶ",
+      "actionShortVi": "Cho ngừng ăn ngay. Nếu không nói, không ho được hoặc có vẻ khó thở: không rời đi, gọi người ngay."
     },
     {
       "id": "6-3",
@@ -1096,7 +1096,7 @@
       "status": "ai_checked",
       "source": "AI下書き+別AIの検査(資料の引用なし)",
       "safety": true,
-      "actionVi": "Không rời đi, gọi thêm người hỗ trợ ngay. Không để họ tự đứng dậy. Rút nút bồn cho nước rút bớt, hai người trở lên cùng đỡ họ ra. Cho nằm ở chỗ mát. Nếu họ tỉnh táo thì cho uống nước từng chút một (theo chỉ dẫn về pha đặc とろみ và hạn chế nước). Báo ngay cho điều dưỡng.",
+      "actionVi": "Không rời đi, gọi thêm người hỗ trợ ngay. Không để họ tự đứng dậy. Rút nút bồn cho nước rút bớt, hai người trở lên cùng đỡ họ ra. Cho nằm ở chỗ mát. Nếu họ tỉnh táo thì cho uống nước từng chút một (theo chỉ dẫn về làm sánh (とろみ) và hạn chế nước). Báo ngay cho điều dưỡng.",
       "answerVi": "Không hiểu sao tôi thấy choáng vì nóng, đầu óc lơ mơ",
       "distractorsVi": [
         "Tôi hết choáng rồi, đầu óc tỉnh táo rồi",
@@ -1477,12 +1477,12 @@
         "大したことはない、見ておいて"
       ],
       "notes": "「あらへん」=ない(関西弁)。「ほっといて」=放っておいて(全国で使うくだけた言い方)",
-      "action": "無理に聞き出さず、少し時間をおいて様子を見る。「大丈夫」と言われても、顔色・食欲・元気などいつもと違うところがあれば、看護師(またはリーダー)に伝える",
+      "action": "まず顔色や息の様子を見る。無理に聞き出さず、少し時間をおいて様子を見る。「大丈夫」と言われても、顔色・食欲・元気などいつもと違うところがあれば、看護師(またはリーダー)に伝える",
       "explanation": "Không có gì đâu, để tôi yên đi. 「あらへん」 = không có (= ない; tiếng Kansai). 「ほっといて」 = kệ tôi (= 放っておいて; cách nói thân mật dùng trên toàn quốc).",
       "status": "ai_checked",
       "source": "AI下書き+別AIの検査(資料の引用なし)",
       "safety": true,
-      "actionVi": "Đừng cố hỏi, để một lúc rồi quan sát lại. Dù họ nói không sao, nếu thấy khác thường (sắc mặt, ăn uống, tinh thần), hãy báo cho điều dưỡng (hoặc trưởng ca).",
+      "actionVi": "Trước tiên xem sắc mặt và nhịp thở. Đừng cố hỏi, để một lúc rồi quan sát lại. Dù họ nói không sao, nếu thấy khác thường (sắc mặt, ăn uống, tinh thần), hãy báo cho điều dưỡng (hoặc trưởng ca).",
       "answerVi": "Không có gì to tát đâu, kệ tôi",
       "distractorsVi": [
         "Nếu có chuyện gì to tát thì đừng bỏ mặc tôi",
