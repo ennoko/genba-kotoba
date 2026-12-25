@@ -131,3 +131,4 @@ body.quiz .top{padding:8px 0}
 /* 安全問題は「次にすること」を読んでから進むよう、次へを固定しない(行動の箱のすぐ下に出る) */
 .nextbar.flow{position:static}
 .act .more{margin-top:6px;font-size:14px}.act .more summary{cursor:pointer;min-height:36px;color:var(--mt);font-weight:700}.act .more p{margin-top:4px}
+.foot a{color:var(--mt);display:inline-block;padding:8px 0}

@@ -1,6 +1,6 @@
 {
   "id": "kansai-kaigo-vi",
-  "version": "2026-12-20b",
+  "version": "2026-12-25a",
   "title": "現場ことば 関西弁×介護",
   "subtitle": "利用者さんの関西弁を、3択で聞き取る練習",
   "region": "関西",
@@ -325,7 +325,7 @@
       "source": "AI下書き+別AIの検査(資料の引用なし)",
       "safety": false,
       "actionVi": "Nếu là áo của người cao tuổi, hãy giúp họ mặc lại cho đúng. Nếu là áo của bạn, hãy cảm ơn và sửa lại.",
-      "answerVi": "Cái áo đó đang mặc trái phải không?",
+      "answerVi": "Cái áo đó bị lộn trái rồi phải không?",
       "distractorsVi": [
         "Lộn trái cái áo đó giúp tôi được không?",
         "Cái áo đó không bị trái đâu"
@@ -722,12 +722,12 @@
         "何か喉にいいものがほしいんだ"
       ],
       "notes": "「なんか」=なんだか(全国で使う。ここでは「何?」と聞いているのではない)。「つっかえる」=食べ物が喉に引っかかる(全国で使う)。「〜ねん」=〜んだ(関西弁)",
-      "action": "すぐに食べるのを止めてもらい、むせ・咳・顔色を見る。苦しそうならその場を離れずに人を呼ぶ。落ち着いても記録し、看護師に伝える",
+      "action": "すぐに食べるのを止めてもらい、むせ・咳・顔色を見る。苦しそうならその場を離れずに人を呼ぶ。落ち着いても記録し、看護師に伝える。声が出ない、咳ができないときは窒息のおそれがあるので、すぐに人を呼び、看護師に伝える",
       "explanation": "Không hiểu sao tôi thấy nghẹn ở cổ họng. 「なんか」 = không hiểu sao (dùng trên toàn quốc; không phải câu hỏi “cái gì?”). 「つっかえる」 = thức ăn bị mắc ở cổ họng (dùng trên toàn quốc). 「〜ねん」 = đuôi câu để giải thích, nhấn mạnh (= 〜んだ; tiếng Kansai).",
       "status": "ai_checked",
       "source": "AI下書き+別AIの検査(資料の引用なし)",
       "safety": true,
-      "actionVi": "Cho dừng ăn ngay, quan sát xem có sặc, ho, sắc mặt thế nào. Nếu họ có vẻ khó thở, đừng rời đi mà gọi người hỗ trợ. Dù đã ổn lại cũng hãy ghi lại và báo cho điều dưỡng.",
+      "actionVi": "Cho dừng ăn ngay, quan sát xem có sặc, ho, sắc mặt thế nào. Nếu họ có vẻ khó thở, đừng rời đi mà gọi người hỗ trợ. Dù đã ổn lại cũng hãy ghi lại và báo cho điều dưỡng. Nếu họ không nói được hoặc không ho được, có thể bị nghẹt thở: hãy gọi người ngay và báo cho điều dưỡng.",
       "answerVi": "Không hiểu sao tôi thấy nghẹn ở cổ họng",
       "distractorsVi": [
         "Không hiểu sao tôi thấy khát nước",
@@ -1181,12 +1181,12 @@
         "足は痛いけれど、自分で立てる"
       ],
       "notes": "「痛うて」=痛くて(関西など西日本の言い方)。「立たれへん」=立てない(「立たれる」=立てる、「〜へん」=〜ない、関西弁)",
-      "action": "無理に立たせない。どこが痛いか聞き、腫れやあざを見て、すぐに看護師に伝える",
+      "action": "無理に立たせない。どこが痛いか聞き、腫れやあざを見て、すぐに看護師に伝える。転んでいないかも確かめる",
       "explanation": "Chân tôi đau, không đứng dậy được. 「痛うて」 = đau (= 痛くて; cách nói Kansai). 「立たれへん」 = không đứng được (「立たれる」 = đứng được, 「〜へん」 = không; tiếng Kansai).",
       "status": "ai_checked",
       "source": "AI下書き+別AIの検査(資料の引用なし)",
       "safety": true,
-      "actionVi": "Đừng ép đứng dậy. Hỏi đau ở đâu, xem có sưng hay bầm tím không, và báo ngay cho điều dưỡng.",
+      "actionVi": "Đừng ép đứng dậy. Hỏi đau ở đâu, xem có sưng hay bầm tím không, và báo ngay cho điều dưỡng. Kiểm tra xem họ có bị ngã không.",
       "answerVi": "Chân đau quá, tôi không đứng dậy được",
       "distractorsVi": [
         "Chân đau nên tôi không muốn đứng dậy",
@@ -1393,7 +1393,7 @@
       "source": "AI下書き+別AIの検査(資料の引用なし)",
       "safety": true,
       "actionVi": "Đo nhiệt độ, huyết áp và báo cho điều dưỡng (hoặc trưởng ca), kèm theo những điểm khác thường.",
-      "answerVi": "Người tôi uể oải, khó chịu không chịu nổi",
+      "answerVi": "Người tôi uể oải, chịu không nổi",
       "distractorsVi": [
         "Người uể oải nhưng không sao",
         "Người nhẹ nhõm, thích quá"
