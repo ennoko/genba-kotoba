@@ -1,6 +1,6 @@
 {
   "id": "kansai-kaigo-vi",
-  "version": "2026-12-20b",
+  "version": "2026-12-25a",
   "title": "現場ことば 関西弁×介護",
   "subtitle": "利用者さんの関西弁を、3択で聞き取る練習",
   "region": "関西",
@@ -236,7 +236,7 @@
       "status": "ai_checked",
       "source": "AI下書き+別AIの検査(資料の引用なし)",
       "safety": false,
-      "actionVi": "Đứng bên cạnh trông chừng đến khi họ dậy xong. Nếu kế hoạch chăm sóc ghi là cần hỗ trợ, đừng để họ một mình dù họ nói không sao. Khi phân vân, đừng rời đi mà hãy gọi người khác bằng chuông gọi y tá hoặc cách khác.",
+      "actionVi": "Đứng bên cạnh trông chừng đến khi họ dậy xong. Nếu kế hoạch chăm sóc ghi là cần hỗ trợ, đừng để họ một mình dù họ nói không sao. Khi phân vân, đừng rời đi mà hãy gọi người khác bằng chuông gọi hoặc cách khác.",
       "answerVi": "Không sao, tôi tự dậy được",
       "distractorsVi": [
         "Không ổn, tôi không tự dậy được",
@@ -320,12 +320,12 @@
       ],
       "notes": "「なってる」=なっている(全国で使うくだけた言い方)。「ちゃう」=違う(関西弁)。「〜んちゃう?」=〜んじゃない?(関西弁。標準語の「〜ちゃう=〜てしまう」とは別)",
       "action": "利用者さんのシャツなら、正しく着直すのを手伝う。自分のシャツなら、お礼を言って直す",
-      "explanation": "Cái áo đó đang mặc trái phải không? 「ちゃう」 = khác, không phải (= 違う; tiếng Kansai). 「〜んちゃう?」 = chẳng phải là ~ sao? (tiếng Kansai; khác với 「〜ちゃう」 = 〜てしまう trong tiếng chuẩn).",
+      "explanation": "Cái áo đó bị lộn trái rồi phải không? 「ちゃう」 = khác, không phải (= 違う; tiếng Kansai). 「〜んちゃう?」 = chẳng phải là ~ sao? (tiếng Kansai; khác với 「〜ちゃう」 = 〜てしまう trong tiếng chuẩn).",
       "status": "ai_checked",
       "source": "AI下書き+別AIの検査(資料の引用なし)",
       "safety": false,
       "actionVi": "Nếu là áo của người cao tuổi, hãy giúp họ mặc lại cho đúng. Nếu là áo của bạn, hãy cảm ơn và sửa lại.",
-      "answerVi": "Cái áo đó đang mặc trái phải không?",
+      "answerVi": "Cái áo đó bị lộn trái rồi phải không?",
       "distractorsVi": [
         "Lộn trái cái áo đó giúp tôi được không?",
         "Cái áo đó không bị trái đâu"
@@ -363,12 +363,12 @@
         "トイレに行ってきた。連れて帰ってくれない?"
       ],
       "notes": "「〜ねん」=〜んだ(関西弁)。「連れてって」=連れて行って(全国で使うくだけた言い方)。「くれへん?」=〜てくれない?(お願い)",
-      "action": "待たせずにすぐ誘導する。歩くときはふらつきに気をつけて付き添う",
+      "action": "待たせずにすぐ誘導する。歩くときはふらつきに気をつけて付き添う。介助の方法はケアプランに従う",
       "explanation": "Tôi muốn đi vệ sinh, đưa tôi đi được không? 「〜ねん」 = đuôi câu để giải thích, nhấn mạnh (= 〜んだ) (tiếng Kansai). 「連れてって」 = đưa đi (= 連れて行って; cách nói thân mật dùng trên toàn quốc). 「くれへん?」 = có thể ~ cho tôi không?",
       "status": "ai_checked",
       "source": "AI下書き+別AIの検査(資料の引用なし)",
       "safety": false,
-      "actionVi": "Đưa đi ngay, đừng để họ phải chờ. Khi đi bộ, đi kèm và chú ý xem họ có loạng choạng không.",
+      "actionVi": "Đưa đi ngay, đừng để họ phải chờ. Khi đi bộ, đi kèm và chú ý xem họ có loạng choạng không. Hỗ trợ theo cách ghi trong kế hoạch chăm sóc.",
       "answerVi": "Tôi muốn đi vệ sinh. Đưa tôi đi được không?",
       "distractorsVi": [
         "Tôi không muốn đi vệ sinh. Đừng đưa tôi đi",
@@ -676,12 +676,12 @@
         "濃いお茶をちょうだい"
       ],
       "notes": "「ぬくい」=温かい(関西など西日本で使う)。「ちょうだい」=ください(全国で使う)",
-      "action": "熱すぎないか温度を確かめてから渡す(やけどに注意)",
+      "action": "とろみや水分制限がないか、記録かリーダーに確かめる。熱すぎないか確かめてから渡す(やけどに注意)",
       "explanation": "Cho tôi trà ấm. 「ぬくい」 = ấm (= 温かい; dùng ở Kansai và miền Tây Nhật Bản). 「ちょうだい」 = cho tôi (dùng trên toàn quốc).",
       "status": "ai_checked",
       "source": "AI下書き+別AIの検査(資料の引用なし)",
       "safety": false,
-      "actionVi": "Kiểm tra trà không quá nóng rồi mới đưa (cẩn thận bỏng).",
+      "actionVi": "Kiểm tra hồ sơ hoặc hỏi trưởng ca xem họ có cần làm sánh đồ uống (とろみ) hoặc bị hạn chế lượng nước không. Kiểm tra trà không quá nóng rồi mới đưa (cẩn thận bỏng).",
       "answerVi": "Cho tôi trà ấm",
       "distractorsVi": [
         "Cho tôi trà lạnh",
@@ -722,19 +722,19 @@
         "何か喉にいいものがほしいんだ"
       ],
       "notes": "「なんか」=なんだか(全国で使う。ここでは「何?」と聞いているのではない)。「つっかえる」=食べ物が喉に引っかかる(全国で使う)。「〜ねん」=〜んだ(関西弁)",
-      "action": "すぐに食べるのを止めてもらい、むせ・咳・顔色を見る。苦しそうならその場を離れずに人を呼ぶ。落ち着いても記録し、看護師に伝える",
+      "action": "声が出ない、咳ができないときは窒息のおそれがあるので、その場を離れずにすぐ人を呼び、看護師に伝える。すぐに食べるのを止めてもらい、むせ・咳・顔色を見る。苦しそうならその場を離れずに人を呼ぶ。落ち着いても記録し、看護師に伝える",
       "explanation": "Không hiểu sao tôi thấy nghẹn ở cổ họng. 「なんか」 = không hiểu sao (dùng trên toàn quốc; không phải câu hỏi “cái gì?”). 「つっかえる」 = thức ăn bị mắc ở cổ họng (dùng trên toàn quốc). 「〜ねん」 = đuôi câu để giải thích, nhấn mạnh (= 〜んだ; tiếng Kansai).",
       "status": "ai_checked",
       "source": "AI下書き+別AIの検査(資料の引用なし)",
       "safety": true,
-      "actionVi": "Cho dừng ăn ngay, quan sát xem có sặc, ho, sắc mặt thế nào. Nếu họ có vẻ khó thở, đừng rời đi mà gọi người hỗ trợ. Dù đã ổn lại cũng hãy ghi lại và báo cho điều dưỡng.",
+      "actionVi": "Nếu họ không nói được hoặc không ho được, có thể bị nghẹt thở: đừng rời đi, hãy gọi người ngay và báo cho điều dưỡng. Cho dừng ăn ngay, quan sát xem có sặc, ho, sắc mặt thế nào. Nếu họ có vẻ khó thở, đừng rời đi mà gọi người hỗ trợ. Dù đã ổn lại cũng hãy ghi lại và báo cho điều dưỡng.",
       "answerVi": "Không hiểu sao tôi thấy nghẹn ở cổ họng",
       "distractorsVi": [
         "Không hiểu sao tôi thấy khát nước",
         "Tôi muốn thứ gì đó tốt cho cổ họng"
       ],
-      "actionShort": "すぐ食べるのを止める。苦しそうなら、その場を離れずに人を呼ぶ",
-      "actionShortVi": "Cho ngừng ăn ngay. Nếu có vẻ khó thở, không rời đi, gọi người đến."
+      "actionShort": "すぐ食べるのを止める。声や咳が出ない、苦しそうなときは、その場を離れずにすぐ人を呼ぶ",
+      "actionShortVi": "Cho ngừng ăn ngay. Nếu không nói, không ho được hoặc có vẻ khó thở: không rời đi, gọi người ngay."
     },
     {
       "id": "6-3",
@@ -1091,12 +1091,12 @@
         "何? のぼせてきたの? 頭がぼーっとする?"
       ],
       "notes": "「なんや」=なんだか(関西弁。ここでは「何?」と聞いているのではない)。「のぼせる」=お湯で体が熱くなりすぎて、頭がぼんやりする(全国で使う)。「〜わ」=気持ちを込めて言い切る(全国でも使うが標準語では女性的。関西では男女とも使う)",
-      "action": "その場を離れずに人を呼ぶ。一人で立たせない。浴槽の栓を抜いてお湯を減らし、二人以上で支えて出す。涼しい所で横にする。意識がはっきりしていれば少しずつ水分をとってもらう。すぐ看護師に伝える",
+      "action": "その場を離れずに人を呼ぶ。一人で立たせない。浴槽の栓を抜いてお湯を減らし、二人以上で支えて出す。涼しい所で横にする。意識がはっきりしていれば少しずつ水分をとってもらう(とろみや水分制限の指示に従う)。すぐ看護師に伝える",
       "explanation": "Tự nhiên tôi thấy choáng vì nóng, đầu óc lơ mơ. 「なんや」 = tự nhiên, không hiểu sao (tiếng Kansai; không phải câu hỏi “cái gì?”). 「のぼせる」 = cơ thể bị nóng quá khi tắm, đầu choáng váng (dùng trên toàn quốc). 「〜わ」: cuối câu, nhấn mạnh cảm xúc; ở Kansai cả nam và nữ đều dùng.",
       "status": "ai_checked",
       "source": "AI下書き+別AIの検査(資料の引用なし)",
       "safety": true,
-      "actionVi": "Không rời đi, gọi thêm người hỗ trợ ngay. Không để họ tự đứng dậy. Rút nút bồn cho nước rút bớt, hai người trở lên cùng đỡ họ ra. Cho nằm ở chỗ mát. Nếu họ tỉnh táo thì cho uống nước từng chút một. Báo ngay cho điều dưỡng.",
+      "actionVi": "Không rời đi, gọi thêm người hỗ trợ ngay. Không để họ tự đứng dậy. Rút nút bồn cho nước rút bớt, hai người trở lên cùng đỡ họ ra. Cho nằm ở chỗ mát. Nếu họ tỉnh táo thì cho uống nước từng chút một (theo chỉ dẫn về làm sánh (とろみ) và hạn chế nước). Báo ngay cho điều dưỡng.",
       "answerVi": "Không hiểu sao tôi thấy choáng vì nóng, đầu óc lơ mơ",
       "distractorsVi": [
         "Tôi hết choáng rồi, đầu óc tỉnh táo rồi",
@@ -1181,12 +1181,12 @@
         "足は痛いけれど、自分で立てる"
       ],
       "notes": "「痛うて」=痛くて(関西など西日本の言い方)。「立たれへん」=立てない(「立たれる」=立てる、「〜へん」=〜ない、関西弁)",
-      "action": "無理に立たせない。どこが痛いか聞き、腫れやあざを見て、すぐに看護師に伝える",
+      "action": "無理に立たせない。どこが痛いか聞き、腫れやあざを見て、すぐに看護師に伝える。転んでいないかも確かめる",
       "explanation": "Chân tôi đau, không đứng dậy được. 「痛うて」 = đau (= 痛くて; cách nói Kansai). 「立たれへん」 = không đứng được (「立たれる」 = đứng được, 「〜へん」 = không; tiếng Kansai).",
       "status": "ai_checked",
       "source": "AI下書き+別AIの検査(資料の引用なし)",
       "safety": true,
-      "actionVi": "Đừng ép đứng dậy. Hỏi đau ở đâu, xem có sưng hay bầm tím không, và báo ngay cho điều dưỡng.",
+      "actionVi": "Đừng ép đứng dậy. Hỏi đau ở đâu, xem có sưng hay bầm tím không, và báo ngay cho điều dưỡng. Kiểm tra xem họ có bị ngã không.",
       "answerVi": "Chân đau quá, tôi không đứng dậy được",
       "distractorsVi": [
         "Chân đau nên tôi không muốn đứng dậy",
@@ -1388,12 +1388,12 @@
       ],
       "notes": "「だるうて」=だるくて(関西など西日本の言い方)。「かなわん」=たまらない、つらい(「かなわない」は全国で使い、「〜ん」の形が関西などの言い方)。「〜わ」=気持ちを込めて言い切る(全国でも使うが標準語では女性的。関西では男女とも使う)",
       "action": "熱や血圧を測り、いつもと違うところと一緒に看護師(またはリーダー)に伝える",
-      "explanation": "Người tôi uể oải, mệt quá chịu không nổi. 「だるうて」 = uể oải (= だるくて; cách nói Kansai, miền Tây Nhật Bản). 「かなわん」 = chịu không nổi (dạng 「〜ん」 là cách nói Kansai). 「〜わ」: cuối câu, nhấn mạnh cảm xúc; ở Kansai cả nam và nữ đều dùng.",
+      "explanation": "Người tôi uể oải, chịu không nổi. 「だるうて」 = uể oải (= だるくて; cách nói Kansai, miền Tây Nhật Bản). 「かなわん」 = chịu không nổi (dạng 「〜ん」 là cách nói Kansai). 「〜わ」: cuối câu, nhấn mạnh cảm xúc; ở Kansai cả nam và nữ đều dùng.",
       "status": "ai_checked",
       "source": "AI下書き+別AIの検査(資料の引用なし)",
       "safety": true,
       "actionVi": "Đo nhiệt độ, huyết áp và báo cho điều dưỡng (hoặc trưởng ca), kèm theo những điểm khác thường.",
-      "answerVi": "Người tôi uể oải, khó chịu không chịu nổi",
+      "answerVi": "Người tôi uể oải, chịu không nổi",
       "distractorsVi": [
         "Người uể oải nhưng không sao",
         "Người nhẹ nhõm, thích quá"
@@ -1477,12 +1477,12 @@
         "大したことはない、見ておいて"
       ],
       "notes": "「あらへん」=ない(関西弁)。「ほっといて」=放っておいて(全国で使うくだけた言い方)",
-      "action": "無理に聞き出さず、少し時間をおいて様子を見る。「大丈夫」と言われても、顔色・食欲・元気などいつもと違うところがあれば、看護師(またはリーダー)に伝える",
+      "action": "まず顔色や息の様子を見る。無理に聞き出さず、少し時間をおいて様子を見る。「大丈夫」と言われても、顔色・食欲・元気などいつもと違うところがあれば、看護師(またはリーダー)に伝える",
       "explanation": "Không có gì đâu, để tôi yên đi. 「あらへん」 = không có (= ない; tiếng Kansai). 「ほっといて」 = kệ tôi (= 放っておいて; cách nói thân mật dùng trên toàn quốc).",
       "status": "ai_checked",
       "source": "AI下書き+別AIの検査(資料の引用なし)",
       "safety": true,
-      "actionVi": "Đừng cố hỏi, để một lúc rồi quan sát lại. Dù họ nói không sao, nếu thấy khác thường (sắc mặt, ăn uống, tinh thần), hãy báo cho điều dưỡng (hoặc trưởng ca).",
+      "actionVi": "Trước tiên xem sắc mặt và nhịp thở. Đừng cố hỏi, để một lúc rồi quan sát lại. Dù họ nói không sao, nếu thấy khác thường (sắc mặt, ăn uống, tinh thần), hãy báo cho điều dưỡng (hoặc trưởng ca).",
       "answerVi": "Không có gì to tát đâu, kệ tôi",
       "distractorsVi": [
         "Nếu có chuyện gì to tát thì đừng bỏ mặc tôi",
